@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 19:07 JST",
+  "generated_at": "2026-12-11 20:21 JST",
   "categories": [
     {
       "id": "ai",
@@ -28,139 +28,139 @@
   ],
   "articles": [
     {
-      "title": "暴力的兆候で会話停止も チャットGPT、早期介入―米オープンAI",
-      "summary": "【シリコンバレー時事】米オープンＡＩは９日、対話型ＡＩ（人工知能）「チャットＧＰＴ」で、利用者が示す暴力的な兆候に早期介入する措置を導入すると発表した。会話を強制的に終了して、信頼できる人物への相談を促すなどし、安全性を向上させる。",
-      "source": "時事ドットコム",
-      "url": "https://www.jiji.com/jc/article?k=2026121001064&g=int",
+      "title": "ハノイは人工知能開発のための解決策について議論した。",
+      "summary": "",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3dHV0M182YTdnSHdjMG5DcGYzVzFpa090N2RUQi1HMW44Z1ZHVTV3VEhmRkVKTXgzNGdfZXV1VjRvUWNTT3pvTTVqS2lpTzN2Nk5URldsUzhMMzY2RC1ZSV9sWnktX1prZFZMc0JOOFlsMS1ubW1XVzk3QkI2b3c?oc=5",
+      "date": "2026-12-11",
+      "category": "ai"
+    },
+    {
+      "title": "「人工知能（AI）への不信を解消したくてインタビューに応じた…スマホを手放し、1日10時間勉強」",
+      "summary": "",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xdERIa0wwR1E1MkR1by1udXlaaHBaS0h1ZVVkb2YwYlRqSnNCUXA1YnUzQzZxSUs3X2lVY0RzdjdhelZDYTdiX1dxSU9iMlpEeHc?oc=5",
+      "date": "2026-12-11",
+      "category": "ai"
+    },
+    {
+      "title": "【1/7・8 東京国際フォーラム】DAIJOBU、「AI・人工知能EXPO NEO 2027」に出展。AI駆動開発の「品質ハーネス設計」を提案",
+      "summary": "",
+      "source": "PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZanFiWjB5NzhUcDVxNFJHN0taRG04c1RsTEtFSldKUkxFOFVFX3ZVeG1VdG11RldobUI3dnJVMnR6N0dfQ0x2ZHlZZktiTXdTbWxSeEVLN1R4Z3Nobnl5dnROZUhibzEwSnc?oc=5",
+      "date": "2026-12-11",
+      "category": "ai"
+    },
+    {
+      "title": "AIが28年末までに人間の能力を大幅に上回る可能性、アンソロピック（ＡＦＰ＝時事）",
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nT3dZWXhEckRTbFhIVmxtamt1ajd4ZjBJbl8xckVUc0QwYjR5al83bkc2c1ItcmpCeXNjZ0RNNU5KcXBFd0FfUnB6ekoyamlLQTUyZF9xcUU5QV81eXpiOEhmc2dzX1NwWkxrVGk2Z0xoUWN6Q2ROTEpnWnhNa1E?oc=5",
+      "date": "2026-12-11",
+      "category": "ai"
+    },
+    {
+      "title": "ヤマザキマザック、顧客の技能継承を支援するAIエージェントの開発に着手",
+      "summary": "",
+      "source": "デジタルクロス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSQmFpZURnOE5rWnlLU294UDNqT1l5dlI3Wmxwb2pOdjJiMG5GMVJyY2Z4LWxTWlMyaGtoQWRXTUVaS1BzYlZELXVIVDZPdDN1VWZpemRqeVpxamQxd2c0cmphRQ?oc=5",
+      "date": "2026-12-11",
+      "category": "ai"
+    },
+    {
+      "title": "CIA 米AI企業に機密情報提供と報道 中国の開発状況など共有 政府方針を転換か",
+      "summary": "",
+      "source": "テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iWWk2bGpLbWdSYno5M0twZlVIcF92dDhzRElyM2dKZ3dGbDV4R1hQdjl1ZmZuNmVUSWc5UmVsRUVGLXBKTEZyb3IwRDVSREZMMnhDc1ZERm5wMlBGdGc0U0pDb1A0TFFvclp4Y3htTS1QODA5eERmWVVn?oc=5",
+      "date": "2026-12-11",
+      "category": "ai"
+    },
+    {
+      "title": "中国 AIが雇用に与える影響のモニタリング強化 AIガバナンス確立の方針も",
+      "summary": "",
+      "source": "au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MSWZ6NE9Bekg0SHVSSG4yQlQwaVBPVHdYbTl2ajZDWFpzT2Zxa0hFc3YxajZ4bWwwblVhdzc2Z3dCcUdvMnVvc0FtdmFMbGtyN0dRU3VQYXpOTC05eS05ZVFlV2hOTzI2clhEVXlB?oc=5",
       "date": "2026-12-10",
       "category": "ai"
     },
     {
-      "title": "東証反発、終値は5万9814円 米半導体株高でAI関連に買い",
-      "summary": "終値は前日比終値は前日比459円05銭高の5万9814円04銭の5万9814円04銭。 東証株価指数 （TOPIX）は23.72ポイント高の3894.61。出来高は約22億9288万株だった。",
-      "source": "47NEWS",
-      "url": "https://www.47news.jp/15359376.html",
+      "title": "知能でAIに勝てない時代、再定義すべき「人間の尊厳と目的」",
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Qd3JldGxNZzdkTXMzUGdhdXF2SE5ydlRabGRGX3VRREp6Z0VBX0pXbks2alJPU3dDLV9MVURscV9BZFR4NEh1TzlrQXpIdEdKbmotY3AxeUFLX0ZGT3JGTVhYRDdSbXNhTV9WY0dPUy13Q2Fka05uT1NEZTJBY3c?oc=5",
       "date": "2026-12-10",
       "category": "ai"
     },
     {
-      "title": "繰り返し編集対応の画像生成AI「Ideogram 4.6」の重み公開。24GBのGPUで ...",
-      "summary": "手元のPCで動作する画像生成AIの選択肢がまた1つ増えた。Ideogramは12月9日(カナダ時間)、画像生成AI「Ideogram 4.6」のオープンウェイト(モデルの重み)版「Ideogram 4.6 dev」をHugging …",
-      "source": "PC Watch on MSN",
-      "url": "https://www.msn.com/ja-jp/technology/artificial-intelligence/%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E7%B7%A8%E9%9B%86%E5%AF%BE%E5%BF%9C%E3%81%AE%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90ai-ideogram-4-6-%E3%81%AE%E9%87%8D%E3%81%BF%E5%85%AC%E9%96%8B-24gb%E3%81%AEgpu%E3%81%A7%E5%8B%95%E4%BD%9C/ar-AA2jf6LV",
-      "date": "2026-12-10",
-      "category": "ai"
-    },
-    {
-      "title": "画像生成AI「Midjourney」思考モード、4Kアップスケーラー搭載で便利に",
-      "summary": "画像生成AIのMidjourneyは12月9日、最新モデル「V9」を公開した。",
-      "source": "ASCII.jp on MSN",
-      "url": "https://www.msn.com/ja-jp/technology/artificial-intelligence/%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90ai-midjourney-%E6%80%9D%E8%80%83%E3%83%A2%E3%83%BC%E3%83%89-4k%E3%82%A2%E3%83%83%E3%83%97%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%A9%E3%83%BC%E6%90%AD%E8%BC%89%E3%81%A7%E4%BE%BF%E5%88%A9%E3%81%AB/ar-AA2jfv5I",
-      "date": "2026-12-10",
-      "category": "ai"
-    },
-    {
-      "title": "ヴァレオ、英WayveとAI運転支援で提携 量産車向けに供給",
-      "summary": "フランスの自動車部品大手ヴァレオは10日、英自動運転技術開発のWayve（ウェイブ）と、人工知能（AI）を使った運転支援システムの開発・供給で提携すると発表した。開発するのは、出発地から目的地までの運転を支援する「レベル2++」の自動運転システムだ。",
-      "source": "日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC108MV0Q6A211C2000000/",
-      "date": "2026-12-10",
-      "category": "ai"
-    },
-    {
-      "title": "AIリスク管理へ米中が予備的協議、ルビオ国務長官「協力できる ...",
-      "summary": "【読売新聞】 【ワシントン＝阿部真司】米国のルビオ国務長官は９日の記者会見で、米国と中国がＡＩ（人工知能）のリスク管理に向けた予備的な協議を実施してきたと明らかにした。米中がＡＩに関する共通の懸念に「協力できる分野もある」と述べ、協 …",
-      "source": "読売新聞オンライン",
-      "url": "https://www.yomiuri.co.jp/world/20261210-GYT1T00308/",
-      "date": "2026-12-10",
-      "category": "ai"
-    },
-    {
-      "title": "AIと人間の知能は何が違うのか？物理学者・田口善弘教授が考えるAI時代の生き方",
-      "summary": "1956年に開催されたダートマス会議で「人工知能（AI）」という概念が初めて提唱されて以来、AIは進化を続けてきた。音声認識や画像認識といった技術はすでに広く実用化され、なかでも、ChatGPTをはじめとする生成AIの登場によって、AIは一気に身近な存在となった。",
-      "source": "ダイヤモンド・オンライン on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/ai%E3%81%A8%E4%BA%BA%E9%96%93%E3%81%AE%E7%9F%A5%E8%83%BD%E3%81%AF%E4%BD%95%E3%81%8C%E9%81%95%E3%81%86%E3%81%AE%E3%81%8B%E7%89%A9%E7%90%86%E5%AD%A6%E8%80%85-%E7%94%B0%E5%8F%A3%E5%96%84%E5%BC%98%E6%95%99%E6%8E%88%E3%81%8C%E8%80%83%E3%81%88%E3%82%8Bai%E6%99%82%E4%BB%A3%E3%81%AE%E7%94%9F%E3%81%8D%E6%96%B9/ar-AA2jddLe",
-      "date": "2026-12-10",
-      "category": "ai"
-    },
-    {
-      "title": "【 財界BEST AI100 】AI Shift社長・米山結人「人とAIの協業実現で社会の ...",
-      "summary": "「シブヤ発グローバルAIンパニーになる」―─。企業のAI（人工知能）導入支援などを行うAI Shift。サイバーエージェントグループで培ったAI活用の実績を武器に成長している。同社のビジネスモデルと企業のAI活用の現状に迫る。コールセンター・・・ …",
-      "source": "マイナビニュース",
-      "url": "https://news.mynavi.jp/techplus/article/20261210-5525575/",
-      "date": "2026-12-10",
-      "category": "ai"
-    },
-    {
-      "title": "昭和に逆戻り?ゴルフ場が「チャメ（お子様）お断り」を本気で考え ...",
-      "summary": "「ゴルフ場は子供の行く場所ではない」。昭和の昔、世間の常識として認識されていた。現在ではジュニアゴルファーの受け入れが進んでいるのかと思いきや、実は逆行する流れもあるようだ。四六時中ゴルフ漬けのロマン派ゴルフ作家・篠原嗣典が語る。",
-      "source": "ALBA Net on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/%E6%98%AD%E5%92%8C%E3%81%AB%E9%80%86%E6%88%BB%E3%82%8A%E3%82%B4%E3%83%AB%E3%83%95%E5%A0%B4%E3%81%8C-%E3%83%81%E3%83%A3%E3%83%A1-%E3%81%8A%E5%AD%90%E6%A7%98-%E3%81%8A%E6%96%AD%E3%82%8A-%E3%82%92%E6%9C%AC%E6%B0%97%E3%81%A7%E8%80%83%E3%81%88%E5%A7%8B%E3%82%81%E3%81%9F%E8%A3%8F%E4%BA%8B%E6%83%85/ar-AA2jfEPN",
-      "date": "2026-12-10",
+      "title": "【米男子ゴルフ】石川遼は96位、細野勇策は119位と出遅れる 平田憲 ...",
+      "summary": "◆米男子プロゴルフツアー最終予選会 第１日（１０日、米フロリダ州ＴＰＣソーグラス・ダイズバレーＣ＝６８５０ヤード、ソーグラスＣＣ＝７０５４ヤード、いずれもパー７０）【写真】オンもオフも盛りだくさん！女子ゴルフ写真特集 米男子プロゴルフツアーの来季出場権をかけた最終予選会の第１ラウ…",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/1a8cea179556a58cde17b82f026d90550f3423e8",
+      "date": "2026-12-11",
       "category": "golf"
     },
     {
-      "title": "M21『ゴルフがつないだ出会い、タイでの代理店計画』−Malaysia ialah ...",
-      "summary": "マレーシアで働き出して半年の間に、シンガポールやシドニーでの仕事が始まった。僕は中国系のリンさんとサンプル作成、値段交渉等何となくやりながら、製品の事も覚えていった。そんな時に、タイで代理店をしたいと言う人をゴルフ仲間の長谷川さんから、紹介された。",
-      "source": "note",
-      "url": "https://note.com/masahigashiosaka/n/n221548a387c9",
-      "date": "2026-12-10",
+      "title": "男子ゴルフ最終予選会終了、高校生プロの松山茉生は２位突破…QTランキング上位30人を掲載",
+      "summary": "＜国内男子ゴルフツアー：最終予選会＞◇最終日◇11日◇千葉夷隅GC（7421ヤード、パー72）◇賞金総額500万円（優勝100万円）◇曇り、気温9・9度、北の風0・6メートル◇無観客男子の来季ツアー出場優先順位（QTランキング）を争う最終予選会は、4日間72ホールの戦いを終えた。",
+      "source": "日刊スポーツ on MSN",
+      "url": "https://www.msn.com/ja-jp/news/other/%E7%94%B7%E5%AD%90%E3%82%B4%E3%83%AB%E3%83%95%E6%9C%80%E7%B5%82%E4%BA%88%E9%81%B8%E4%BC%9A%E7%B5%82%E4%BA%86-%E9%AB%98%E6%A0%A1%E7%94%9F%E3%83%97%E3%83%AD%E3%81%AE%E6%9D%BE%E5%B1%B1%E8%8C%89%E7%94%9F%E3%81%AF%EF%BC%92%E4%BD%8D%E7%AA%81%E7%A0%B4-qt%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E4%B8%8A%E4%BD%8D30%E4%BA%BA%E3%82%92%E6%8E%B2%E8%BC%89/ar-AA2jkHjF",
+      "date": "2026-12-11",
       "category": "golf"
     },
     {
-      "title": "名キャディ杉澤伸章が語るPGAツアー最終予選会！ 優勝ラインは10〜15アンダー、速い芝が鍵【U-NEXT】",
-      "summary": "2027年シーズンのPGAツアー出場権を懸けた最終関門「PGAツアー Qスクール・ファイナルステージ（Qスクール最終予選会）」が、12月10日から13日までの4日間、米フロリダ州ポンテベドラビーチで開催される。",
+      "title": "【女子ゴルフ】岩永杏奈「1回しかない試合で優勝できて嬉しい ...",
+      "summary": "◇女子ゴルフ新人戦加賀電子カップ最終日（2026年12月11日 千葉県 グレートアイランド倶楽部＝6537ヤード、パー72） 今年のプロテスト合格者18人による新人戦の最終ラウンドが行われ、首位と3打差の2位から出た岩永杏奈（大阪桐蔭高3年）が7バーディー、3ボギーの68で回り…",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/29e245508af5d6ddaaf61e6ef5224f3acd2e1e5b",
+      "date": "2026-12-11",
+      "category": "golf"
+    },
+    {
+      "title": "女子ゴルフ新人18歳、初賞金72万円は「貯金します（笑）。これから ...",
+      "summary": "国内女子ゴルフのJLPGA新人戦加賀電子カップ最終日が11日、千葉・グレートアイランドCで開催された。最終プロテストに一発で合格した身長172センチの戸高玲奈（ルネサンス高3年）は、通算2オーバーの12位で大会を終えた。",
+      "source": "THE ANSWER",
+      "url": "https://the-ans.jp/news/763414/",
+      "date": "2026-12-11",
+      "category": "golf"
+    },
+    {
+      "title": "【女子ゴルフ】清水心結は2位で賞金180万円獲得 後半3ボギーで惜敗 ...",
+      "summary": "◆国内女子ゴルフ新人戦・加賀電子カップ 最終日（１１日、千葉・グレートアイランドＣ＝６５３７ヤード、パー７２）【写真】オンもオフも盛りだくさん！女子ゴルフ写真特集 １１月の最終プロテスト合格者（３人欠場）１８人による新人戦の最終ラウンドが行われ、単独首位で出た清水心結（みゆ、東京…",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/b56d3a4524c6eb3681e8e55f9f2563a30e6041bd",
+      "date": "2026-12-11",
+      "category": "golf"
+    },
+    {
+      "title": "自称プロに騙されYouTube独学で練習 19歳でゴルフを始めたジョン ...",
+      "summary": "千葉県の千葉夷隅ゴルフクラブ（7421ヤード・パー72）で開催された、来季の国内男子ツアー出場権を懸けた「2026年JGTOファイナルQT」は12月11日に最終ラウンドが行われ、韓国のジョン・ハンミルが「66」をマーク。",
       "source": "みんなのゴルフダイジェスト on MSN",
-      "url": "https://www.msn.com/ja-jp/sports/golf/%E5%90%8D%E3%82%AD%E3%83%A3%E3%83%87%E3%82%A3%E6%9D%89%E6%BE%A4%E4%BC%B8%E7%AB%A0%E3%81%8C%E8%AA%9E%E3%82%8Bpga%E3%83%84%E3%82%A2%E3%83%BC%E6%9C%80%E7%B5%82%E4%BA%88%E9%81%B8%E4%BC%9A-%E5%84%AA%E5%8B%9D%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AF10-15%E3%82%A2%E3%83%B3%E3%83%80%E3%83%BC-%E9%80%9F%E3%81%84%E8%8A%9D%E3%81%8C%E9%8D%B5-u-next/ar-AA2jfraa",
-      "date": "2026-12-10",
+      "url": "https://www.msn.com/ja-jp/sports/golf/%E8%87%AA%E7%A7%B0%E3%83%97%E3%83%AD%E3%81%AB%E9%A8%99%E3%81%95%E3%82%8Cyoutube%E7%8B%AC%E5%AD%A6%E3%81%A7%E7%B7%B4%E7%BF%92-19%E6%AD%B3%E3%81%A7%E3%82%B4%E3%83%AB%E3%83%95%E3%82%92%E5%A7%8B%E3%82%81%E3%81%9F%E3%82%B8%E3%83%A7%E3%83%B3-%E3%83%8F%E3%83%B3%E3%83%9F%E3%83%AB%E3%81%8C27%E5%B9%B4%E3%83%95%E3%83%AB%E3%82%B7%E3%83%BC%E3%83%89%E6%A8%A9%E3%82%92%E7%8D%B2%E5%BE%97-%E5%9B%BD%E5%86%85%E7%94%B7%E5%AD%90%E3%83%84%E3%82%A2%E3%83%BC/ar-AA2jkLyv",
+      "date": "2026-12-11",
       "category": "golf"
     },
     {
-      "title": "女子ゴルフ最大のサプライズ 西村優菜の米ツアー初Vが与えた勇気",
-      "summary": "2026年の米女子ゴルフで最大のサプライズだった。9月のウォルマートNWアーカンソー選手権で初日から首位を走り切った西村優菜の米女子ツアー初優勝。大会記録に並んだ通算21アンダーの最終スコアはもちろん、350位という大会前の西村の世界ランクの低さが一番の驚きだ。",
-      "source": "日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQODH080RQ0Y6A201C2000000/",
-      "date": "2026-12-10",
+      "title": "お値段24万2000円！ 女子ゴルフファンに向けた“年間観戦パス”誕生 わずか50枚の限定販売",
+      "summary": "日本女子プロゴルフ協会（JLPGA）は11日、2027年シーズンの対象大会を通年で観戦できる初の年間パス「JLPGA TOUR SEASON PASS 2027」の発売を発表した。価格は24万2000円（税込）で、50枚限定となる。",
+      "source": "e!Golf（イーゴルフ） on MSN",
+      "url": "https://www.msn.com/ja-jp/news/other/%E3%81%8A%E5%80%A4%E6%AE%B524%E4%B8%872000%E5%86%86-%E5%A5%B3%E5%AD%90%E3%82%B4%E3%83%AB%E3%83%95%E3%83%95%E3%82%A1%E3%83%B3%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F-%E5%B9%B4%E9%96%93%E8%A6%B3%E6%88%A6%E3%83%91%E3%82%B9-%E8%AA%95%E7%94%9F-%E3%82%8F%E3%81%9A%E3%81%8B50%E6%9E%9A%E3%81%AE%E9%99%90%E5%AE%9A%E8%B2%A9%E5%A3%B2/ar-AA2jk8XV",
+      "date": "2026-12-11",
       "category": "golf"
     },
     {
-      "title": "女子ゴルフ年間女王の桑木志帆「ともに世界へ羽ばたけるように ...",
-      "summary": "女子ゴルフで日本ツアー年間女王に輝いた桑木志帆が10日、東京都内の全日本空輸（ANA）本社でスポンサー契約の発表記者会見に臨み「ANAさんとともに世界へ羽ばたけるよう頑張る」と語った。今夏の全英女子オープンでメジャー制覇を果たし、来季は米ツアーを主戦場とする。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261210-S3N6AKMLHZIUDOUZW22AXPF6BY/",
-      "date": "2026-12-10",
+      "title": "平田7位発進、石川は96位 米男子ゴルフ最終予選会",
+      "summary": "米男子ゴルフの来季ツアー出場権を懸けた最終予選会は１０日、フロリダ州ポンテベドラビーチにあるＴＰＣソーグラスなどの２コース（ともにパー７０）で第１ラウンドが行われ、平田憲聖が６６で回り、トップと２打差の７位発進した。",
+      "source": "朝日新聞デジタル",
+      "url": "https://www.asahi.com/articles/GCO2026121101001716.html",
+      "date": "2026-12-11",
       "category": "golf"
     },
     {
-      "title": "女子ゴルフ 桑木志帆 来季アメリカツアー本格参戦へ抱負",
-      "summary": "今シーズン、女子ゴルフの国内ツアーで初めての年間女王に輝き、海外メジャー大会の全英女子オープンで優勝した桑木志帆選手が会見し、「日本の皆さんに勇気や希望を与えるプレーをして優勝を目指したい」と来シーズ… …",
-      "source": "news.web",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89714",
-      "date": "2026-12-10",
-      "category": "golf"
-    },
-    {
-      "title": "【女子ゴルフ】桑木志帆がANAから「ロス五輪で凄い色のメダルを ...",
-      "summary": "女子ゴルフの年間女王に輝いた桑木志帆（23＝大和ハウス工業）がANAとスポンサー契約を結び10日、都内で会見した。同社の印象について、8月のAIG全英女子オープンで優勝した後に帰国する際のエピソードを披露した。",
-      "source": "スポニチ",
-      "url": "https://www.sponichi.co.jp/sports/news/2026/12/10/articles/20261210s00043000288000c.html",
-      "date": "2026-12-10",
-      "category": "golf"
-    },
-    {
-      "title": "高校3年の松山茉生が「67」で22位から3位へ急浮上、国内男子ゴルフ ...",
-      "summary": "男子の来季ツアーの出場優先順位を争う最終予選会は4日間72ホールの戦いとなり、その第3ラウンドが終了。開幕直前にプロ転向を宣言した松山茉生（まお、18＝福井工… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com） …",
-      "source": "日刊スポーツ",
-      "url": "https://www.nikkansports.com/sports/golf/news/202612100001343.html",
-      "date": "2026-12-10",
-      "category": "golf"
-    },
-    {
-      "title": "ボウリング映画『Spare Queens』が香港で公開！2人の女性ボウラーの再 ...",
-      "summary": "ボウリングを題材にした香港映画『Spare Queens（原題：大分瓶）』が、11月26日から香港とマカオで劇場公開された。香港の人気女優ステフィー・タン（鄧麗欣）とクリッシー・チャウ（周秀娜）が主演を務め、かつて香港のボウリング界で活躍した2人の女性ボウラーの再会と再挑戦を描い…",
+      "title": "ボウリングにもドーピング検査がある！2027年の新規程施行を前にIBF ...",
+      "summary": "国際ボウリング連盟（IBF）は、2027年1月1日から施行される新たな世界アンチ・ドーピング規程（World Anti-Doping Code）および国際基準について、選手に向けた情報を発信した。",
       "source": "bowling-agent.com",
-      "url": "https://bowling-agent.com/2026/12/09/4378/",
-      "date": "2026-12-09",
+      "url": "https://bowling-agent.com/2026/12/10/4388/",
+      "date": "2026-12-10",
       "category": "bowling"
     },
     {
@@ -169,14 +169,6 @@
       "source": "note",
       "url": "https://note.com/uchijyu/n/n0dcb966e3b3c",
       "date": "2026-12-07",
-      "category": "bowling"
-    },
-    {
-      "title": "釜利谷高ボウリング部 団体戦で県優勝 ペアは全国出場へ 横浜市 ...",
-      "summary": "10月31日・11月1日に江の島ボウリングセンターで行われた「第64回神奈川県高等学校総合体育大会ボウリング競技」で、県立釜利谷高校ボウリング部が男子学校対抗で優勝（30ゲームトータル６４９７ピン）を果たした。",
-      "source": "タウンニュース on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/%E9%87%9C%E5%88%A9%E8%B0%B7%E9%AB%98%E3%83%9C%E3%82%A6%E3%83%AA%E3%83%B3%E3%82%B0%E9%83%A8-%E5%9B%A3%E4%BD%93%E6%88%A6%E3%81%A7%E7%9C%8C%E5%84%AA%E5%8B%9D-%E3%83%9A%E3%82%A2%E3%81%AF%E5%85%A8%E5%9B%BD%E5%87%BA%E5%A0%B4%E3%81%B8-%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%87%91%E6%B2%A2%E5%8C%BA-%E6%A8%AA%E6%B5%9C%E5%B8%82%E7%A3%AF%E5%AD%90%E5%8C%BA/ar-AA2iXSLL",
-      "date": "2026-12-06",
       "category": "bowling"
     },
     {
@@ -193,6 +185,14 @@
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/ba7ba25612a9a8e17346dd11e8b7a4edd2734686",
       "date": "2026-12-05",
+      "category": "bowling"
+    },
+    {
+      "title": "ボウリングもカラオケも食事も！1人3,000円で7つの楽しみを満喫 ...",
+      "summary": "［MKグループ］～12月25日までの期間限定！LINE登録で2,700円に。家族や友人と6種類のアクティビティと食事を楽しめる新レジャープラン～京都・MKボウル上賀茂の期間限定レジャープラン「MK PLAY PASS」MKボウル上賀茂（京都市北区）では、ボウリングやカラオケ、卓球…",
+      "source": "時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?k=000000133.000051512&g=prt",
+      "date": "2026-12-03",
       "category": "bowling"
     },
     {
@@ -220,6 +220,30 @@
       "category": "bowling"
     },
     {
+      "title": "キャンプに縁日、ハロウィンも! ファンとの絆を深めたコールマン ...",
+      "summary": "コールマンが手がける宿泊型キャンプイベント「The Coleman Camp 2026」が、2026年10月30日から11月1日までの3日間、埼玉県秩父郡長瀞町の「リバーサイド長瀞オートキャンプ場」で開催された。",
+      "source": "ウォーカープラス on MSN",
+      "url": "https://www.msn.com/ja-jp/entertainment/music/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E3%81%AB%E7%B8%81%E6%97%A5-%E3%83%8F%E3%83%AD%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%82-%E3%83%95%E3%82%A1%E3%83%B3%E3%81%A8%E3%81%AE%E7%B5%86%E3%82%92%E6%B7%B1%E3%82%81%E3%81%9F%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%9E%E3%83%B3%E6%97%A5%E6%9C%AC50%E5%91%A8%E5%B9%B4%E3%81%AE%E7%A5%AD%E5%85%B8-the-coleman-camp-2026-%E3%82%92%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88/ar-AA2jkDuN",
+      "date": "2026-12-11",
+      "category": "camp"
+    },
+    {
+      "title": "マイナス11℃の白馬で雪中キャンプ 電気毛布と薪ストーブに人工薪 ...",
+      "summary": "YouTubeチャンネル『ちゃんねるいのば』は、アウトドア好きな夫婦がキャンプを楽しむ様子を日々発信しています。2026年2月7日に投稿された動画では、“10年に一度”と言われた最強寒波の中で雪中キャンプに挑戦。いったいどのような体験になったのでしょうか。",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/918af39c12cca0b2c26f8d031a1ea14dd666e96a",
+      "date": "2026-12-10",
+      "category": "camp"
+    },
+    {
+      "title": "【2027年新作速報】SOTO初の“約40g手のひらギア”が登場！人気の ...",
+      "summary": "記事全文を読む場合にはCAMP HACKオリジナルサイトへ ※発売日、価格、スペック等は予告なく変更となる恐れがあります。ご了承ください。 SOTOの2027年新製品展示会にお邪魔してきました！ キャンプシーンは冬本番を迎えようとしていますが、アウトドア業界は早くも来年に向けて動…",
+      "source": "イチオシ on MSN",
+      "url": "https://www.msn.com/ja-jp/lifestyle/shopping/2027%E5%B9%B4%E6%96%B0%E4%BD%9C%E9%80%9F%E5%A0%B1-soto%E5%88%9D%E3%81%AE-%E7%B4%8440g%E6%89%8B%E3%81%AE%E3%81%B2%E3%82%89%E3%82%AE%E3%82%A2-%E3%81%8C%E7%99%BB%E5%A0%B4-%E4%BA%BA%E6%B0%97%E3%81%AE-%E3%82%AB%E3%82%B3%E3%83%A0-%E6%96%B0%E9%A1%94%E3%81%AA%E3%81%A9%E6%B3%A8%E7%9B%AE%E3%81%AE7%E9%81%B8/ar-AA2jfiSl",
+      "date": "2026-12-10",
+      "category": "camp"
+    },
+    {
       "title": "キャンプ歴は浅いけどハイラックスをオーバーランド仕様に ...",
       "summary": "こんにちは！普段は「トヨタ ハイラックス」と「ジムニーJB64」の2台体制で、週末のアウトドアを楽しんでいる者です。 いきなり正直に告白すると、私のキャンプ歴はまだ10回未満。いわゆる「ベテランキャンパー」ではありません。",
       "source": "note",
@@ -228,26 +252,10 @@
       "category": "camp"
     },
     {
-      "title": "【最新号発刊】冬キャンプ＆車中泊、こだわりの愛車を特集 ...",
-      "summary": "モトメガネカーズの最新号となるVol.14（2026年12月号）が発刊されました！ 今回も“遊び特化型クルマ情報誌”として、車中泊を取り入れた冬キャンプの楽しみ方や、オーナーこだわりの愛車紹介など、クルマと一緒に遊びたくなるコンテンツをたっ …",
-      "source": "モトメガネ",
-      "url": "https://www.motomegane.com/car_news/news_flash/motomegane_cars_vol14_20261210",
-      "date": "2026-12-10",
-      "category": "camp"
-    },
-    {
-      "title": "【2027年新作速報】SOTO初の“約40g手のひらギア”が登場！人気の ...",
-      "summary": "記事全文を読む場合にはCAMP HACKオリジナルサイトへ ※発売日、価格、スペック等は予告なく変更となる恐れがあります。ご了承ください。 SOTOの2027年新製品展示会にお邪魔してきました！ キャンプシーンは冬本番を迎えようとしていますが、アウトドア業界は早くも来年に向けて動…",
-      "source": "イチオシ on MSN",
-      "url": "https://www.msn.com/ja-jp/food-and-drink/barbecues-and-grilling/2027%E5%B9%B4%E6%96%B0%E4%BD%9C%E9%80%9F%E5%A0%B1-soto%E5%88%9D%E3%81%AE-%E7%B4%8440g%E6%89%8B%E3%81%AE%E3%81%B2%E3%82%89%E3%82%AE%E3%82%A2-%E3%81%8C%E7%99%BB%E5%A0%B4-%E4%BA%BA%E6%B0%97%E3%81%AE-%E3%82%AB%E3%82%B3%E3%83%A0-%E6%96%B0%E9%A1%94%E3%81%AA%E3%81%A9%E6%B3%A8%E7%9B%AE%E3%81%AE7%E9%81%B8/ar-AA2jfiSl",
-      "date": "2026-12-10",
-      "category": "camp"
-    },
-    {
-      "title": "【アウトドアスパイス調査】5割以上が「家庭料理でも活躍」と回答 ...",
-      "summary": "［株式会社NEXER Group］株式会社NEXER Group・アウトドアスパイスの使い方に関する調査■アウトドアスパイスの「使い方」に関する意識調査キャンプやBBQの食卓で、ひと振りするだけで料理の味が決まる「アウトドアスパイス」。",
+      "title": "【Glocusent】明かりがあれば、冒険は終わらない。冬のアウトドア ...",
+      "summary": "［Glocusent］冬キャンプ、星空観察、年末年始のアウトドアに。Glocusent Lightシリーズ2モデルを特集し、12月7日から1月7日まで、新年に見たい景色をテーマにしたプレゼントキャンペーンを開催。■ リード文澄んだ冬の星空、雪に包まれた山々、静かな湖畔で迎える朝。",
       "source": "時事ドットコム",
-      "url": "https://www.jiji.com/jc/article?k=000003820.000044800&g=prt",
+      "url": "https://www.jiji.com/jc/article?k=000000044.000184556&g=prt",
       "date": "2026-12-10",
       "category": "camp"
     },
@@ -260,6 +268,14 @@
       "category": "camp"
     },
     {
+      "title": "【アウトドアスパイス調査】5割以上が「家庭料理でも活躍」と回答 ...",
+      "summary": "今回の調査では、アウトドアスパイスの認知度は14.6％にとどまる一方、使用経験がある人の約8割が自宅での普段の料理に活用したことがあり、回答者全体の5割以上が「家庭料理でも活躍する調味料」だと考えていることがわかりました。",
+      "source": "PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000003820.000044800.html",
+      "date": "2026-12-10",
+      "category": "camp"
+    },
+    {
       "title": "栃木ホンダヒート、アウトドアライフストア「WILD-1」と ...",
       "summary": "栃木ホンダヒート（本田技研工業株式会社スポーツプロモーション部） 同じ宇都宮に根を張る地元企業と“BIND”。アウトドアとスポーツの垣根を越え、栃木に新たな熱狂を 栃木ホンダヒートはこの度、株式会社カンセキ（本社：栃木県宇都宮市）が展開するアウトドアライフストア「WILD-1」と…",
       "source": "ORICON NEWS",
@@ -268,27 +284,19 @@
       "category": "camp"
     },
     {
-      "title": "「LLBean」日本支社を閉鎖…キャンプブーム終わっても1兆円市場へ ...",
-      "summary": "日本で30年以上にわたって親しまれてきたアメリカ発の老舗アウトドアブランド「L.L.Bean（エル・エル・ビーン）」が、2027年2月をもって日本支社を閉鎖する。 キャンプブームは収束したものの、国内の主要アウトドア・レジャー関連企業の売上高は1兆円を突破。",
-      "source": "J-CAST ニュース on MSN",
-      "url": "https://www.msn.com/ja-jp/money/%E5%85%A8%E8%88%AC/llbean-%E6%97%A5%E6%9C%AC%E6%94%AF%E7%A4%BE%E3%82%92%E9%96%89%E9%8E%96-%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E3%83%96%E3%83%BC%E3%83%A0%E7%B5%82%E3%82%8F%E3%81%A3%E3%81%A6%E3%82%821%E5%85%86%E5%86%86%E5%B8%82%E5%A0%B4%E3%81%B8%E6%8B%A1%E5%A4%A7%E3%81%AA%E3%81%AE%E3%81%AB-%E3%82%A2%E3%82%A6%E3%83%88%E3%83%89%E3%82%A2%E6%A5%AD%E7%95%8C%E3%81%A7%E9%80%B2%E3%82%80%E6%B7%98%E6%B1%B0/ar-AA2j4QG6",
-      "date": "2026-12-08",
-      "category": "camp"
+      "title": "アップル「iPhone Duo」耐久テスト、開閉100万回を達成 まだまだ続く",
+      "summary": "米CNETが独自に製作した試験装置「Fold-a-Phone」で、Appleの「iPhone Duo」を連続で開閉する耐久試験は7週目に入り、米国時間12月10日には開閉回数が100万回に達した。",
+      "source": "CNET Japan",
+      "url": "https://japan.cnet.com/article/35256223/",
+      "date": "2026-12-11",
+      "category": "apple"
     },
     {
-      "title": "廃校×キャンプで関係人口づくり。地域の食材・観光資源を活用し ...",
-      "summary": "「伊豆の極（ごく）めし」は、静岡県西伊豆町・松崎町・南伊豆町の3町からなる伊豆西南海岸エリアの食や自然の魅力を全国に届けるため、2024年に発足した観光誘客プロジェクトです。",
-      "source": "PR TIMES",
-      "url": "https://prtimes.jp/main/html/rd/p/000000049.000029427.html",
-      "date": "2026-12-08",
-      "category": "camp"
-    },
-    {
-      "title": "iPhone 18 Proは普段使いにおすすめ？A20 Pro・可変絞りカメラ・最長 ...",
-      "summary": "※この記事にはアフィリエイトリンクが含まれます 「カメラも電池持ちも妥協したくない。でもPro Maxは大きくて重い」 そんな人に注目されているのが、iPhone 18 Proです。",
-      "source": "note",
-      "url": "https://note.com/crisp_frog6853/n/nc91880bdb49e",
-      "date": "2026-12-10",
+      "title": "iPhoneをローンで購入できる「Managed Financing」をAppleが発表、滞納するとアプリがブロックされることも",
+      "summary": "Appleが一部地域向けに、金融機関のローンを利用してiPhoneを購入できるようにする「Managed Financing」を発表しました。まずは南アフリカ向けに提供されます。",
+      "source": "GIGAZINE on MSN",
+      "url": "https://www.msn.com/ja-jp/news/other/iphone%E3%82%92%E3%83%AD%E3%83%BC%E3%83%B3%E3%81%A7%E8%B3%BC%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B-managed-financing-%E3%82%92apple%E3%81%8C%E7%99%BA%E8%A1%A8-%E6%BB%9E%E7%B4%8D%E3%81%99%E3%82%8B%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8C%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%81%95%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%82%82/ar-AA2jj6GF",
+      "date": "2026-12-11",
       "category": "apple"
     },
     {
@@ -308,18 +316,10 @@
       "category": "apple"
     },
     {
-      "title": "iPhone Duoは27年使える？開閉耐久テストから製品寿命を考察",
-      "summary": "米メディアCNETが実施しているiPhone Duoの耐久テストで、開閉回数が100万回に迫っています。1日100回開閉すると仮定した場合、約27年分に相当する回数です。",
+      "title": "iPhone Duoの生産ラインを大幅縮小か〜在庫改善の一方で減産情報",
+      "summary": "これまでの市場動向を振り返ると、iPhone Duoは発売直後に初期在庫が品薄となり、Appleオンラインストアのお届け予定日が2027年1月23日まで延びました。",
       "source": "iPhone Mania",
-      "url": "https://iphone-mania.jp/iphone18-609884/",
-      "date": "2026-12-10",
-      "category": "apple"
-    },
-    {
-      "title": "AppleがiPhoneのカメラを作るグルノーブルの拠点を公開、iPhone 18 Proの ...",
-      "summary": "Appleは2026年12月、フランスのグルノーブルにある開発拠点の中を公開しました。iPhoneのカメラのセンサー・レンズ・レーザーを開発しており、iPhone 18 Proの画面下のFace IDやiPhone Duoの近接センサー、LiDARもここから生まれたと説明していま…",
-      "source": "Smart Watch Life",
-      "url": "https://www.smartwatchlife.jp/106258/",
+      "url": "https://iphone-mania.jp/iphone18-609843/",
       "date": "2026-12-10",
       "category": "apple"
     },
@@ -327,7 +327,7 @@
       "title": "アップル「20周年記念iPhone」完全ベゼルレスは困難か コストと ...",
       "summary": "アップルが2027年秋に発売するとうわさの「20周年記念iPhone」は、本当の意味でベゼルのないデザインになる可能性が低くなりつつあるという。",
       "source": "ASCII.jp on MSN",
-      "url": "https://www.msn.com/ja-jp/news/techandscience/%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB-20%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5iphone-%E5%AE%8C%E5%85%A8%E3%83%99%E3%82%BC%E3%83%AB%E3%83%AC%E3%82%B9%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%8B-%E3%82%B3%E3%82%B9%E3%83%88%E3%81%A8%E6%AD%A9%E7%95%99%E3%81%BE%E3%82%8A%E3%81%8C%E5%A3%81%E3%81%AB/ar-AA2jbUtZ",
+      "url": "https://www.msn.com/ja-jp/technology/tech-companies/%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB-20%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5iphone-%E5%AE%8C%E5%85%A8%E3%83%99%E3%82%BC%E3%83%AB%E3%83%AC%E3%82%B9%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%8B-%E3%82%B3%E3%82%B9%E3%83%88%E3%81%A8%E6%AD%A9%E7%95%99%E3%81%BE%E3%82%8A%E3%81%8C%E5%A3%81%E3%81%AB/ar-AA2jbUtZ",
       "date": "2026-12-09",
       "category": "apple"
     },
@@ -340,75 +340,75 @@
       "category": "apple"
     },
     {
-      "title": "Face IDのiPhoneもApple Watchですぐロック解除？ iPhone Duoと同じ仕組みを ...",
-      "summary": "Face IDのiPhoneでも、顔の認識を待たずにApple Watchでロックを解除する機能をAppleが試していたと9to5Macが報道。iPhone Duoと同じ仕組みで、今はマスクなどで顔が隠れたときだけ動く解除がすぐ使えるようになるかも。",
-      "source": "Smart Watch Life",
-      "url": "https://www.smartwatchlife.jp/105756/",
+      "title": "Apple Intelligenceを使わない人に最新iPhoneは必要なのか？──AI時代だ ...",
+      "summary": "Appleは近年、iPhoneの新機能としてApple Intelligenceを積極的にアピールしている。 文章の生成や校正、通知の要約、画像生成、写真編集、進化したSiriなど、AIによってスマートフォンの使い方そのものを変えようとしている。 しかし、ここで一つ疑問がある。",
+      "source": "note",
+      "url": "https://note.com/akausa28/n/nb172372e1a99",
       "date": "2026-12-08",
       "category": "apple"
     },
     {
-      "title": "上の舞台を見据える中村泰平の奮起に期待/ボートレース津",
-      "summary": "ボートレース津の「中日スポーツ高虎杯争奪戦」は11日に予選2日目が行われる。 中村泰平は今年3Vと自己最高回数をマーク。「来年はSGの権利が取りたいですね。その手応えは掴めたと思う」と振り返る。今節と次走の唐津を制して5Vとしても、勝率的に来年のクラシック出場は難しい。",
+      "title": "【ボートレース】松田真実はあえて気負わず準優勝負駆けへ「厳しい条件だし気楽に行きます／尼崎",
+      "summary": "",
+      "source": "日刊スポーツ",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdnFORGlMUEkybzVpa042eXhuVkV3VmNUQzExV183MmlYa0tULUo3OEZoMElaLWJXc1Q4amdoUUhvY0tqZFY4TVNFTG9YVUFBZGxqVThVWDhQYzJKcGRxMUs5ZWRadXFLN29sVEhpT05xM3lJdzJTWnVZVnhGeE05dFZhdnR3SUpQX2J2REZaSXR3WUk?oc=5",
+      "date": "2026-12-11",
+      "category": "boatrace"
+    },
+    {
+      "title": "トップ富永夏哉人が予選ラストで試練の6枠戦に挑む/ボートレース戸田（マクール）",
+      "summary": "",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/1de22e454ae203e6bdd98ee2b418f316c0618832",
-      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9URVZEMkRNbnBNRHRqQVdSU0Y5SjFDbHVOMXlVNkxMVGxHekdZWUlXbG9kZ1gwcGZHekt5R2M2QTRHZ2h3clllYmlFTVdBV3JmeFFCcHdKcEl2cDItVm5PSFVBaVp0cGR0VTE1R3IwdnZ4bTVMbDhSZFlHTEJzREE?oc=5",
+      "date": "2026-12-11",
       "category": "boatrace"
     },
     {
-      "title": "【津ボート】広中智紗衣が調整ズバリで10R快勝「予選突破目指し ...",
-      "summary": "「高虎杯争奪戦」（１０日、津） １０Ｒで行われたオール女子戦は、広中智紗衣（４５）＝東京・８８期・Ａ２＝がインからきっちり逃げ切って勝利を収めた。「ペラが全然合ってなかったけど、ペラを叩き直した後半はすごく乗りやすくなりました。伸びは少し弱 …",
-      "source": "デイリースポーツ",
-      "url": "https://www.daily.co.jp/horse/boatrace/09/2026/12/10/0021123380.shtml",
-      "date": "2026-12-10",
+      "title": "【BOATRACE】尼崎プリンセスカップ 大山千広が逆転の予選トップ通過! 今年6VでのSG切符へ勝負",
+      "summary": "",
+      "source": "スポーツナビ",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wT1IybHBNYTYzaW1sZVZMUUZSRXI2bW44THZJeUxmeV9BNFY3Rzk4U2w2aFJyb3N6VmFlVG9Gd3d3LWJSeFRhVVRxcVhnclo2SGlZS3dWd29ycW5zbFhuTDY4c21jdngtSHZLNGREdFp5Rkk?oc=5",
+      "date": "2026-12-11",
       "category": "boatrace"
     },
     {
-      "title": "ボートレース2026/12/10(木) 全国12会場・全144R完全事前予測【期間限定 ...",
-      "summary": "おはようございます。 ​酔です。 ​本日2026年12月10日(木)に開催される全国12会場・全144レースの完全事前予測データ【AQS V19.2】を公開します。",
-      "source": "note",
-      "url": "https://note.com/yohzan/n/nf9a436e32512",
-      "date": "2026-12-10",
+      "title": "【住之江ボート スポニチ杯争奪・住之江選手権競走】森竜也 OKサイン",
+      "summary": "",
+      "source": "スポニチ Sponichi Annex",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPXzFRLW9Nd2gtemhoMkx3OG1DdkpVSWlTRVdxbTNtb1JDd2d1TW84TWxWSnZITmU0TUNIS1FHakRmbG9TaGkxZXdpRFc5ZWp2YnZ4MjBoR1dlWWM5LVN3ejVaZ3hZb3A0ZDdoenZodHkwRmhTOHhrckVqeXN0aEtTZnZmcG5VSW4zc0RqYw?oc=5",
+      "date": "2026-12-11",
       "category": "boatrace"
     },
     {
-      "title": "ボートレース大村グランプリに向け新観覧エリア登場 業界初となる ...",
-      "summary": "ボートレース大村で１５日（火）に開幕する賞金王決定戦、「ＳＧグランプリ」を前に、新たに拡張された観覧エリアがメディアに公開されました。牧山貴光記者：「今回注目されるのは、水面に近い屋外の観覧エリアです」約６０００人を収容できる新しい観覧エ… …",
-      "source": "NCC長崎文化放送",
-      "url": "https://www.ncctv.co.jp/news/article/17122156",
-      "date": "2026-12-10",
+      "title": "地元の末永祐輝が早くも気合パンパン/ボートレース徳山（マクール）",
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0za1lCdDZvU2E5aGYzaHVZNW9ERlExTGJzM2hsbUswOEQ3bm1YNEt3VERVWFpzSWlvU3FIU3BXemR6MGN2c2RsdUFyZk5HY3FETi1QbXIwbUpQNm1tY1NFaDNTUlpXaU5sX1U5cC1yNkZ1OU9JamNuLXJqNnVEbjA?oc=5",
+      "date": "2026-12-11",
       "category": "boatrace"
     },
     {
-      "title": "【ボートレース 女神にキュン】中村かなえ 乗り心地を大事に一歩ずつ",
-      "summary": "新期初戦のまるがめで優出と、上々の滑り出しを切った中村。今年2月の産休明けから徐々にリズムを上げているが、ここに至るまでの道のりは決して平たんではなかった。",
-      "source": "スポニチ",
-      "url": "https://www.sponichi.co.jp/gamble/news/2026/12/10/kiji/20261209s00053000222000c.html",
-      "date": "2026-12-10",
+      "title": "地元の末永祐輝が早くも気合パンパン",
+      "summary": "",
+      "source": "競艇マクール",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oZmRnT0JzRzhUYlRCWUR0RVVPcHZGVGZNWGFvTHM2YmNfZDR6anFONUYzLVZHSUpPZlFxcU52Yk9rQ25JLUstUw?oc=5",
+      "date": "2026-12-11",
       "category": "boatrace"
     },
     {
-      "title": "【からつボート さとふる杯】百武翔「回り足は良かったけど」",
-      "summary": "痛恨の大敗だった。百武翔（33＝佐賀）の初日は、6Rで2号艇の一回走り。1マークは差しを狙ったが、ボートが跳ねて引き波に入りバックは5番手。道中でもいいところなく6着に終わった。 「回したら回り足は良かったけど、直線で下がったので、止め直しました。ターン回りが良くなかったですね。",
-      "source": "スポニチ",
-      "url": "https://www.sponichi.co.jp/gamble/news/2026/12/10/articles/20261210s00053000324000c.html",
-      "date": "2026-12-10",
+      "title": "吉川貴仁が三国連覇を達成",
+      "summary": "",
+      "source": "競艇マクール",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xd2szTVN3dFZ4aXVEUGNhR2lqWDcwOXNUOGU3LU1JOTlHRkdBSUtQb0FrMDRVYUZvR0VacEF4bm9XWWlFMmVMYw?oc=5",
+      "date": "2026-12-11",
       "category": "boatrace"
     },
     {
-      "title": "【蒲郡市】ボートレース蒲郡に降臨した「はるな愛×アレン様 ...",
-      "summary": "以前こちらの記事でもご紹介した、ボートレース蒲郡の超豪華スペシャルイベント「東海テレビ presents はるな愛×アレン様 好き勝手言ぅょﾈ」（2026年12月10日開催）に、実際に行ってきました〜！",
-      "source": "toyokawa-gamagori.goguynet",
-      "url": "https://toyokawa-gamagori.goguynet.jp/2026/12/10/post-29700/",
-      "date": "2026-12-10",
-      "category": "boatrace"
-    },
-    {
-      "title": "【芦屋ボート】白星発進の小柳勝希は機も好感触「バランスが取れ ...",
-      "summary": "ボートレース芦屋の「ＢＴＳ日向開設１６周年記念」が１０日、開幕した。 小柳勝希（２０＝佐賀）が初日１回走りの５Ｒで白星発進を決めた。Ａ１の吉田凌太朗がインに構えるレースだったが、３コースからコンマ０８のトップＳを決めると、１Ｍはまくり差しハンドルから突き抜けた。",
-      "source": "東スポWEB",
-      "url": "https://www.tokyo-sports.co.jp/articles/-/412805",
-      "date": "2026-12-10",
+      "title": "【ボートレース】荒木颯斗が好枠デーものにし得点率２位タイ浮上「集中していくだけです」／戸田",
+      "summary": "",
+      "source": "日刊スポーツ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGYS1Pb0pzX21vTUdXaVg3eGp0RmhoWEdCRUQxc1V5dERNXzFmdVBmMGZyY3lLX1pSbUoyVUZaUVRxOTE0TzF3RTF2WWswLURSQTNkWXQteEMwU0pic0QzMmlYOWpDOFFxUzVLbDZxNF9SQ1Ex0gF8QVVfeXFMUF9TLW92ak01X3dtdWRRS0h1YlBaUThvVlkxUlRRTFNiNjZLb0J4NmZldXR3ajFlSm5WdlN4ekgyaHdWdWxybm5WZVctYzBTV1NCeGVoUnJyRjlFblJJRDZ5aU9janZxb2cxZjNCQVFndnBoOFNfNUVKRFl1Uw?oc=5",
+      "date": "2026-12-11",
       "category": "boatrace"
     }
   ]
