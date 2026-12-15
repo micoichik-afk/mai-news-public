@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 18:48 JST",
+  "generated_at": "2026-12-16 00:54 JST",
   "categories": [
     {
       "id": "ai",
@@ -28,132 +28,148 @@
   ],
   "articles": [
     {
-      "title": "新潟県企業の景況感、AI・半導体需要増で高水準 日銀12月短観",
-      "summary": "日銀新潟支店が14日発表した新潟県の企業短期経済観測調査（短観）で、県内企業の業況判断指数（DI）は全産業でプラス17となった。35年ぶりの高水準だった前回9月調査から横ばいだった。人工知能（AI）・半導体関連の好調な受注や価格転嫁による収益改善が景況感を下支えする構図が続く。",
-      "source": "日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOCC1451X0U6A211C2000000/",
-      "date": "2026-12-14",
+      "title": "成果に直結するAI適用業務の見極め方",
+      "summary": "齊藤氏は、AIの導入が進んでも効果が上がらない理由として、「業務・組織設計」と「AI活用能力」の2つの問題を挙げる。解決の出発点は業務の可視化にあり、まず業務を高い解像度で把握した上で、「業務」「組織」「人材」の3つの最適化を一体で進めるべきだという。",
+      "source": "日経BPスペシャル",
+      "url": "https://special.nikkeibp.co.jp/atclh/ONB/26/nblive_fall/signate/",
+      "date": "2026-12-15",
       "category": "ai"
     },
     {
-      "title": "NEC、AI部署運営に人の管理 稼働状況や仕事の品質監視も",
-      "summary": "ＮＥＣは１４日、人工知能（ＡＩ）で自律的に業務をこなす「ＡＩエージェント」だけで構成するＡＩ部署に、人間も関わって管理する仕組みを１２月から開始したと発表した。稼働状況や仕事の品質を別のＡＩが監視し、重要な判断は人が担う。",
-      "source": "南日本新聞",
-      "url": "https://373news.com/news/national/detail/2026121401001289/",
-      "date": "2026-12-14",
-      "category": "ai"
-    },
-    {
-      "title": "東北景況感3期連続で改善、生成AIや価格転嫁が支え 日銀12月短観",
-      "summary": "日銀仙台支店が14日発表した企業短期経済観測調査（短観）によると、東北6県の12月の景況感を示す業況判断指数（DI）は全産業でプラス12と、前回調査（9月）から5ポイント改善した。改善は3期連続で、2014年3月以来の高い水準だった。",
-      "source": "日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOCC143GA0U6A211C2000000/",
-      "date": "2026-12-14",
-      "category": "ai"
-    },
-    {
-      "title": "ＡＩ自動運転へ、国内道路の「対応すべき数百のシナリオ」整理…経産省が年度内にも「安全性」評価指針",
+      "title": "政府とオープンＡＩ、「サイバー防御」で連携強化…政府実務者に研修や演習・専門家の相互派遣など検討",
       "summary": "…",
       "source": "読売新聞オンライン on MSN",
-      "url": "https://www.msn.com/ja-jp/news/money/%EF%BD%81%EF%BD%89%E8%87%AA%E5%8B%95%E9%81%8B%E8%BB%A2%E3%81%B8-%E5%9B%BD%E5%86%85%E9%81%93%E8%B7%AF%E3%81%AE-%E5%AF%BE%E5%BF%9C%E3%81%99%E3%81%B9%E3%81%8D%E6%95%B0%E7%99%BE%E3%81%AE%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA-%E6%95%B4%E7%90%86-%E7%B5%8C%E7%94%A3%E7%9C%81%E3%81%8C%E5%B9%B4%E5%BA%A6%E5%86%85%E3%81%AB%E3%82%82-%E5%AE%89%E5%85%A8%E6%80%A7-%E8%A9%95%E4%BE%A1%E6%8C%87%E9%87%9D/ar-AA2jupCi",
-      "date": "2026-12-14",
+      "url": "https://www.msn.com/ja-jp/news/money/%E6%94%BF%E5%BA%9C%E3%81%A8%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%EF%BD%81%EF%BD%89-%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E9%98%B2%E5%BE%A1-%E3%81%A7%E9%80%A3%E6%90%BA%E5%BC%B7%E5%8C%96-%E6%94%BF%E5%BA%9C%E5%AE%9F%E5%8B%99%E8%80%85%E3%81%AB%E7%A0%94%E4%BF%AE%E3%82%84%E6%BC%94%E7%BF%92-%E5%B0%82%E9%96%80%E5%AE%B6%E3%81%AE%E7%9B%B8%E4%BA%92%E6%B4%BE%E9%81%A3%E3%81%AA%E3%81%A9%E6%A4%9C%E8%A8%8E/ar-AA2jBUcd",
+      "date": "2026-12-15",
       "category": "ai"
     },
     {
-      "title": "アンソロピックのアモデイCEO、AIが10年以内に人類を滅ぼす確率は ...",
-      "summary": "人工知能（AI）を開発するアンソロピック（Anthropic）のダリオ・アモデイ最高経営責任者（CEO）は、AIが10年以内に人類を滅ぼす確率は「10％よりずっと低い」との見方を示した。億万長者のアモデイは、米国時間2026年12月13日夜 …",
-      "source": "Forbes JAPAN",
-      "url": "https://forbesjapan.com/articles/detail/109719",
-      "date": "2026-12-14",
+      "title": "AI生成画像でやたらと目にする「いかにもAI」な欧文フリーフォント ...",
+      "summary": "「Slop Sans」と名付けられたこのフォントは、生成AIが作り出す画像でやたらと見かける、ペンキで殴り書きしたかのような斜体の欧文フォントを再現することを目指したフリーフォント。面白いのは、これをAIに生成させるのではなく、わざわざ1文字ずつ手作業でデザインしていることだ。",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2164786.html",
+      "date": "2026-12-15",
       "category": "ai"
     },
     {
-      "title": "GoogleのAI生成コンテンツ検出ツール「SynthID Detector」がC2PAに対応 ...",
-      "summary": "Googleが2026年12月10日、AIで生成されたコンテンツを検出するツール「SynthID Detector」をアップデートしました。従来の電子透かしによるAI生成コンテンツの検出に加え、画像・動画・音声の作成元や編集履歴などを記録する国際規格「C2PA」に対応し、コンテン…",
-      "source": "GIGAZINE on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/google%E3%81%AEai%E7%94%9F%E6%88%90%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E6%A4%9C%E5%87%BA%E3%83%84%E3%83%BC%E3%83%AB-synthid-detector-%E3%81%8Cc2pa%E3%81%AB%E5%AF%BE%E5%BF%9C-%E7%94%BB%E5%83%8F%E3%82%84%E5%8B%95%E7%94%BB%E3%81%AE%E4%BD%9C%E6%88%90%E5%85%83-%E7%B7%A8%E9%9B%86%E5%B1%A5%E6%AD%B4%E3%82%82%E7%A2%BA%E8%AA%8D%E5%8F%AF%E8%83%BD%E3%81%AB/ar-AA2jtAmG",
-      "date": "2026-12-14",
+      "title": "OpenAI初のAIデバイス、2027年第2四半期に量産開始し600万台出荷の可能性",
+      "summary": "OpenAIが開発を進めている初のコンシューマー向け人工知能（AI）ハードウェアデバイスについて、新たなサプライチェーン情報および事業計画に関する見通しを、アナリストのミンチー・クオ氏が伝えています。",
+      "source": "iPhone Mania",
+      "url": "https://iphone-mania.jp/apple-610204/",
+      "date": "2026-12-15",
       "category": "ai"
     },
     {
-      "title": "AIを使って3週間半で脚本を執筆!? 世界的ヒットシリーズ最新作の ...",
-      "summary": "『バッドボーイズ』最新作の脚本執筆に＜AI＞を活用か ウィル・スミスとマーティン・ローレンスがマイアミ市警のコンビ、マイク・ラーリーとマーカス・バーネットとして初タッグを組んでから30年以上。",
-      "source": "BANGER!!!（バンガー）",
-      "url": "https://www.banger.jp/news/195706/",
-      "date": "2026-12-14",
-      "category": "ai"
-    },
-    {
-      "title": "日経平均は急反発、米AI株高や原油安など好感 中盤から模様眺め",
-      "summary": "日銀が１４日に発表した１２月短観は、企業の足元の業況を示す指数（ＤＩ）がプラス２７となり、７期連続で改善。さらに、原油価格が大幅安となるなど好材料が重なり、東京市場では朝方から業種を問わず幅広く物色された。",
-      "source": "ニューズウィーク日本版",
-      "url": "https://www.newsweekjapan.jp/articles/-/343195?display=b",
-      "date": "2026-12-14",
-      "category": "ai"
-    },
-    {
-      "title": "JLPGA小林浩美会長が涙の退任表明！ 16年の改革を完遂し賞金総額53億 ...",
-      "summary": "挨拶で小林会長は、まず今季の選手たちの躍進を称えた。国内ツアーで11名の初優勝者が誕生したほか、米ツアーでも日本勢5名が優勝し、ここ8年で6人が海外メジャーを制覇。 「最初に想定した以上、想像以上のものすごさ。選手たちの努力と目標の高さは本当に素晴らしい。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/42d85fd3bacf067d67dfd9ede6d1831a27fbb79a",
-      "date": "2026-12-14",
-      "category": "golf"
-    },
-    {
-      "title": "【米男子ゴルフ】石川遼、細野勇策、金谷拓実ら6人は来季米ツアー ...",
-      "summary": "“放出候補”が一変…ドイツ王者の日本代表DF、欧州古豪から関心も移籍は困難か「極めて良い条件のオファー出ない限り…」 …",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/dc18256842e58a941077e78894132d42497183cb",
-      "date": "2026-12-14",
-      "category": "golf"
-    },
-    {
-      "title": "ゴルフ・バンテリンレディス、来季は4月16～18日開催 くまもと中央 ...",
-      "summary": "熊本県民テレビは14日、来年の「KKT杯バンテリンレディスオープン」を4月16～18日、菊池市のくまもと中央カントリークラブで開催すると発表した。賞金総額1億円、優勝賞金1800万円。 現大会名になってから15年目となる。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/71237babfce914414ff9bfeebc6a5cec69c8748f",
-      "date": "2026-12-14",
-      "category": "golf"
-    },
-    {
-      "title": "金谷拓実・石川遼ら出場権獲得ならず 米男子ゴルフ最終予選会",
-      "summary": "【ポンテベドラビーチ（米フロリダ州）=共同】米男子ゴルフの来季ツアー出場権を懸けた最終予選会は13日、フロリダ州ポンテベドラビーチにあるTPCソーグラスのダイズバレーコースなど2コース（ともにパー70）で最終ラウンドが行われ、石川遼、金谷拓実ら日本勢 …",
+      "title": "膨らむ半導体担保のAI向け資金 ほぼ1年で32兆円超え",
+      "summary": "米大手銀JPモルガン・チェースは半導体購入のための資金需要は31年までに、データセンターの建設に必要な額の4倍に達すると予測している=ロイター人工知能（AI）ブームを支える半導体を担保にした借り入れの総額が2000億ドル（約32兆4000億円）を突破した。",
       "source": "日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOKC140MF0U6A211C2000000/",
-      "date": "2026-12-14",
-      "category": "golf"
+      "url": "https://www.nikkei.com/prime/ft/article/DGXZQOCB156M70V11C26A2000000",
+      "date": "2026-12-15",
+      "category": "ai"
     },
     {
-      "title": "冬ゴルフも街着も主役級! LA発「Malbon Golf」のホリデー限定ストアが ...",
-      "summary": "2017年にロサンゼルスで誕生した「Malbon Golf（マルボン ゴルフ）」は、伝統的なゴルフカルチャーに現代のストリートファッションの感性を融合させたライフスタイルブランドだ。",
-      "source": "ALBA Net on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/%E5%86%AC%E3%82%B4%E3%83%AB%E3%83%95%E3%82%82%E8%A1%97%E7%9D%80%E3%82%82%E4%B8%BB%E5%BD%B9%E7%B4%9A-la%E7%99%BA-malbon-golf-%E3%81%AE%E3%83%9B%E3%83%AA%E3%83%87%E3%83%BC%E9%99%90%E5%AE%9A%E3%82%B9%E3%83%88%E3%82%A2%E3%81%8C%E9%98%AA%E6%80%A5%E3%81%86%E3%82%81%E3%81%A0%E6%9C%AC%E5%BA%97%E3%81%AB%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3-%E6%96%B0%E4%BD%9C%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%82%E7%99%BB%E5%A0%B4/ar-AA2jvFdF",
-      "date": "2026-12-14",
-      "category": "golf"
+      "title": "生成AIが振付の改善点をアドバイス LDH×ソフトバンクの「AI DANCE LAB ...",
+      "summary": "LDH JAPANとソフトバンクが共同で手がけるダンス学習アプリ『AI DANCE LAB Supported by SoftBank』の大型アップデートが、12月15日より開始された。",
+      "source": "リアルサウンド on MSN",
+      "url": "https://www.msn.com/ja-jp/news/other/%E7%94%9F%E6%88%90ai%E3%81%8C%E6%8C%AF%E4%BB%98%E3%81%AE%E6%94%B9%E5%96%84%E7%82%B9%E3%82%92%E3%82%A2%E3%83%89%E3%83%90%E3%82%A4%E3%82%B9-ldh-%E3%82%BD%E3%83%95%E3%83%88%E3%83%90%E3%83%B3%E3%82%AF%E3%81%AE-ai-dance-lab-supported-by-softbank-%E3%81%8C%E5%A4%A7%E5%9E%8B%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88/ar-AA2jAOEm",
+      "date": "2026-12-15",
+      "category": "ai"
     },
     {
-      "title": "日本女子プロゴルフ協会が2027年日程発表 年間賞金総額は史上初の50 ...",
-      "summary": "小林浩美会長は「ツアーは来年、（日本プロゴルフ協会女子部発足から）60周年を迎える。レギュラーツアーの50億円突破は、めちゃめちゃうれしい。選手たちが頑張ってきた対価です。今後も時代に必要なものを積み重ねていってほしい」と話した。",
-      "source": "中日新聞Web",
-      "url": "https://www.chunichi.co.jp/article/1353279",
-      "date": "2026-12-14",
-      "category": "golf"
+      "title": "「AIの言いなりはダメ」中学生が生成AIのネットトラブル対策を議論 ...",
+      "summary": "生成AIなどによるインターネットトラブルを防ごうと、中学生が対策を話し合うワークショップが亘理町で開かれました。",
+      "source": "日テレNEWS NNN on MSN",
+      "url": "https://www.msn.com/ja-jp/news/other/ai%E3%81%AE%E8%A8%80%E3%81%84%E3%81%AA%E3%82%8A%E3%81%AF%E3%83%80%E3%83%A1-%E4%B8%AD%E5%AD%A6%E7%94%9F%E3%81%8C%E7%94%9F%E6%88%90ai%E3%81%AE%E3%83%8D%E3%83%83%E3%83%88%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E5%AF%BE%E7%AD%96%E3%82%92%E8%AD%B0%E8%AB%96-%E5%AE%AE%E5%9F%8E-%E4%BA%98%E7%90%86/vi-AA2jAcS5",
+      "date": "2026-12-15",
+      "category": "ai"
     },
     {
-      "title": "女子ゴルフ27年ツアー日程発表、賞金総額53億4000万円は史上最高、37試合は変わらず",
-      "summary": "日本女子プロゴルフ協会（JLPGA）は14日、2027年のツアー日程を発表した。",
-      "source": "日刊スポーツ on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/%E5%A5%B3%E5%AD%90%E3%82%B4%E3%83%AB%E3%83%9527%E5%B9%B4%E3%83%84%E3%82%A2%E3%83%BC%E6%97%A5%E7%A8%8B%E7%99%BA%E8%A1%A8-%E8%B3%9E%E9%87%91%E7%B7%8F%E9%A1%8D53%E5%84%844000%E4%B8%87%E5%86%86%E3%81%AF%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98-37%E8%A9%A6%E5%90%88%E3%81%AF%E5%A4%89%E3%82%8F%E3%82%89%E3%81%9A/ar-AA2jvpyV",
-      "date": "2026-12-14",
-      "category": "golf"
+      "title": "韓国、AI企業と出版社を仲介 対価支払いへ実験",
+      "summary": "【ソウル共同】生成AI（ 人工知能 ）が書籍を「学習」した場合に出版社や著者が正当な対価を受け取れるよう、 韓国 の出版業界団体がAI企業と出版社らを仲介するサイトの試験運用を開始した。",
+      "source": "47NEWS",
+      "url": "https://www.47news.jp/15383055.html",
+      "date": "2026-12-15",
+      "category": "ai"
     },
     {
-      "title": "日本女子プロゴルフ協会・小林浩美会長、涙「みんな、愚痴も言わ ...",
-      "summary": "日本女子プロゴルフ協会（ＪＬＰＧＡ）の小林浩美会長（６３）は１４日、来年３月の任期満了で退任することを発表した。 福島県いわき市出身の小林会長は、１９８４年にプロテストに合格し、通算で国内１０勝、米４勝。選手として一線を退いた後、２００８年にＪＬＰＧＡ理事に就任。",
+      "title": "女子ゴルフ20歳福田萌維、大胆な肩出し純白ドレス姿に「べっぴん ...",
+      "summary": "国内女子ゴルフでプロ2年目の今季、待望のツアー初優勝を飾った福田萌維（めい、20＝ニトリ）が15日、自身のインスタグラムを更新。この日、都内で行われた日本女子プロゴルフ協会（JLPGA）の年間表彰式「JLPGAアワード」に出席したことを投稿した。",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/acb44ddcdd91d59c0f79b9e9271d067394e1c045",
-      "date": "2026-12-14",
+      "url": "https://news.yahoo.co.jp/articles/70f1670558ecc82b4fcdb54d47c49f708cdde2f9",
+      "date": "2026-12-15",
       "category": "golf"
+    },
+    {
+      "title": "女子ゴルフ安田祐香、ピンクのミニスカートで緊張の挨拶 徳光アナ ...",
+      "summary": "日本女子プロゴルフ協会（JLPGA）は15日、都内のホテルで年間表彰式「JLPGAアワード2026」を開催した。優勝者、部門受賞者らが集う式で、安田祐香（NEC）がJLPGA栄誉賞を受賞した。",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/dd2898568c5bb15c0775151d13657c7a6beda1b2",
+      "date": "2026-12-15",
+      "category": "golf"
+    },
+    {
+      "title": "ゴルフ・ドゥのオンラインショップにサイバー攻撃、29,750人の個人 ...",
+      "summary": "ゴルフ・ドゥは2026年12月15日、オンラインショップへのサイバー攻撃で29,750人の個人情報漏洩を公表。問い合わせ機能の脆弱性が悪用され、本人が要求していないパスワード再設定メールで発覚しました。",
+      "source": "合同会社ロケットボーイズ",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/golfdo-online-shop-data-breach-29750-20261215/",
+      "date": "2026-12-15",
+      "category": "golf"
+    },
+    {
+      "title": "「ドンドン綺麗になる」女子ゴルフ年間表彰式、圧巻黒ドレスの21 ...",
+      "summary": "「ＪＬＰＧＡ アワード２０２６」（１５日、都内） 日本女子プロゴルフ協会（ＪＬＰＧＡ）の年間表彰式「ＪＬＰＧＡアワード２０２６」が１５日、都内のホテルで開催された。年間表彰式には女子トップゴルファーがそれぞれドレスアップして登場。普段と異な …",
+      "source": "デイリースポーツ",
+      "url": "https://www.daily.co.jp/golf/2026/12/15/0021139748.shtml",
+      "date": "2026-12-15",
+      "category": "golf"
+    },
+    {
+      "title": "世界首脳を自分のゴルフ場に トランプ氏の国際会議「公私混同」",
+      "summary": "米南部フロリダ州で開かれる主要20カ国・地域首脳会議（G20サミット）の会場は、トランプ米大統領の関連企業が所有する高級ゴルフリゾート「トランプ・ナショナル・ドラル」だ。トランプ氏は公的な国際会議を自身のビジネス宣伝の場として利用する形となり、「公私混同」との批判も受けている。",
+      "source": "毎日新聞デジタル",
+      "url": "https://mainichi.jp/articles/20261214/k00/00m/030/184000c",
+      "date": "2026-12-15",
+      "category": "golf"
+    },
+    {
+      "title": "フットゴルフジャパンツアー2026閉幕！サッカー元日本代表の青木剛 ...",
+      "summary": "一般社団法人日本フットゴルフ協会（JFGA）が主催する「フットゴルフジャパンツアー2026」は、12月13日に最終戦「ツアーチャンピオンシップ2026」（群馬県・鳳凰ゴルフ倶楽部）を終え、全日程が終了しました。 最終戦では、男子の部で青木剛選手、シニア+の部で前田治選手が優勝。",
+      "source": "PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000070.000151152.html",
+      "date": "2026-12-15",
+      "category": "golf"
+    },
+    {
+      "title": "女子ゴルフ吉田鈴にアクシデント、纏った上品ドレスが「落ちてき ...",
+      "summary": "日本女子プロゴルフ協会（JLPGA）は15日、都内のホテルで年間表彰式「JLPGAアワード2026」を開催した。各選手は早朝に会場入りしてドレスアップ。今季ツアー初優勝、2勝目を飾って飛躍した吉田鈴（大東建託）は、薄紫のエレガントな肩出しドレスに身を包んだ。",
+      "source": "THE ANSWER",
+      "url": "https://the-ans.jp/news/765071/",
+      "date": "2026-12-15",
+      "category": "golf"
+    },
+    {
+      "title": "女子ゴルフの祭典に豪華メンバー集結！ 年間女王・桑木志帆が4冠、佐久間朱莉が2冠【JLPGAアワード】",
+      "summary": "日本女子プロゴルフ協会（JLPGA）の年間表彰式「JLPGAアワード2026」が15日、都内で開催された。自身初の年間女王に輝いた桑木志帆（くわき・しほ）が4冠を獲得するなど、今季のツアーを彩った選手たちの功績がたたえられた。",
+      "source": "e!Golf（イーゴルフ） on MSN",
+      "url": "https://www.msn.com/ja-jp/news/other/%E5%A5%B3%E5%AD%90%E3%82%B4%E3%83%AB%E3%83%95%E3%81%AE%E7%A5%AD%E5%85%B8%E3%81%AB%E8%B1%AA%E8%8F%AF%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E9%9B%86%E7%B5%90-%E5%B9%B4%E9%96%93%E5%A5%B3%E7%8E%8B-%E6%A1%91%E6%9C%A8%E5%BF%97%E5%B8%86%E3%81%8C4%E5%86%A0-%E4%BD%90%E4%B9%85%E9%96%93%E6%9C%B1%E8%8E%89%E3%81%8C2%E5%86%A0-jlpga%E3%82%A2%E3%83%AF%E3%83%BC%E3%83%89/ar-AA2jzyX1",
+      "date": "2026-12-15",
+      "category": "golf"
+    },
+    {
+      "title": "高井 康宏選手、「2026 IBF Para Bowling World Championships」に出場決定！",
+      "summary": "エイチ・シー・ネットワークス株式会社（本社：東京都台東区、代表取締役田中 宗、以下HCNET）は、当社所属パラアスリート（競技：視覚障害者ボウリング）の高井 康宏選手が、2027年1月下旬から2月上旬にタイ（バンコク）にて開催される「2026 IBF Para Bowling W…",
+      "source": "産経ニュース",
+      "url": "https://www.sankei.com/pressrelease/prtimes/KUK46VIJ6VPP5N3FADPAUPX5KQ/",
+      "date": "2026-12-15",
+      "category": "bowling"
+    },
+    {
+      "title": "静岡県内ナンバーワン・アマチュアボウラー目指し熱戦 SBS杯県 ...",
+      "summary": "静岡県内のナンバーワン・アマチュアボウラーを決める「SBS杯争奪静岡県ボウリング選手権大会」が12月13日、藤枝市で開かれました。 【写真を見る】静岡県内ナンバーワン・アマチュアボウラー目指し熱戦 SBS杯県ボウリング選手権大会＝静岡・藤枝市 藤枝グランドボウルで開催された決勝大…",
+      "source": "TBS NEWS DIG on MSN",
+      "url": "https://www.msn.com/ja-jp/sports/baseball/%E9%9D%99%E5%B2%A1%E7%9C%8C%E5%86%85%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E3%83%AF%E3%83%B3-%E3%82%A2%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2%E3%83%9C%E3%82%A6%E3%83%A9%E3%83%BC%E7%9B%AE%E6%8C%87%E3%81%97%E7%86%B1%E6%88%A6-sbs%E6%9D%AF%E7%9C%8C%E3%83%9C%E3%82%A6%E3%83%AA%E3%83%B3%E3%82%B0%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A-%E9%9D%99%E5%B2%A1-%E8%97%A4%E6%9E%9D%E5%B8%82/ar-AA2jzo47",
+      "date": "2026-12-15",
+      "category": "bowling"
     },
     {
       "title": "ボウリング場でプロレス？笹塚ボウル、年間200回の仕掛けとは",
@@ -161,14 +177,6 @@
       "source": "マイナビニュース",
       "url": "https://news.mynavi.jp/article/20261214-5543113/",
       "date": "2026-12-14",
-      "category": "bowling"
-    },
-    {
-      "title": "マレーシア代表のティミー・タンが自身初のボウリング場を ...",
-      "summary": "マレーシア代表として国際舞台で活躍するティミー・タンが、ボウリング場の経営に乗り出した。12月6日、マレーシア・セランゴール州セリ・ケンバンガンのショッピングモール『The Mines』に、自身初となるボウリング場『Nation Bowl（ネーション・ボウル）』をオープンした。",
-      "source": "bowling-agent.com",
-      "url": "https://bowling-agent.com/2026/12/12/4405/",
-      "date": "2026-12-12",
       "category": "bowling"
     },
     {
@@ -196,14 +204,6 @@
       "category": "bowling"
     },
     {
-      "title": "ボウリングもカラオケも食事も！1人3,000円で7つの楽しみを満喫 ...",
-      "summary": "［MKグループ］～12月25日までの期間限定！LINE登録で2,700円に。家族や友人と6種類のアクティビティと食事を楽しめる新レジャープラン～京都・MKボウル上賀茂の期間限定レジャープラン「MK PLAY PASS」MKボウル上賀茂（京都市北区）では、ボウリングやカラオケ、卓球…",
-      "source": "時事ドットコム",
-      "url": "https://www.jiji.com/jc/article?k=000000133.000051512&g=prt",
-      "date": "2026-12-03",
-      "category": "bowling"
-    },
-    {
       "title": "堂本剛＆手越祐也が真剣ボウリング 「変にバラエティーし始めたら ...",
       "summary": "堂本剛 がMCを務める特別番組「 堂本剛のやからね 」 (土曜深夜1:28-1:58、MBS)の第2回が11月28日 (土)、第3回が12月5日 (土)に放送される。ゲストには 千鳥 ・ ノブ 、 銀シャリ ・ 橋本直 、 手越祐也 が登場。",
       "source": "WEBザテレビジョン",
@@ -220,10 +220,18 @@
       "category": "bowling"
     },
     {
-      "title": "【クリスマスにも】キャンプ好きの意表をつく！気を使わせない ...",
-      "summary": "記事全文を読む場合にはCAMP HACKオリジナルサイトへ アイキャッチ画像出典：楽天市場 一年の感謝を込めて、ちょっとしたプレゼントを贈りませんか？ いつも一緒にキャンプに行ってくれるあの人へ、もう少し仲良くなりたいあの人へ。",
-      "source": "イチオシ on MSN",
-      "url": "https://www.msn.com/ja-jp/lifestyle/shopping/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AB%E3%82%82-%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E5%A5%BD%E3%81%8D%E3%81%AE%E6%84%8F%E8%A1%A8%E3%82%92%E3%81%A4%E3%81%8F-%E6%B0%97%E3%82%92%E4%BD%BF%E3%82%8F%E3%81%9B%E3%81%AA%E3%81%84-%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E5%86%AC%E3%81%AE%E3%83%97%E3%83%81%E3%82%AE%E3%83%95%E3%83%887%E9%81%B8/ar-AA2jugZO",
+      "title": "“ソトアソビフリークス”が注目する「アウトドア趣味ギア」5選 ...",
+      "summary": "アウトドアライターの大森さんは「最近では、キャンプはもちろん車中泊でも使いやすいモノが売れています。前室が広くてワイドなテントも人気ですね」と語る一方で、ランニング業界の動向について山田さんは「独自構造のミッドソールで『走りの常識』を書き換える新興ブランドが登場し、今年は日本発の…",
+      "source": "Infoseekニュース",
+      "url": "https://news.infoseek.co.jp/article/goodspress_757816/",
+      "date": "2026-12-15",
+      "category": "camp"
+    },
+    {
+      "title": "【Glocusent】キャンプ中の充電切れも、突然の停電も、もう慌てない ...",
+      "summary": "GLOCUSENT CO., LTDのプレスリリース（2026年12月14日 19時58分）【Glocusent】キャンプ中の充電切れも、突然の停電も、もう慌てない。わずか153gで最大1200ルーメン、最長400時間使えるランタン「C13」 …",
+      "source": "PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000049.000184556.html",
       "date": "2026-12-14",
       "category": "camp"
     },
@@ -240,14 +248,6 @@
       "summary": "コールマンが手がける宿泊型キャンプイベント「The Coleman Camp 2026」が、2026年10月30日から11月1日までの3日間、埼玉県秩父郡長瀞町の「リバーサイド長瀞オートキャンプ場」で開催された。",
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/article/1455494/",
-      "date": "2026-12-11",
-      "category": "camp"
-    },
-    {
-      "title": "コールマン2027年新作が発表！ 電動ポンプ内蔵マットなど車中泊で ...",
-      "summary": "コールマンが2027年の新作を発表。ファンミーティング「The Coleman Camp 2026」で初公開された、電動ポンプ内蔵のインフレーターマットやミストファンなど、車中泊やドライブで使いたい5つのギアを、開発担当者のコメントとともに紹介します。",
-      "source": "JAF Mate Online",
-      "url": "https://jafmate.jp/drive/sp_20261211_1200072.html",
       "date": "2026-12-11",
       "category": "camp"
     },
@@ -276,12 +276,60 @@
       "category": "camp"
     },
     {
-      "title": "【Glocusent】明かりがあれば、冒険は終わらない。冬のアウトドア ...",
-      "summary": "［Glocusent］冬キャンプ、星空観察、年末年始のアウトドアに。Glocusent Lightシリーズ2モデルを特集し、12月7日から1月7日まで、新年に見たい景色をテーマにしたプレゼントキャンペーンを開催。■ リード文澄んだ冬の星空、雪に包まれた山々、静かな湖畔で迎える朝。",
-      "source": "時事ドットコム",
-      "url": "https://www.jiji.com/jc/article?k=000000044.000184556&g=prt",
+      "title": "半年間でプロ並みに!? 里山から北陸の日本百名山・白山を踏破した ...",
+      "summary": "株式会社カンパネラのプレスリリース（2026年12月10日 09時10分）半年間でプロ並みに!? 里山から北陸の日本百名山・白山を踏破した福井大学の学生が、今度は「先生役」に。アウトドア専門店の監修で、同世代向けのデイキャンプ体験会を開催 …",
+      "source": "PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000006.000193270.html",
       "date": "2026-12-10",
       "category": "camp"
+    },
+    {
+      "title": "メモリ12GBのMacBook Neoくる!? 「待っててよかった」来年出そうなApple ...",
+      "summary": "RAMが現状の8GBから12GBへと増加。これまでちょっとストレスを感じていた複数アプリ起動や、Chromeのタブたくさん開くような時は、だいぶ快適になると思うな。+4GBはきっとデカい。",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/2612-upcoming-apple-products-2027/",
+      "date": "2026-12-15",
+      "category": "apple"
+    },
+    {
+      "title": "アップル「iOS 27.3」公開。Siri AI強化、ヘルスケア刷新、iPhone Duoの新 ...",
+      "summary": "Image:Apple アップルは12月15日未明、iOS 27.3の正式配信を開始した。Siri AIの機能強化や『ヘルスケア』アプリの刷新に加え、iPhone Duo向けの顔認証によるロック解除、カレンダーアプリの操作性改善など、日常的な使い勝手を向上させる機能も盛り込まれて…",
+      "source": "Gadget Gate on MSN",
+      "url": "https://www.msn.com/ja-jp/technology/software/%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB-ios-27-3-%E5%85%AC%E9%96%8B-siri-ai%E5%BC%B7%E5%8C%96-%E3%83%98%E3%83%AB%E3%82%B9%E3%82%B1%E3%82%A2%E5%88%B7%E6%96%B0-iphone-duo%E3%81%AE%E6%96%B0%E6%A9%9F%E8%83%BD%E3%81%AA%E3%81%A9%E8%BF%BD%E5%8A%A0/ar-AA2jzOlf",
+      "date": "2026-12-15",
+      "category": "apple"
+    },
+    {
+      "title": "デカイiPhoneが勝利では？ iOS 28でマルチタスクが強化される説",
+      "summary": "なにがどうなる？ という具体的なUIの話はありませんが、ガーマン記者の主張では、これはiPhone Duoや曲面ガラスによってベゼルレスのフルスクリーンが搭載される（と言われている）iPhone 20 Proシリーズなど、画面サイズの大きなiPhoneに向けての検討とのこと。",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/2612-ios-28-multitasking-iphone/",
+      "date": "2026-12-15",
+      "category": "apple"
+    },
+    {
+      "title": "アップル「iOS 27.3」公開、Siri AIの強化やヘルスケアアプリの刷新 ...",
+      "summary": "アップルが、iPhone向けの最新ソフトウェアアップデート「iOS 27.3」の正式版を公開した。中身は盛りだくさんだ。知っておきたいことを、ひととおり紹介しよう。iOS 27.3に対応するiPhoneiOS 27.3は、iOS …",
+      "source": "Forbes JAPAN",
+      "url": "https://forbesjapan.com/articles/detail/109755",
+      "date": "2026-12-15",
+      "category": "apple"
+    },
+    {
+      "title": "Apple、iPhoneのアップデート「iOS 27.3」配信開始。「Safari」に新機能を ...",
+      "summary": "Appleは12月15日、iPhone向けのOSアップデート「iOS 27.3」の配信を開始した。 今回のアップデートでは、対応機種で利用可能な「Siri AI」が強化されており、1回のリクエストで最大1,000件のメールやメッセージ、写真を検索して、移動・ラベル付け・共有といっ…",
+      "source": "GAME Watch on MSN",
+      "url": "https://www.msn.com/ja-jp/technology/software/apple-iphone%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88-ios-27-3-%E9%85%8D%E4%BF%A1%E9%96%8B%E5%A7%8B-safari-%E3%81%AB%E6%96%B0%E6%A9%9F%E8%83%BD%E3%82%92%E6%90%AD%E8%BC%89iphone-duo%E3%81%A7%E3%81%AF%E9%A1%94%E8%AA%8D%E8%AD%98%E3%81%AB%E3%82%88%E3%82%8B%E3%83%AD%E3%83%83%E3%82%AF%E8%A7%A3%E9%99%A4%E3%82%82/ar-AA2jypfZ",
+      "date": "2026-12-15",
+      "category": "apple"
+    },
+    {
+      "title": "2027年のApple新製品と特徴まとめ〜iPhoneとWatchがデザイン刷新へ",
+      "summary": "同氏によると、2027年は 過去最多となる新型iPhoneの投入 に加え、 Apple Watchの大幅なデザイン刷新 、 有機EL（OLED）ディスプレイ搭載iPad Air 、 スマートグラスや卓上ロボットといった新しいAI製品 の登場が見込まれています。",
+      "source": "iPhone Mania",
+      "url": "https://iphone-mania.jp/iphone18-610091/",
+      "date": "2026-12-14",
+      "category": "apple"
     },
     {
       "title": "36万円なのに｢iPhoneの進化版｣ではない…60代が1カ月検証した ...",
@@ -292,123 +340,75 @@
       "category": "apple"
     },
     {
-      "title": "「iPhone Air 3」がアップルの2028年計画に存在せず? 超薄型モデルは2027 ...",
-      "summary": "Image:Wongsakorn 2468/Shutterstock.com アップルはiPhoneの薄型モデル「iPhone Air」の第2世代を準備中であり、2027年春の発売が見込まれている。",
-      "source": "Gadget Gate on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/iphone-air-3-%E3%81%8C%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB%E3%81%AE2028%E5%B9%B4%E8%A8%88%E7%94%BB%E3%81%AB%E5%AD%98%E5%9C%A8%E3%81%9B%E3%81%9A-%E8%B6%85%E8%96%84%E5%9E%8B%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AF2027%E5%B9%B4%E6%98%A5%E3%81%AE%E7%AC%AC2%E4%B8%96%E4%BB%A3%E3%81%A7%E7%B5%82%E4%BA%86%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7/ar-AA2jucS6",
-      "date": "2026-12-14",
-      "category": "apple"
-    },
-    {
-      "title": "Apple IntelligenceのAI基盤刷新か〜2027年にM5 Ultra採用へ",
-      "summary": "Apple Intelligenceの複雑な要求を処理するクラウド基盤「Private Cloud Compute（PCC）」のサーバー用チップが、2027年からM5 Ultraベースへ切り替わる見通しです。",
-      "source": "iPhone Mania",
-      "url": "https://iphone-mania.jp/apple-610100/",
-      "date": "2026-12-14",
-      "category": "apple"
-    },
-    {
       "title": "AppleはiPhone20周年を迎える2027年に過去最大の製品発表を計画している",
       "summary": "AppleはiPhone発売20周年を記念して、2027年に過去最大規模の新製品発表を計画していると、Appleの内部情報に精通したBloombergのマーク・ガーマン記者が報じています。",
       "source": "GIGAZINE on MSN",
-      "url": "https://www.msn.com/ja-jp/technology/consumer-electronics/apple%E3%81%AFiphone20%E5%91%A8%E5%B9%B4%E3%82%92%E8%BF%8E%E3%81%88%E3%82%8B2027%E5%B9%B4%E3%81%AB%E9%81%8E%E5%8E%BB%E6%9C%80%E5%A4%A7%E3%81%AE%E8%A3%BD%E5%93%81%E7%99%BA%E8%A1%A8%E3%82%92%E8%A8%88%E7%94%BB%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B/ar-AA2jtNBT",
+      "url": "https://www.msn.com/ja-jp/technology/hardware-and-devices/apple%E3%81%AFiphone20%E5%91%A8%E5%B9%B4%E3%82%92%E8%BF%8E%E3%81%88%E3%82%8B2027%E5%B9%B4%E3%81%AB%E9%81%8E%E5%8E%BB%E6%9C%80%E5%A4%A7%E3%81%AE%E8%A3%BD%E5%93%81%E7%99%BA%E8%A1%A8%E3%82%92%E8%A8%88%E7%94%BB%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B/ar-AA2jtNBT",
       "date": "2026-12-14",
       "category": "apple"
     },
     {
-      "title": "【噂】Apple、2027年は過去最大の新製品ラッシュへ〜Apple Watchは約10年 ...",
-      "summary": "Appleが、iPhone 20周年の2027年に、ほぼすべての製品の刷新と複数の新カテゴリーを含む、過去最大規模の新製品の投入を計画している、と報じられています。 時期ごとに並べた2027年の新製品 BloombergのMark Gurm …",
-      "source": "Touch Lab - タッチ ラボ",
-      "url": "https://touchlab.jp/2026/12/apple-2027-product-roadmap/",
-      "date": "2026-12-14",
-      "category": "apple"
-    },
-    {
-      "title": "2027年のiPhoneハイエンドは4モデル？「iPhone 19」と「iPhone 20」の両方ある説",
-      "summary": "2027年後半のiPhone上位機種は、6.27インチと6.86インチの各2モデルずつ計4機種が予定されていると韓国メディアETNewsが報じた。カーブディスプレイ採用モデルや価格設定への影響が注目されている。",
-      "source": "ギズモード・ジャパン on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/2027%E5%B9%B4%E3%81%AEiphone%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%89%E3%81%AF4%E3%83%A2%E3%83%87%E3%83%AB-iphone-19-%E3%81%A8-iphone-20-%E3%81%AE%E4%B8%A1%E6%96%B9%E3%81%82%E3%82%8B%E8%AA%AC/ar-AA2jto0n",
-      "date": "2026-12-14",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone登場20周年に向け史上最大規模の製品群を展開へ、Appleが2027年 ...",
-      "summary": "上位のProモデルの発表時期を前倒しする波状的なスケジュール調整に伴い、Appleは2027年3月までに複数の中主流向けおよび手頃な価格のアップデート製品を先行投入し、年間を通じた買い替え需要を喚起する見込みだ。",
-      "source": "mashdigi",
-      "url": "https://mashdigi.com/intl/ja/apple-iphone-2027-ai-strategy-siri/",
-      "date": "2026-12-14",
-      "category": "apple"
-    },
-    {
-      "title": "Apple、「鳴潮」「ゼンゼロ」などiPhone Duoのデモを一斉に展示 ...",
-      "summary": "【Apple Gaming Showcase】 12月 開催 Appleは12月、メディア向けのゲームショーケース「Apple Gaming Showcase」を都内で開催した。本稿では、会場で見られたゲームタイトル情報などをご紹介する。",
-      "source": "GAME Watch on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/apple-%E9%B3%B4%E6%BD%AE-%E3%82%BC%E3%83%B3%E3%82%BC%E3%83%AD-%E3%81%AA%E3%81%A9iphone-duo%E3%81%AE%E3%83%87%E3%83%A2%E3%82%92%E4%B8%80%E6%96%89%E3%81%AB%E5%B1%95%E7%A4%BA-%E3%82%B2%E3%83%BC%E3%83%A0%E9%A0%98%E5%9F%9F%E3%81%AEapple-%E3%82%92%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B-apple-gaming-showcase-%E9%96%8B%E5%82%AC/ar-AA2jtnbG",
-      "date": "2026-12-14",
-      "category": "apple"
-    },
-    {
-      "title": "【江戸川ボート】鈴木章司 予選上位突破へ視界良好「スリット辺り ...",
-      "summary": "ボートレース江戸川の「第2回江戸の祭典」は14日、2日目を開催した。 鈴木章司（28＝愛知）は、ここまで3、1、3着と安定感たっぷりの走り。初日（13日）9Rは豪快な3コースまくりで圧勝！ これが江戸川8節目、52走目での当地初1着となり「あ！ そうでしたね。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/6c4b76346fc3e6cd72d7729a4ec178362ae84419",
-      "date": "2026-12-14",
+      "title": "【ボート】大村SG 特別手記・有効に時間を使いレースを待つ丸野一樹",
+      "summary": "「グランプリ・ＳＧ」（１５日、大村） こんばんは丸野一樹（３５）＝滋賀・１０９期・Ａ１＝です。初の２ｎｄスタート。レースをしないで過ごす一日ってどんなものかな？と思っていたけど、意外と時間を目いっぱいに使えて有効な一日が過ごせています。",
+      "source": "デイリースポーツ on MSN",
+      "url": "https://www.msn.com/ja-jp/news/other/%E3%83%9C%E3%83%BC%E3%83%88-%E5%A4%A7%E6%9D%91%EF%BD%93%EF%BD%87-%E7%89%B9%E5%88%A5%E6%89%8B%E8%A8%98-%E6%9C%89%E5%8A%B9%E3%81%AB%E6%99%82%E9%96%93%E3%82%92%E4%BD%BF%E3%81%84%E3%83%AC%E3%83%BC%E3%82%B9%E3%82%92%E5%BE%85%E3%81%A4%E4%B8%B8%E9%87%8E%E4%B8%80%E6%A8%B9/ar-AA2jAXOn",
+      "date": "2026-12-15",
       "category": "boatrace"
     },
     {
-      "title": "【ボートレース】2年連続出場の高憧四季が地元での決戦に「優勝し ...",
-      "summary": "ボートレース住之江で２８日から３１日まで行われるプレミアムＧ１「第１５回クイーンズクライマックス（ＱＣ）」（シリーズは２６日から）に出場する高憧四季（２７）＝大阪＝が１４日、大会をＰＲするため報知新聞大阪本社を訪れた。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/766a0f4d7c6ae8432c755b191512fa155c4d2f42",
-      "date": "2026-12-14",
-      "category": "boatrace"
-    },
-    {
-      "title": "【唐津ボート】高野哲史 準優イン戦2着の雪辱を果たす「優勝戦で ...",
-      "summary": "ボートレースからつの「さとふる杯」は１４日に準優勝戦が行われ、優勝戦に駒を進める６選手が出揃った。予選トップ通過の高野哲史（３７＝兵庫）はイン逃げならず、２着での優出となった。 １枠で登場した準優１２Ｒでは強風が吹き荒れ、インにとって難しいコンディションに。",
+      "title": "【大村ボート・GPシリーズ】上野真之介 次点でGP出場逃した ...",
+      "summary": "ボートレース大村のＳＧ「グランプリシリーズ」が１５日に開幕した。 上野真之介（３８＝佐賀）が初日１０Ｒの「シリーズ特別戦」でイン逃げを決めて好発進。「足は悪くないですね。伸びに不安はない。最近は伸びられ過ぎていたので…」と手応えもまずまずだ。",
       "source": "東スポWEB",
-      "url": "https://www.tokyo-sports.co.jp/articles/-/413233",
-      "date": "2026-12-14",
+      "url": "https://www.tokyo-sports.co.jp/articles/-/413399",
+      "date": "2026-12-15",
       "category": "boatrace"
     },
     {
-      "title": "【徳山ボート】正木聖賢 得点率3位タイで予選ラストへ「減量も ...",
-      "summary": "ボートレース徳山の「にっぽん未来プロジェクト競走ｉｎ徳山」は１４日、予選３日目が行われた。 正木聖賢（５２＝広島）の伸びが強烈だ。この日の前半２Ｒはカドからまくり差すも、２Ｍ全速のイン松田祐季に交わされ２着。後半６Ｒは４着もカドからグイグイ伸ばして攻め込んだ。",
+      "title": "【大村ボート・GPシリーズ】佐々木完太 初戦6号艇3着で手応え ...",
+      "summary": "ボートレース大村のＳＧ「グランプリシリーズ」が１５日に開幕した。 佐々木完太（３０＝山口）は初日、５Ｒ１回走り。６コースの大外発進ながら、道中で先行艇の隙を見逃さず３着に食い込んだ。",
       "source": "東スポWEB",
-      "url": "https://www.tokyo-sports.co.jp/articles/-/413227",
-      "date": "2026-12-14",
+      "url": "https://www.tokyo-sports.co.jp/articles/-/413397",
+      "date": "2026-12-15",
       "category": "boatrace"
     },
     {
-      "title": "【戸田ボート ルーキーシリーズ】大沢風葵が1年7カ月ぶり5回目の優勝",
-      "summary": "ボートレース戸田の「スカパー！・JLC杯 戸田ルーキーシリーズ第24戦」は14日、第12Rで優勝戦が行われ、大沢風葵（25＝群馬）が本番で3カドに引いた青木の攻めを、見事に利用した4コース捲り差し。1年7カ月ぶり通算5回目の優勝を飾った。当地は初V。",
+      "title": "【ボートレース】峰竜太が史上最強宣言「ボートレース業界の期待 ...",
+      "summary": "◆ＳＧ第４１回グランプリ／グランプリシリーズ（１５日・ボートレース大村・初日） オープニングセレモニーが行われ、グランプリ２ｎｄ出場の峰竜太選手は「盛り上がってますかー。",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/f0c6229da214404a1123b962eb0686a3f5bf8e28",
+      "date": "2026-12-15",
+      "category": "boatrace"
+    },
+    {
+      "title": "人気に応えた安河内将が今年4度目のV/ボートレース津",
+      "summary": "ボートレース津の「中日スポーツ高虎杯争奪戦」は15日、優勝戦が行われた。 人気の軸となったのは、準優で唯一逃げて1号艇を手にした安河内将。2号艇以下のメンバーは溝口海義也、中村泰平、金田諭、池田雄一、北村征嗣で、進入は枠なり3対3の並びになった。",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/b7da46ee8ae9afa09049e47e337d10da344295be",
+      "date": "2026-12-15",
+      "category": "boatrace"
+    },
+    {
+      "title": "【ボートレースコラム】馬場貴也 GP準Vの大村で待望の頂点に立つか",
+      "summary": "いよいよ今年のグランプリが、15日に開幕。4年ぶりとなる長崎県のボートレース大村が舞台となる。前回大村での22年大会で優勝したのが白井英治。選出順位第7位で1stからの長い戦いながら、見事に初の頂点に立った。その前年の21年住之江大会では準Vをしていて、“予兆”はあったのだ。",
       "source": "スポニチ",
-      "url": "https://www.sponichi.co.jp/gamble/news/2026/12/14/kiji/20261214s00053000217000c.html",
-      "date": "2026-12-14",
+      "url": "https://www.sponichi.co.jp/gamble/news/2026/12/15/kiji/20261214s00053000168000c.html",
+      "date": "2026-12-15",
       "category": "boatrace"
     },
     {
-      "title": "【ボートレース】当地G2覇者の片橋幸貴がオール2連対キープ「いい ...",
-      "summary": "24年7月の江戸川G2MB大賞の覇者・片橋幸貴（38＝滋賀）が4R2着、8R1着とし、初日12R江戸川選抜2着と合わせオール2連対をキープした。「いい感じです… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com） …",
+      "title": "【ボートレース】増本杏珠が初の予選突破へ勝負駆け 相棒5号機に ...",
+      "summary": "増本杏珠（21＝福岡）は得点率を6・00とし、4日目は準優勝負駆けとなる。5号機については「回転は回っている方がいい。出足も昨日よりと言われると分からないがい… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com） …",
       "source": "日刊スポーツ",
-      "url": "https://www.nikkansports.com/public_race/news/202612140001567.html",
-      "date": "2026-12-14",
+      "url": "https://www.nikkansports.com/public_race/news/202612150002005.html",
+      "date": "2026-12-15",
       "category": "boatrace"
     },
     {
-      "title": "【ボートレース】倉田茂将がデビュー初優勝を狙う「ターン回り ...",
-      "summary": "倉田茂将（28＝愛知）が準優10Rで2着に入り優出を果たした。予選をオール2連対の成績で3位通過して1枠を獲得した準優10R、インからゼロ台のスタートを決めて… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com） …",
+      "title": "【ボートレース】GP初出場の宮之原輝紀が白星発進「スタートで ...",
+      "summary": "GP初出場の宮之原輝紀（29＝東京）が1回戦11Rをインから逃げて白星発進した。コンマ07のトップスタートで踏み込んで勝利したが、手放しで喜べない様子。「スタ… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com） …",
       "source": "日刊スポーツ",
-      "url": "https://www.nikkansports.com/public_race/news/202612140001516.html",
-      "date": "2026-12-14",
-      "category": "boatrace"
-    },
-    {
-      "title": "ボートレース蒲郡×『ぷよぷよ』コラボ企画が1月1日から開催！ LINE ...",
-      "summary": "ボートレース蒲郡は12月14日、アクションパズルゲーム『ぷよぷよ』とのコラボ企画「ボートレース蒲郡×ぷよぷよ～ばよえ～ん！水上フェスティバル～」を、1月1日から3月31日まで開催すると発表しました。 企画の運営は、愛知県蒲郡市からタイアップ …",
-      "source": "AppBank",
-      "url": "https://www.appbank.net/2026/12/14/iphone-news/3201819.php",
-      "date": "2026-12-13",
+      "url": "https://www.nikkansports.com/public_race/news/202612150002084.html",
+      "date": "2026-12-15",
       "category": "boatrace"
     }
   ]
