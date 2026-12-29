@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 10:54 JST",
+  "generated_at": "2026-12-29 13:06 JST",
   "categories": [
     {
       "id": "ai",
@@ -28,132 +28,156 @@
   ],
   "articles": [
     {
-      "title": "ミロク情報---生成AI活用の伴走支援サービスを提供開始、組織への ...",
-      "summary": "ミロク情報 2123 -31ミロク情報サービス は、生成AI活用の伴走支援サービスを2026年12月より開始すると25日に発表した。中小企業および会計事務所向けに展開する「MJS DXコンサルティング」の新たな支援メニューとなる。",
-      "source": "ダイヤモンド・オンライン",
-      "url": "https://diamond.jp/zai/articles/-/1077594",
-      "date": "2026-12-28",
+      "title": "【年末年始まとめ読み】2026年の「生成AI」を振り返る 問われる ...",
+      "summary": "2026年の生成AIについて、リシードで掲載した記事をもとに主な動向を紹介する。児童生徒の利用拡大、指針の再改訂に向けた検討、校務や授業での活用、次期学習指導要領の答申、大学の学習評価の見直しなどをたどる。",
+      "source": "ReseEd（リシード） on MSN",
+      "url": "https://www.msn.com/ja-jp/money/%E5%85%A8%E8%88%AC/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%BE%E3%81%A8%E3%82%81%E8%AA%AD%E3%81%BF-2026%E5%B9%B4%E3%81%AE-%E7%94%9F%E6%88%90ai-%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B-%E5%95%8F%E3%82%8F%E3%82%8C%E3%82%8B-%E3%81%A9%E3%81%86%E5%AD%A6%E3%81%B6%E3%81%8B/ar-AA2kvFNj",
+      "date": "2026-12-29",
       "category": "ai"
     },
     {
-      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」（1/2 ページ）",
-      "summary": "2026年も終わりが近づきました。仕事での生成AIの使い方を改めて見直す機会として、今春公開した新入社員向けの漫画連載を再掲します（初出は4月30日、文中の記述は掲載当時のまま）。",
-      "source": "ITmedia",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
-      "date": "2026-12-28",
+      "title": "韓国・AIロボット軽量化の鍵は通信基地局…通信技術と ...",
+      "summary": "ハイパーAIネットワークは既存の通信網にAIの演算機能を加え、大量のデータをリアルタイムで送受信してロボットを制御する。演算の一部を基地局などが担えば、本体の高性能演算装置を減らし、製造コストや消費電力を抑えられる。",
+      "source": "Infoseekニュース",
+      "url": "https://news.infoseek.co.jp/article/koreawave_3669457/",
+      "date": "2026-12-29",
       "category": "ai"
     },
     {
-      "title": "「データは外に出さない」がAI活用を広げる──神戸薬科大学に ...",
-      "summary": "AIエージェントの業務活用に注目が集まるにつれ、AIの実行環境の重要度も上がっている。デル・テクノロジーズは、イベント「Dell Technologies Forum 2026」でローカルAI環境の実用性と神戸薬科大学の活用例を取り上げた。",
-      "source": "ITmedia",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000003557/",
-      "date": "2026-12-28",
-      "category": "ai"
-    },
-    {
-      "title": "北九州市戸畑区役所ら4者、閉域環境で生成AI活用実証。国産 ...",
-      "summary": "北九州市戸畑区役所、日立、さくらインターネット、リンクソフトウエアの4者は、生成AIを活用した区役所の内部事務改革に向け、2026年12月から実証を開始しました。",
-      "source": "AIsmiley",
-      "url": "https://aismiley.co.jp/ai_news/kitakyushu-closed-ai/",
-      "date": "2026-12-28",
-      "category": "ai"
-    },
-    {
-      "title": "｢氷まで緑色｣｢ゼリーのようなツヤ｣ケンタッキーが商品画像に生成AIを使用→｢不自然すぎる｣とSNSで波紋が広がったワケ",
-      "summary": "KFCが一部商品のメニュー画像制作に生成AIを導入し､SNSで議論を呼んでいます。コスト削減や時短のメリットがある一方､不自然なビジュアルが消費者の不信やブランドイメージ低下につながるリスクも。AI… …",
-      "source": "東洋経済オンライン on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/%E6%B0%B7%E3%81%BE%E3%81%A7%E7%B7%91%E8%89%B2-%E3%82%BC%E3%83%AA%E3%83%BC%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E3%83%84%E3%83%A4-%E3%82%B1%E3%83%B3%E3%82%BF%E3%83%83%E3%82%AD%E3%83%BC%E3%81%8C%E5%95%86%E5%93%81%E7%94%BB%E5%83%8F%E3%81%AB%E7%94%9F%E6%88%90ai%E3%82%92%E4%BD%BF%E7%94%A8-%E4%B8%8D%E8%87%AA%E7%84%B6%E3%81%99%E3%81%8E%E3%82%8B-%E3%81%A8sns%E3%81%A7%E6%B3%A2%E7%B4%8B%E3%81%8C%E5%BA%83%E3%81%8C%E3%81%A3%E3%81%9F%E3%83%AF%E3%82%B1/ar-AA2knMcg",
-      "date": "2026-12-27",
-      "category": "ai"
-    },
-    {
-      "title": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図 ...",
-      "summary": "作成した図はExcel・Googleスプレッドシートの計画書へそのまま活用でき、相談支援事業所のアセスメント業務を大幅に効率化 「生きててよかった」と誰もが実感できる社会を目指し、就労継続支援B型事業所「パパゲーノ Work & Recovery」の運営や障害福祉現場向けDXアプ…",
+      "title": "[岡山大学]「NVIDIA GB300 Grace Blackwell Ultra Desktop Superchip」搭載AI ...",
+      "summary": "2026（令和8）年 12月 28日 国立大学法人岡山大学 https://www.okayama-u.ac.jp/ ◆概 要 国立大学法人岡山大学（本部：岡山市北区、学長：那須保友）は、最先端のAI（人工知能）研究・データ駆動型計算と、高度AI-HPC人材の育成に向けた基盤を強…",
       "source": "毎日新聞デジタル",
-      "url": "https://mainichi.jp/articles/20261226/pr2/00m/020/124000c",
-      "date": "2026-12-26",
+      "url": "https://mainichi.jp/articles/20261229/pr2/00m/020/018000c",
+      "date": "2026-12-29",
       "category": "ai"
     },
     {
-      "title": "あなたにとって「生成AI」とはどんな存在ですか──「主体性」を ...",
-      "summary": "この心理尺度では、生成AIへの依存を2つの側面から捉えています。一つは、課題の解決や意思決定、思考の補助などを生成AIに頼る「道具的依存」です。もう一つは、生成AIを社会的な意味を持つ会話相手のように捉え、心理的に頼る「関係的依存」です。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/expert/articles/4866074c014e569be73f0c4dea2fdfd81c6843cb",
-      "date": "2026-12-26",
+      "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI ...",
+      "summary": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。",
+      "source": "ITmedia",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+      "date": "2026-12-29",
       "category": "ai"
     },
     {
-      "title": "GPTもClaudeも使い分け…JR東日本の「生成AI活用」が凄い、社員自作 ...",
-      "summary": "「AIを全社に導入しても、第一線職場の仕事が変わらない」──多くの大企業が抱えるこの悩みに、JR東日本は“第一線職場が自ら作る”という方法で挑んでいる。たとえば、駅や車両メンテナンス、保線などの第一線職場を知る社員がアプリを作り、試し、改善する。",
-      "source": "ビジネス+IT",
-      "url": "https://www.sbbit.jp/article/cont1/189149",
-      "date": "2026-12-24",
+      "title": "PlayStationのプライバシーポリシーに「AIの学習」 日本版にも明記",
+      "summary": "PlayStationの日本版プライバシーポリシーに、個人情報の利用例としてAIと機械学習モデルの開発とトレーニングが加わりました。以前の版との違い、学習に使う情報の種類が示されていないこと、AI学習だけを断る項目がないこと、利用者が確かめられる設定と窓口を整理します。",
+      "source": "innovatopia",
+      "url": "https://innovatopia.jp/ai/ai-news/125556/",
+      "date": "2026-12-29",
       "category": "ai"
     },
     {
-      "title": "ゴルフ＝ウッズ、来年のメジャー復帰に意欲 出場試合増も希望",
-      "summary": "［２７日 ロイター］ - 男子ゴルフでメジャー通算１５勝を誇るタイガー・ウッズ（米国）は２７日、故障からの復帰を目指す中、２０２７年はメジャー大会への復帰を果たし、出場試合数を増やしたいとの意向を示した。",
-      "source": "Reuters on MSN",
-      "url": "https://www.msn.com/ja-jp/sports/golf/%E3%82%B4%E3%83%AB%E3%83%95-%E3%82%A6%E3%83%83%E3%82%BA-%E6%9D%A5%E5%B9%B4%E3%81%AE%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E5%BE%A9%E5%B8%B0%E3%81%AB%E6%84%8F%E6%AC%B2-%E5%87%BA%E5%A0%B4%E8%A9%A6%E5%90%88%E5%A2%97%E3%82%82%E5%B8%8C%E6%9C%9B/ar-AA2kr74o",
-      "date": "2026-12-28",
-      "category": "golf"
-    },
-    {
-      "title": "ジュニアにツアー出場の道を――「自分がやってもらったことを ...",
-      "summary": "桑木志帆（くわき・しほ）が26日、地元・岡山県で自身の名を冠したジュニアゴルフ大会を開催した。2回目を迎えた大会には144人が参加。終了後の囲み取材では、ジュニア育成にかける思いと大会のさらなる発展に向けた構想を明かした。",
-      "source": "e!Golf（イーゴルフ）",
-      "url": "https://egolf.jp/tournews/266685/",
-      "date": "2026-12-28",
-      "category": "golf"
-    },
-    {
-      "title": "問題行動に“罰打”や“失格”を課すことが可能になった2026年 対象になったのは“なぜか”リブゴルフの選手ばかり！？",
-      "summary": "2026年、メジャー大会で選手の「行動規範」違反に対する罰則が強化され、クラブを投げるなどの行為に2罰打や失格が科されるケースも登場。セルヒオ・ガルシアやジョン・ラームらの振る舞いが注目を集めました。",
-      "source": "ゴルフのニュース on MSN",
-      "url": "https://www.msn.com/ja-jp/sports/golf/%E5%95%8F%E9%A1%8C%E8%A1%8C%E5%8B%95%E3%81%AB-%E7%BD%B0%E6%89%93-%E3%82%84-%E5%A4%B1%E6%A0%BC-%E3%82%92%E8%AA%B2%E3%81%99%E3%81%93%E3%81%A8%E3%81%8C%E5%8F%AF%E8%83%BD%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F2026%E5%B9%B4-%E5%AF%BE%E8%B1%A1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%AF-%E3%81%AA%E3%81%9C%E3%81%8B-%E3%83%AA%E3%83%96%E3%82%B4%E3%83%AB%E3%83%95%E3%81%AE%E9%81%B8%E6%89%8B%E3%81%B0%E3%81%8B%E3%82%8A/ar-AA2kqK4d",
-      "date": "2026-12-28",
-      "category": "golf"
-    },
-    {
-      "title": "男子はタイトリストが席巻 女子は「QUANTUM」／国内ツアー優勝ギア ...",
-      "summary": "2026年の国内ツアーは男子23大会、女子37大会が行われた。各トーナメントの優勝者が使用していたギアをメーカー、モデル別に集計。日本ツアーで今季流行したクラブ、ボールのランキングを調査した。初回はドライバー（1W）編。",
-      "source": "ゴルフダイジェスト・オンライン",
-      "url": "https://news.golfdigest.co.jp/news/tgt/article/198257/1/",
-      "date": "2026-12-27",
-      "category": "golf"
-    },
-    {
-      "title": "茨城でマイカー不要のゴルフ旅！JR水戸駅から送迎付きで1泊2日・2 ...",
-      "summary": "同ツアーは、1泊2日で2つのゴルフ場を巡り、2ラウンドを楽しめる。上野駅からJR水戸駅までは特急列車で約1時間。水戸駅到着後は送迎車でゴルフ場へ向かう。2日間で異なる2つのゴルフ場をプレイでき、ゴルフ場併設の宿泊施設で夕食・朝食付きで滞在できる。",
-      "source": "ストレートプレス",
-      "url": "https://straightpress.jp/20261227/1804454",
-      "date": "2026-12-27",
-      "category": "golf"
-    },
-    {
-      "title": "＜産経抄＞李在明氏、トランプ氏とのゴルフ実現を急いだが…",
-      "summary": "トランプ米大統領との有意義なゴルフ実現を―。今月中旬、米フロリダ州で行われた20カ国・地域（G20）首脳会議や米韓首脳会談に合わせ、韓国の李在明大統領がこんな青写真を描いていた。結局、不発に終わった。",
+      "title": "東証、一時600円超高 米半導体株高を受け、東京市場でもAI半導体 ...",
+      "summary": "29日午前の東京株式市場は、日経平均株価（225種）が反発した。上げ幅は一時600円を超え、6万円を回復。前日の米半導体株高を受け、東京市場でも人工知能（AI）、半導体関連銘柄に買いが入った。前日までに下落した銘柄を中心に買い戻す動きが広がった。",
       "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261228-7UXYXTLRBNPTDPJDATQFJXROIY/",
-      "date": "2026-12-27",
-      "category": "golf"
+      "url": "https://www.sankei.com/article/20261229-A3FA3XPNJJM35JPYNQWPF4DS34/",
+      "date": "2026-12-28",
+      "category": "ai"
     },
     {
-      "title": "世界ゴルフ殿堂入りの66歳が親子大会出場を熱望「一度だけ出たい ...",
-      "summary": "世界ゴルフ殿堂入り選手のジュリー・インクスター（米）が、PNC選手権への出場を熱望しているようだ。米ゴルフウィークが伝えた。 メジャー7勝を含むLPGAツアー通算31勝を誇るレジェンドは、年末恒例イベントに強い思いを寄せている。",
+      "title": "リーマン予想、ABC予想…AIで数学の難問解決と発表相次ぐ",
+      "summary": "2026年には167年間にわたり証明されなかった「リーマン予想」をはじめとする数学の難問を人工知能（AI）が解決したとする発表が相次いだ。急速な進歩を遂げるAIの能力は数学者を上回りつつあり、研究や教育の在り方にも変革を迫っている。",
+      "source": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOSG237LO0T21C26A2000000/",
+      "date": "2026-12-28",
+      "category": "ai"
+    },
+    {
+      "title": "行政ニュース AI、米中の寡頭支配進む＝「主権」維持へ、国産化が ...",
+      "summary": "生成ＡＩ（人工知能）の爆発的な普及とともに、米国と中国によるテクノロジーの寡頭支配の脅威が忍び寄っている。豊富な資金と人材を投じ、最先端モデルの開発で先行する両国の技術は世界を席巻しつつある。",
+      "source": "portal.ijamp.jiji",
+      "url": "https://portal.ijamp.jiji.com/portal/news/detail/2026122800689",
+      "date": "2026-12-28",
+      "category": "ai"
+    },
+    {
+      "title": "GDO編集部が選ぶ2026年の10大ニュース＜男子ツアー編＞",
+      "summary": "2026年にGDOが配信したニュースの中から、編集部が独自に10大ニュースを選出。全3回にわたり、ことしのゴルフ界を彩ったホットな話題を振り返る。第1回は男子ツアー編。 【画像】気迫のこもるタイガー・ウッズ最新の1枚 …",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/642b9258b6f5d22c8e80a847240d01ec4c73e8ca",
-      "date": "2026-12-27",
+      "url": "https://news.yahoo.co.jp/articles/f011c6f40ffea66ae0a07472f9a93a653dcee2cc",
+      "date": "2026-12-29",
       "category": "golf"
     },
     {
-      "title": "【ゴルフばか日誌#152】鳥取砂丘隣の絶景ゴルフ場で不可解な連続ロストボール！ 京都・鳥取3コース攻略",
-      "summary": "サラリーマンを卒業し、車中泊で全国のゴルフ場制覇を目指す“ゴルフばか”こと木村公一さんの「ゴルフばか日誌」第152話。前回は10日間の関東攻めから帰宅して終わっています。",
-      "source": "みんなのゴルフダイジェスト on MSN",
-      "url": "https://www.msn.com/ja-jp/sports/%E5%85%A8%E8%88%AC/%E3%82%B4%E3%83%AB%E3%83%95%E3%81%B0%E3%81%8B%E6%97%A5%E8%AA%8C-152-%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98%E9%9A%A3%E3%81%AE%E7%B5%B6%E6%99%AF%E3%82%B4%E3%83%AB%E3%83%95%E5%A0%B4%E3%81%A7%E4%B8%8D%E5%8F%AF%E8%A7%A3%E3%81%AA%E9%80%A3%E7%B6%9A%E3%83%AD%E3%82%B9%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB-%E4%BA%AC%E9%83%BD-%E9%B3%A5%E5%8F%963%E3%82%B3%E3%83%BC%E3%82%B9%E6%94%BB%E7%95%A5/ar-AA2koC4a",
-      "date": "2026-12-27",
+      "title": "歌手の鈴木愛理が初めてゴルフ番組に出演 三浦翔平、赤西仁ら超 ...",
+      "summary": "歌手、女優として活躍する鈴木愛理が自身のインスタグラムを更新。初めてゴルフ番組に出演したことを嬉しそうに投稿した。 【写真】可愛いミニスカートでばっちり決めた鈴木愛理（全7枚） 俳優の三浦翔平から声をかけてもらい参加が決まったという。",
+      "source": "ALBA Net on MSN",
+      "url": "https://www.msn.com/ja-jp/entertainment/celebrities/%E6%AD%8C%E6%89%8B%E3%81%AE%E9%88%B4%E6%9C%A8%E6%84%9B%E7%90%86%E3%81%8C%E5%88%9D%E3%82%81%E3%81%A6%E3%82%B4%E3%83%AB%E3%83%95%E7%95%AA%E7%B5%84%E3%81%AB%E5%87%BA%E6%BC%94-%E4%B8%89%E6%B5%A6%E7%BF%94%E5%B9%B3-%E8%B5%A4%E8%A5%BF%E4%BB%81%E3%82%89%E8%B6%85%E8%B1%AA%E8%8F%AF%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%A8-%E3%82%8F%E3%81%84%E3%82%8F%E3%81%84%E6%A5%BD%E3%81%97%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%A7%E3%81%99/ar-AA2kvGw9",
+      "date": "2026-12-29",
       "category": "golf"
+    },
+    {
+      "title": "2026年のゴルフ人気シャフト総括！ ツアーではフジクラ独占、SNS ...",
+      "summary": "2026年のリシャフト市場では、SNSで話題になったモデルも目立ちました。その多くは比較的小規模なメーカーの「カスタム系」で、性能の高さをSNSで発信してゴルファーの注目を集めたモデルです。",
+      "source": "みんなのゴルフダイジェスト",
+      "url": "https://www.golfdigest-minna.jp/_ct/17885031",
+      "date": "2026-12-29",
+      "category": "golf"
+    },
+    {
+      "title": "桑木志帆の全英制覇、原英莉花の新人賞… 日本勢の“快進撃”に ...",
+      "summary": "桑木志帆（くわき・しほ）の海外メジャー制覇を筆頭に、日本勢の活躍が世界のゴルフ界を沸かせた2026年。悲願の米ツアー初優勝を手にした選手がいる一方、復活を目指して苦闘を続けた選手もいた。歓喜と悔しさが交錯した1年を振り返る。",
+      "source": "e!Golf（イーゴルフ）",
+      "url": "https://egolf.jp/tournews/265977/",
+      "date": "2026-12-29",
+      "category": "golf"
+    },
+    {
+      "title": "【ゴルフばか日誌#154】荒天月例で島根和牛ゲット！ 緊急帰還から掟を破って「九州一周43連チャン」へ",
+      "summary": "サラリーマンを卒業し、車中泊で全国のゴルフ場制覇を目指す“ゴルフばか”こと木村公一さんの「ゴルフばか日誌」第154話。前回は、道の駅「醍醐の里」で車中泊して終わっています。",
+      "source": "みんなのゴルフダイジェスト on MSN",
+      "url": "https://www.msn.com/ja-jp/sports/golf/%E3%82%B4%E3%83%AB%E3%83%95%E3%81%B0%E3%81%8B%E6%97%A5%E8%AA%8C-154-%E8%8D%92%E5%A4%A9%E6%9C%88%E4%BE%8B%E3%81%A7%E5%B3%B6%E6%A0%B9%E5%92%8C%E7%89%9B%E3%82%B2%E3%83%83%E3%83%88-%E7%B7%8A%E6%80%A5%E5%B8%B0%E9%82%84%E3%81%8B%E3%82%89%E6%8E%9F%E3%82%92%E7%A0%B4%E3%81%A3%E3%81%A6-%E4%B9%9D%E5%B7%9E%E4%B8%80%E5%91%A843%E9%80%A3%E3%83%81%E3%83%A3%E3%83%B3-%E3%81%B8/ar-AA2kvfIm",
+      "date": "2026-12-29",
+      "category": "golf"
+    },
+    {
+      "title": "ゴルフ界のビッグカップルが結婚式、ウェディングドレスと ...",
+      "summary": "女子ゴルファーの四村彩也香（27）が29日までにインスタグラムを更新。2024年の賞金王金谷巧実（28）と、今季自身の最終戦で大逆転の初シードを獲得した吉本こ… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com） …",
+      "source": "日刊スポーツ",
+      "url": "https://www.nikkansports.com/sports/golf/news/202612290000505.html",
+      "date": "2026-12-29",
+      "category": "golf"
+    },
+    {
+      "title": "若者だけでなく50代以上の利用も増加!? ゴルフ場の「リゾート ...",
+      "summary": "ゴルフ場の人手不足が深刻化する中、解決策の一つとして注目を集めるのが「リゾートバイト」です。ホテルや旅館の求人が多くを占める中、近年はゴルフ場の求人も増加しているといいます。",
+      "source": "e!Golf（イーゴルフ）",
+      "url": "https://egolf.jp/life/265836/",
+      "date": "2026-12-29",
+      "category": "golf"
+    },
+    {
+      "title": "ゴルフ界のビッグカップルが結婚式、参列女子「本当に本当に ...",
+      "summary": "四村が訪れたのは2024年男子ツアー賞金王の金谷拓実と、初の女子ツアーシード権を獲得した吉本ここねの結婚式。「金谷拓実さんここ ご結婚おめでとう御座います 友達にこんなに素敵な夫婦がいるなんて誇りに思います 本当に本当にステキという言葉が溢れてました 幸せな気持ちをありがとう そ…",
+      "source": "THE ANSWER",
+      "url": "https://the-ans.jp/news/770486/",
+      "date": "2026-12-29",
+      "category": "golf"
+    },
+    {
+      "title": "「大きいボールが3つある」CJD新人モデル、ボウリング場での大胆 ...",
+      "summary": "ダンサーグループ「CYBERJAPAN DANCERS」（CJD、サイバージャパン・ダンサーズ）の新人メンバーでモデルのMIU（みう）が28日までに自身のインスタグラムを更新。",
+      "source": "中日新聞Web on MSN",
+      "url": "https://www.msn.com/ja-jp/news/other/%E5%A4%A7%E3%81%8D%E3%81%84%E3%83%9C%E3%83%BC%E3%83%AB%E3%81%8C3%E3%81%A4%E3%81%82%E3%82%8B-cjd%E6%96%B0%E4%BA%BA%E3%83%A2%E3%83%87%E3%83%AB-%E3%83%9C%E3%82%A6%E3%83%AA%E3%83%B3%E3%82%B0%E5%A0%B4%E3%81%A7%E3%81%AE%E5%A4%A7%E8%83%86%E8%A1%A3%E8%A3%85%E3%81%AB%E3%83%8D%E3%83%83%E3%83%88%E9%A8%92%E7%84%B6-%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E5%85%A5%E3%81%A3%E3%81%A6%E5%A4%A7%E5%84%AA%E5%8B%9D-%E5%AE%89%E5%AE%9A%E3%81%AE%E7%99%92%E3%81%97/ar-AA2ksJYs",
+      "date": "2026-12-28",
+      "category": "bowling"
+    },
+    {
+      "title": "人数VS時間のボウリング対決、サンシャイン池崎やソマオ ...",
+      "summary": "麒麟・川島がMCを務める特番「TEAM vs TIME」（中京テレビ・日本テレビ系）が1月1日（金・祝）に放送される。",
+      "source": "ナタリー on MSN",
+      "url": "https://www.msn.com/ja-jp/news/other/%E4%BA%BA%E6%95%B0vs%E6%99%82%E9%96%93%E3%81%AE%E3%83%9C%E3%82%A6%E3%83%AA%E3%83%B3%E3%82%B0%E5%AF%BE%E6%B1%BA-%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E6%B1%A0%E5%B4%8E%E3%82%84%E3%82%BD%E3%83%9E%E3%82%AA-%E3%83%9F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E3%81%8C%E6%8C%91%E6%88%A6/ar-AA2krUZe",
+      "date": "2026-12-28",
+      "category": "bowling"
+    },
+    {
+      "title": "「さわやか律子さん」をしのぶ ボウリングブームのヒロイン、女子 ...",
+      "summary": "１９７０年代のボウリングブームをけん引したプロボウラーの中山律子さんが、２０２６年１１月７日に病気のため８４歳で死去した。テレビコマーシャル（ＣＭ）で見せた笑顔と、「さわやか律子さん」のフレーズで旋風を起こした第一人者。",
+      "source": "時事ドットコム",
+      "url": "https://www.jiji.com/jc/v8?id=20261228sportsstories",
+      "date": "2026-12-28",
+      "category": "bowling"
     },
     {
       "title": "鶴瓶＆ナイナイの英語禁止ボウリング2025【1/1 23時~鶴ナイ2027放送】",
@@ -161,22 +185,6 @@
       "source": "ABEMA",
       "url": "https://abema.tv/channels/special-plus/slots/9xmeiYbwGNoL5D",
       "date": "2026-12-28",
-      "category": "bowling"
-    },
-    {
-      "title": "放送から約25年！ボウリングを題材とした名作ドラマ『ゴールデン ...",
-      "summary": "ボウリングを題材とした人気テレビドラマ『ゴールデンボウル』が、2027年1月2日（土）午前8時からCS放送『日テレプラス』で一挙再放送される。2002年の初回放送から約25年を迎える同作品を、お正月に再び楽しむことができる。",
-      "source": "bowling-agent.com",
-      "url": "https://bowling-agent.com/2026/12/28/4505/",
-      "date": "2026-12-27",
-      "category": "bowling"
-    },
-    {
-      "title": "60回もの手術を乗り越えて世界の舞台へ！パラボウリング世界選手 ...",
-      "summary": "2027年1月22日から2月2日までタイ・バンコクで開催される『2026 IBFパラボウリング世界選手権』に向け、オーストラリア代表に選出されたアダム・キーティングとAJ・ジャマルが準備を進めている。",
-      "source": "bowling-agent.com",
-      "url": "https://bowling-agent.com/2026/12/27/4500/",
-      "date": "2026-12-27",
       "category": "bowling"
     },
     {
@@ -188,36 +196,36 @@
       "category": "bowling"
     },
     {
-      "title": "ボウリング場でプロレス？笹塚ボウル、年間200回の仕掛けとは",
-      "summary": "町内会や商店街のつながりが弱くなり、人と人が自然に出会う場所は少なくなっている。そんな時代に、ユニークな取り組みで話題を集めるボウリング場がある。東京渋谷区にある笹塚ボウル。ここでは、朝からシニアが集まり、夕方には子どもたちがボウリングを学ぶ。",
-      "source": "マイナビニュース",
-      "url": "https://news.mynavi.jp/article/20261214-5543113/",
-      "date": "2026-12-14",
-      "category": "bowling"
-    },
-    {
-      "title": "株式会社メリーランドが九州のボウリング界に新たな挑戦！ ”男子 ...",
-      "summary": "全国からトッププロ55名が集結。12月3日～5日、メリーランドタケオボウルで開催。 株式会社メリーランド（本社：佐賀県武雄市、代表取締役社長：山内茂樹）が運営するメリーランドタケオボウル（佐賀県武雄市）において、2026年12月3日（木）から12月5日（土）までの3日間、公益社団…",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/pressrelease/prtimes/ZDMO4Z6EONLC5AZZCZU6VBN5TI/",
-      "date": "2026-11-30",
-      "category": "bowling"
-    },
-    {
-      "title": "シニア世代がゲームに夢中 ブームを経験した年代がボウリング ...",
-      "summary": "特集は高齢者限定のゲーム大会です。全国的なブームを経験した年代にとってなじみ深いスポーツ、ボウリングのゲームを活動に取り入れているシニアクラブがあり、交流の輪を広げる新しい形として行政も後押ししています。 青森市の市民センターで …",
-      "source": "日テレNEWS",
-      "url": "https://news.ntv.co.jp/n/rab/category/society/rad3ecdfd8f9924d4aa9b9655445a0cd86",
-      "date": "2026-11-23",
-      "category": "bowling"
-    },
-    {
       "title": "【復刻連載５】中山律子さん、宣伝マンと結婚に「これでボウリングは終わり」の声も出産後も投げた",
       "summary": "日本プロボウリング協会は7日、元プロボウラーの中山律子さんが死去したと発表した。84歳。ここ数年は病気で療養していた。",
       "source": "日刊スポーツ on MSN",
       "url": "https://www.msn.com/ja-jp/entertainment/%E5%85%A8%E8%88%AC/%E5%BE%A9%E5%88%BB%E9%80%A3%E8%BC%89%EF%BC%95-%E4%B8%AD%E5%B1%B1%E5%BE%8B%E5%AD%90%E3%81%95%E3%82%93-%E5%AE%A3%E4%BC%9D%E3%83%9E%E3%83%B3%E3%81%A8%E7%B5%90%E5%A9%9A%E3%81%AB-%E3%81%93%E3%82%8C%E3%81%A7%E3%83%9C%E3%82%A6%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%AF%E7%B5%82%E3%82%8F%E3%82%8A-%E3%81%AE%E5%A3%B0%E3%82%82%E5%87%BA%E7%94%A3%E5%BE%8C%E3%82%82%E6%8A%95%E3%81%92%E3%81%9F/ar-AA2gW9XZ",
       "date": "2026-11-07",
       "category": "bowling"
+    },
+    {
+      "title": "【復刻連載4】中山律子さん、現役時代はタブーだった数々の奇癖に ...",
+      "summary": "日本プロボウリング協会は7日、元プロボウラーの中山律子さんが死去したと発表した。84歳。ここ数年は病気で療養していた。 中山さんは1969年に女子プロ第1期生としてデビュー。70年にはテレ生中継で女子プロ初のパーフェクトゲームを達成し、71年には …",
+      "source": "日刊スポーツ",
+      "url": "https://www.nikkansports.com/sports/news/202611070000977.html",
+      "date": "2026-11-07",
+      "category": "bowling"
+    },
+    {
+      "title": "スカイAパーフェクトボウリング",
+      "summary": "プロ野球（阪神タイガース主催の公式戦、オープン戦、ファーム戦）や大学野球、夏の高校野球、ゴルフ、スポーツクライミングなど豊富なスポーツ番組を重点的に放送しています。さらに釣りやボウリング、また探偵！ナイトスクープなどの人気番組も彩りを添えています。",
+      "source": "sky-a.asahi.co.jp",
+      "url": "https://sky-a.asahi.co.jp/category/bowling/11000300/",
+      "date": "2026-06-14",
+      "category": "bowling"
+    },
+    {
+      "title": "キャンプ好きの意表をつく！気を使わせない“ちょうどいい”冬の ...",
+      "summary": "記事全文を読む場合にはCAMP HACKオリジナルサイトへ アイキャッチ画像出典：楽天市場 一年の感謝を込めて、ちょっとしたプレゼントを贈りませんか？ いつも一緒にキャンプに行ってくれるあの人へ、もう少し仲良くなりたいあの人へ。",
+      "source": "イチオシ on MSN",
+      "url": "https://www.msn.com/ja-jp/lifestyle/shopping/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E5%A5%BD%E3%81%8D%E3%81%AE%E6%84%8F%E8%A1%A8%E3%82%92%E3%81%A4%E3%81%8F-%E6%B0%97%E3%82%92%E4%BD%BF%E3%82%8F%E3%81%9B%E3%81%AA%E3%81%84-%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-%E5%86%AC%E3%81%AE%E3%83%97%E3%83%81%E3%82%AE%E3%83%95%E3%83%887%E9%81%B8/ar-AA2jugZO",
+      "date": "2026-12-29",
+      "category": "camp"
     },
     {
       "title": "北海道キャンプ2026年人気記事ランキングTOP10 温泉付きの新キャンプ ...",
@@ -233,14 +241,6 @@
       "source": "ROOMIE（ルーミー）",
       "url": "https://www.roomie.jp/2026/12/1956125/",
       "date": "2026-12-24",
-      "category": "camp"
-    },
-    {
-      "title": "アウトドアブランド「WAQ」が初の新春福袋を1月1日発売！最大16,760 ...",
-      "summary": "冬キャンプの食事・睡眠・くつろぎをテーマにした3種類の限定セット。全セット20％以上OFF、最大27％OFF。 アウトドアブランド「WAQ（ワック）」を展開するWAQ株式会社（代表取締役：佐伯成都）は、ブランドとして初めてとなる福袋「2027年 新春福袋」全3種類を、2027年1…",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/pressrelease/prtimes/W7YUZZFASFMZ3MXXBFFTGJ2IPA/",
-      "date": "2026-12-23",
       "category": "camp"
     },
     {
@@ -260,14 +260,6 @@
       "category": "camp"
     },
     {
-      "title": "かさばるキャンプギアを最大約50％圧縮！WAQから大容量250Lの ...",
-      "summary": "アウトドアブランド「WAQ（ワック）」を展開するWAQ株式会社は、2026年12月18日（金）12時より、かさばるキャンプギアをまとめて収納・圧縮できる大容量バッグ「Compression GearBag（コンプレッションギアバッグ）」を発売いたします。",
-      "source": "ラブすぽ on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/%E3%81%8B%E3%81%95%E3%81%B0%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E3%82%AE%E3%82%A2%E3%82%92%E6%9C%80%E5%A4%A7%E7%B4%8450-%E5%9C%A7%E7%B8%AE-waq%E3%81%8B%E3%82%89%E5%A4%A7%E5%AE%B9%E9%87%8F250l%E3%81%AE-compression-gearbag-%E3%81%8C%E6%96%B0%E7%99%BA%E5%A3%B2/ar-AA2jXrx5",
-      "date": "2026-12-20",
-      "category": "camp"
-    },
-    {
       "title": "ポタ電でも長時間使えるヒーター。防災、キャンプ、家の中と毎日 ...",
       "summary": "舟津カナ アメリカ・LA在住。ジープ・ラングラーでオフロードキャンプに出かけ、アンティークを掘り出す”ワクワク追求人”。保護猫2匹と暮らす家は、ビンテージのランタンと最新ガジェット、アウトドアギアが同居する小さな遊び場。",
       "source": "ROOMIE（ルーミー）",
@@ -276,67 +268,75 @@
       "category": "camp"
     },
     {
-      "title": "【Xmasギフトにも最適】人気キャンプギア4種が精巧なミニチュアに ...",
-      "summary": "～「スゴイッス」「キノコテント」など定番製品を亜鉛合金で忠実に再現。身につけるだけでなく、専用ケースで“飾る楽しみ”も提案～ ビーズ株式会社（本社：大阪府東大阪市、代表取締役社長：大上響）が展開するアウトドアブランド「DOD（ディーオーディー）」は、同ブランドを代表する人気キャン…",
-      "source": "アニメ！アニメ！",
-      "url": "https://animeanime.jp/release/prtimes/20261217/335059.html",
+      "title": "かさばるキャンプギアを最大約50％圧縮！WAQから大容量250Lの ...",
+      "summary": "大型テントや家族分の寝具もまとめて収納。電動ポンプで簡単に圧縮でき、持ち運びに便利なサイドハンドルも搭載。 アウトドアブランド「WAQ（ワック）」を展開するWAQ株式会社は、2026年12月18日（金）12時より、かさばるキャンプギアをまとめて収納・圧縮できる大容量バッグ「Com…",
+      "source": "産経ニュース",
+      "url": "https://www.sankei.com/pressrelease/prtimes/M5UBT5BOSFI6JI6LBFXUWAFUIE/",
+      "date": "2026-12-18",
+      "category": "camp"
+    },
+    {
+      "title": "【2027年新作速報】SOTO初の“約40g手のひらギア”が登場！人気の ...",
+      "summary": "記事全文を読む場合にはCAMP HACKオリジナルサイトへ ※発売日、価格、スペック等は予告なく変更となる恐れがあります。ご了承ください。 SOTOの2027年新製品展示会にお邪魔してきました！ キャンプシーンは冬本番を迎えようとしていますが、アウトドア業界は早くも来年に向けて動…",
+      "source": "イチオシ on MSN",
+      "url": "https://www.msn.com/ja-jp/lifestyle/shopping/2027%E5%B9%B4%E6%96%B0%E4%BD%9C%E9%80%9F%E5%A0%B1-soto%E5%88%9D%E3%81%AE-%E7%B4%8440g%E6%89%8B%E3%81%AE%E3%81%B2%E3%82%89%E3%82%AE%E3%82%A2-%E3%81%8C%E7%99%BB%E5%A0%B4-%E4%BA%BA%E6%B0%97%E3%81%AE-%E3%82%AB%E3%82%B3%E3%83%A0-%E6%96%B0%E9%A1%94%E3%81%AA%E3%81%A9%E6%B3%A8%E7%9B%AE%E3%81%AE7%E9%81%B8/ar-AA2jfiSl",
       "date": "2026-12-17",
       "category": "camp"
     },
     {
-      "title": "Appleの初売り2027、対象外の8製品まとめ。”選抜漏れ”は今すぐ買っ ...",
-      "summary": "先に目を通しておくと、本文が読みやすくなるらしいです💡 Appleの初売り2027（1月2日〜5日）で、iPhone 18 Pro・iPhone Duo・MacBook Neo・無印iPad・Apple TV 4K・Mac Studio・Studio Display・Apple …",
-      "source": "ゴリミー",
-      "url": "https://gori.me/apple/apple-news/174309",
+      "title": "もう「折りたためないiPhone」には戻れない。「iPhone Duo」長期使用 ...",
+      "summary": "数年前からAppleファンの間で噂されてきた“折りたためるiPhone”。今年は発表される、今年こそ発表されるを何度か繰り返し、2026年9月の発表イベントで「iPhone Duo」として遂にお披露目され、中央の折り目が見える・見えない問題、36万円超えの価格など、よくも悪くも2…",
+      "source": "GAME Watch",
+      "url": "https://game.watch.impress.co.jp/docs/feature/2166635.html",
+      "date": "2026-12-29",
+      "category": "apple"
+    },
+    {
+      "title": "iPhoneを売ってApple Watchのペアリング解除を忘れたら？ 本体で消去し ...",
+      "summary": "ペアリングしていたiPhoneを売ってしまったApple Watchも、本体で「すべてのコンテンツと設定を消去」をしてから、今のiPhoneの「探す」で「解除」すれば売れる状態にできます。Series 9で実際に通った手順を、画面つきとApple公式の情報でまとめました。",
+      "source": "Smart Watch Life",
+      "url": "https://www.smartwatchlife.jp/107204/",
+      "date": "2026-12-29",
+      "category": "apple"
+    },
+    {
+      "title": "腕時計に話すと、大きな字幕に。聞こえにくい家族と話すアプリ ...",
+      "summary": "［Tiida Tech Ltd］iPhoneは相手の手元へ、声は自分の手首から。Android版も配信中。7日間無料、その後は980円の買い切りApple Watchに話したひと言が、相手の手元に大きな字幕で出る（イメージ画像：AIで制作）Tiida Tech Ltd.（本社：英…",
+      "source": "時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?k=000000008.000139126&g=prt",
+      "date": "2026-12-29",
+      "category": "apple"
+    },
+    {
+      "title": "【独自調査結果】初売りでApple製品を買う人は？ 狙いと予算",
+      "summary": "iPhone Maniaでは、年明けの初売りでApple製品を買う予定があるか、狙っているもの、買う場所、予算、決め手、そして買わない方の理由を探る読者アンケートを実施しました。あわせて、2026年にApple製品へ使った金額も伺いました。",
+      "source": "iPhone Mania",
+      "url": "https://iphone-mania.jp/apple-611116/",
       "date": "2026-12-28",
       "category": "apple"
     },
     {
-      "title": "Apple、1月2日から初売り 最大4万8000円分のギフトカード、限定AirTagも",
-      "summary": "Appleは12月27日、対象製品の購入で最大4万8000円分のApple Gift Cardがもらえる初売りを、2027年1月2日から5日まで日本で開催すると発表した。",
-      "source": "CNET Japan",
-      "url": "https://japan.cnet.com/article/35257076/",
+      "title": "Apple初売り2027の無料壁紙5種類！購入不要で今すぐ入手",
+      "summary": "Appleが、2027年の「Appleの初売り」に合わせて、だるまを描いた無料壁紙を公開しました。iPhone、iPhone Duo、iPad、Mac、Apple Watch向けの全5種類です。商品を購入する必要はなく、初売り開始前の12月28日時点でダウンロードできます。",
+      "source": "iPhone Mania",
+      "url": "https://iphone-mania.jp/apple-611079/",
       "date": "2026-12-28",
       "category": "apple"
     },
     {
-      "title": "Appleの長期凍結「Bongo計画」が再始動か？iPhone 20 Proにソリッド ...",
-      "summary": "Bongo計画の再始動：技術的な難しさや量産時の信頼性不足により、過去に見送られたソリッドステート触覚ボタンの設計目標が、iPhone 20 Proで全面採用されると噂されています。",
-      "source": "mashdigi",
-      "url": "https://mashdigi.com/intl/ja/iphone-20-pro-bongo-project-solid-state-buttons/",
+      "title": "アップルがiPhone Duo利用者に警告「内側ディスプレイに保護フィルム ...",
+      "summary": "アップルは、内側ディスプレイを鋭利なもので押さないよう、爪などで強く押しすぎないようにも注意している。刺激の強い化学薬品や溶剤も使わないよう求めており、iPhone Duoを消毒する方法と、 Nano-textureディスプレイを手入れする方法 のページへのリンクも載せている。",
+      "source": "Forbes JAPAN",
+      "url": "https://forbesjapan.com/articles/detail/110129",
       "date": "2026-12-28",
       "category": "apple"
     },
     {
-      "title": "iPhone 17がAppleの初売り2027で実質60,320円に。下取り＋乗り換えで月々 ...",
-      "summary": "定価159,800円の iPhone 17（256GB） が、条件がそろうと実質60,320円まで下がる。1月2日から5日まで開かれる2027年の「Appleの初売り」で、下取りと乗り換え、初売りの特典を重ねて計算した額だ。",
-      "source": "ゴリミー",
-      "url": "https://gori.me/apple/apple-news/174259",
-      "date": "2026-12-27",
-      "category": "apple"
-    },
-    {
-      "title": "8年前のiPhoneはそろそろ限界？ 銀行アプリのサポート終了が相次ぐ ...",
-      "summary": "（2ページ目）金融機関アプリの利用に､古いiOSが\"使えなくなる\"動きが加速中。不正アクセスや出金被害を防ぐため､主要銀行などが一斉にサポート対応OSを引き上げている。乗り換え時期やオトクな購入方法､今こそ最新iPhoneを手に入れるべき理由とは？",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968589?page=2",
-      "date": "2026-12-27",
-      "category": "apple"
-    },
-    {
-      "title": "Appleの初売りが2027年1月2日〜5日に開催。対象製品で最高48,000円分の ...",
-      "summary": "Appleは12月27日、日本のお正月を祝う初売りの詳細を発表しました。2027年1月2日から1月5日まで、対象製品の購入で最高48,000円分の『Apple Gift Card』が付与されるほか、対象の『iPhone』を購入した先着11万 …",
-      "source": "AppBank",
-      "url": "https://www.appbank.net/2026/12/27/goods-books/3217265.php",
-      "date": "2026-12-27",
-      "category": "apple"
-    },
-    {
-      "title": "1月2日から「Appleの初売り」 ダルマの新AirTagや6色のケース“ガチャ”",
-      "summary": "アップルは、2027年1月2日から「Appleの初売り」を開始する。対象製品を購入すると、最大48,000円のApple Gift Cardをプレゼントするほか、対象のiPhone購入者には先着11万5,000名限定で2027年デザインの「Daruma」AirTagを配布する。",
-      "source": "Impress Watch",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168292.html",
-      "date": "2026-12-27",
+      "title": "ベストバイはiPhone Duo、一番のおすすめはiPad mini。2026年のAppleを ...",
+      "summary": "By リンクマン 2026年は、Appleにとって話題の多い1年でした。4月には創立50周年を迎え、9月にはティム・クックさんからジョン・ターナスさんへのCEO交代もあり、製品も3月に登場したMacBook Neoから、9月に発表された折りたたみのiPhone Duo、そして10…",
+      "source": "GetNavi web on MSN",
+      "url": "https://www.msn.com/ja-jp/technology/tech-companies/%E3%83%99%E3%82%B9%E3%83%88%E3%83%90%E3%82%A4%E3%81%AFiphone-duo-%E4%B8%80%E7%95%AA%E3%81%AE%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E3%81%AFipad-mini-2026%E5%B9%B4%E3%81%AEapple%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B/ar-AA2ksCto",
+      "date": "2026-12-28",
       "category": "apple"
     },
     {
@@ -348,67 +348,67 @@
       "category": "apple"
     },
     {
-      "title": "【ヤクルト】松本健吾「守るべきものが…」第１子誕生 ボートレース戸田イベント「面白かった」（日刊スポーツ）",
-      "summary": "",
+      "title": "【2/20(土)vs新潟】ボートレースからつSPECIAL DAY！SG第62回ボート ...",
+      "summary": "【2/20(土)vs新潟】ボートレースからつSPECIAL DAY！SG第62回ボートレースクラシック開催記念マッチ 開催のお知らせのページです。サガン鳥栖オフィシャルサイト。最新ニュース、試合情報、チーム・クラブガイド、チケットやスタジアム情報などサガン鳥栖の公式サイトです。",
+      "source": "サガン鳥栖",
+      "url": "https://www.sagan-tosu.net/news/p/56462/",
+      "date": "2026-12-29",
+      "category": "boatrace"
+    },
+    {
+      "title": "【若い女性ファンで激変】ボートレース「推し活」最新事情が ...",
+      "summary": "年末恒例の大一番で、ボートレース界が沸いている。12月20日に長崎のボートレース大村で行われたSGグランプリでは、山田康二がGP初出場で初優勝。年間獲得賞金が約２億6000万円に達し、初の賞金王に輝いた。",
+      "source": "アサ芸プラス",
+      "url": "https://www.asagei.com/excerpt/351004",
+      "date": "2026-12-28",
+      "category": "boatrace"
+    },
+    {
+      "title": "【PGⅠクイーンズクライマックス】子供から「ティアラ被ってきて ...",
+      "summary": "昨年大会の覇者が反撃へ闘志を燃やす。鎌倉涼（37、大坂）はTR1回戦12Rで枠なり3コースから4着。地元の利も生かして好発進といきたかった初戦は中間着にとどまった。",
+      "source": "サンスポ",
+      "url": "https://www.sanspo.com/race/article/general/20261229-YLNHYXC7TBIHXO5CTHQEJQNLUE/",
+      "date": "2026-12-28",
+      "category": "boatrace"
+    },
+    {
+      "title": "【ボートレースコラム】グランプリの順位決定戦出場選手に特典を",
+      "summary": "世間は年末年始のお休みムードだが、公営競技界は今から盛り上がる。ボートレースグランプリ、JRAの有馬記念は終わっても、競輪やオート、地方競馬は大みそかまでトップスターが覇を競う。",
+      "source": "スポニチ",
+      "url": "https://www.sponichi.co.jp/gamble/news/2026/12/29/kiji/20261228s00053000217000c.html",
+      "date": "2026-12-28",
+      "category": "boatrace"
+    },
+    {
+      "title": "【ボートレース】明暗分かれたトライアル初戦！川野芽唯、守屋 ...",
+      "summary": "ボートレース住之江で開催中のPGI第15回クイーンズクライマックスはいよいよ賞金上位の真打ち12名が登場。栄光のティアラを懸けたトライアルが幕を開けた。 トライアル初日の2個レースは、波乱と順当の対照的な決着となった。",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMSElJZndXaGl1UlJUdG95c0laZzBtWWhvQXEyRmNXOEpqbkxJemxYR25lY2NFZlZxTDZ2TFhwMGRaZGZ0QjdvRzcyaHNZb1AwQUg0R1RSZFc1RUU5aWIweFU3Y0Y3RG02Y3dTRVVNbHFvb1VMYWRjTHVmeDU3UWs?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/f3e22acfb85ccc85d5429f27839686788c110811",
       "date": "2026-12-28",
       "category": "boatrace"
     },
     {
-      "title": "絢香、躍動感溢れる新曲「SHINKA」が2027ボートレース新CMソングに。（本人コメントあり）",
-      "summary": "",
-      "source": "ガルポ！",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsSHR4RnBJZDlRZmZpTU9DeTRIZmtnN01Yam42c3M0UXFrbUo5eVJZS3hDVGZuNlNLM1pzcnRxNUdGS04xc1BPeg?oc=5",
-      "date": "2026-12-28",
-      "category": "boatrace"
-    },
-    {
-      "title": "【ボートレース】5年連続出現、最高回収率は642.3％！ 正月戦で狙いたい3つの出目（マクール）",
-      "summary": "",
+      "title": "【ボートレース】住之江QC／QCシリーズ売り上げ3日間で81億円突破 ...",
+      "summary": "◆プレミアムＧ１第１５回クイーンズクライマックス／Ｇ３ＱＣシリーズ（２８日・ボートレース住之江・３日目） プレミアムＧ１第１５回クイーンズクライマックス／Ｇ３ＱＣシリーズ開催３日目の売り上げは２８億８６４２万９８００円だった。",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tSzdfNmdfNzNOMnplZU5PeEhsOTNxcGwyXzdDRjVMZXE1TmREbGI1ZFRmbEM4c2RtMlB5bXd4ank5UHh3d2xCUlZyRW1CZy1vU2M1OVJTbC1LRFhzSHNNVWtBVi1HbnlQRjhkOHROVVpmV3NLeHc0UndvS3Nvd1E?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/46ee701085cb2f98c9c3b36b2ce89168dc8ba7ed",
       "date": "2026-12-28",
       "category": "boatrace"
     },
     {
-      "title": "ヤクルト・丸山和郁「打つ方は3割。ゴールデングラブ賞を取りたい」 ボートレース界のトップ毒島誠と異色トレ（サンケイスポーツ）",
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEeTFZYTdrbFRKT01jNVh1M1RJZUVWRVZhVlowZVZWTXpwWE85Um9wQzBOS3dSV1JZSG1IV3NHQnFiMzRTSTRTTm5LbjlsUG1kY1pfMEJTUGZmbUNKQXJMOEIwSDlVSzFYbmFMS2s1WGwwcm1XczdKVHdkemxBZms?oc=5",
+      "title": "ヤクルト丸山和郁 ボートレース界最高峰の毒島から学び ...",
+      "summary": "ヤクルト ・丸山和郁外野手（27）が27日、ボートレース戸田で行われたトークショーに出演した。ボートレース界最高峰の称号を持つゴールデンレーサー・毒島誠（42）のジャンパーを着用して登場。",
+      "source": "スポニチ",
+      "url": "https://www.sponichi.co.jp/baseball/news/2026/12/28/kiji/20261228s00001173013000c.html",
       "date": "2026-12-28",
       "category": "boatrace"
     },
     {
-      "title": "ヤクルト丸山和郁 ボートレース界最高峰の毒島から学び「ゴールデングラブ賞を獲れるように」",
-      "summary": "",
-      "source": "スポニチ Sponichi Annex",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOElMOFUtSm9WT2x5VzJFX3ZvanZuRk9QdVhUdkkxdUZXYXlrdFpfS1F6R0ptSGxCOElKMDBFOGlBa1RxQl9sQ0pnVnlFeFN3TTlxXzAyS1hESXpucUEzY19RV2EtWHFpbHhhQzVXRHVJa3dXSjRxejVRTXRvTnQ5Tzh4a09VdWxQSUVzNEpmMA?oc=5",
+      "title": "【ボートレース】グランプリV機の天野晶夫が優出「エンジンは成績 ...",
+      "summary": "天野晶夫（52＝愛知）が優出一番乗りを決めた。今節はグランプリVの41号機を相棒に、安定した着取りで予選を3位通過。迎えた準優9Rも危なげなく押し切って、最終… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com） …",
+      "source": "日刊スポーツ",
+      "url": "https://www.nikkansports.com/public_race/news/202612280002345.html",
       "date": "2026-12-28",
-      "category": "boatrace"
-    },
-    {
-      "title": "【住之江ボート PG1クイーンズクライマックス】平山智加 相棒は「みんなが引きたかった」上昇機（スポニチアネックス）",
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXYllkYjVsLXdoUmhtWHEwMkxtVTF4a09uTFVCS3FQcU9UMXBidFoxSEc2YUd0Ri1pT2tXRjhUNVgteXIyTENRRzZIN29zWTgzSHhyYmtuTmFvNWdaTHY5a0FoV3A2ZlA2aXg4Uzc1RVRkTEdHWjRZUkxNdFptcmM?oc=5",
-      "date": "2026-12-28",
-      "category": "boatrace"
-    },
-    {
-      "title": "【住之江ボート PG1クイーンズクライマックス TR1回戦】12Rは遠藤エミ しっかり仕上げて先制（スポニチアネックス）",
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtbWJzc19hbzVRT0xiVGFfNUhTSkM3SVNDR1loZDNlOFRsXzdWa3haYUpVQ3Z1T2djRVBuQlBNOUpPYTh6MGZqVEZpTWc2ajhGWWptMlk3YndUb0otdC1hcjN3dC13RmEwdDlUYnljcjhheWZjajRPM3dxaF9VRUU?oc=5",
-      "date": "2026-12-28",
-      "category": "boatrace"
-    },
-    {
-      "title": "【ボートレース】山田丈が白星発進「足は全体に少しずついい。バランスが取れている」／若松（日刊スポーツ）",
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByMXZVUWZZRm8zYTk3TjJraUZxZUdzSk5pQ09naHBjVWxkdFdGSEJzNk9Va1Y4T00yYy1RUFh4eFExTEt0dnlHYV9DWmVrZ3VGdjE0RjJjUWFmX21RMVAwV2FGMzVJc21sRFdpaTVNNWFTLVhNZXNjRF9jaUVIaEE?oc=5",
-      "date": "2026-12-27",
       "category": "boatrace"
     }
   ]
