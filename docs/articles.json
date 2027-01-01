@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 11:06 JST",
+  "generated_at": "2027-01-01 11:21 JST",
   "categories": [
     {
       "id": "ai",
@@ -28,82 +28,106 @@
   ],
   "articles": [
     {
-      "title": "半導体株が乱高下、AIから非AIへマネー旋回 裾野広がる日本株健闘",
-      "summary": "2026年の世界株は値上がり銘柄が様変わりした。1〜6月は人工知能（AI）・半導体関連株が買われ、7月以降は「非AI銘柄」に主役が移った。業種の裾野が広い日本株は企業や経営改革の期待も集め世界で優位を保った。",
-      "source": "日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUB2163H0R21C26A2000000/",
+      "title": "函館発、医療とAI融合 「人生会議」で前向きに治療 「優しく ...",
+      "summary": "ＡＩ（人工知能）の急速な進化を背景として、医療と融合させようという動きが函館でも活発化している。函館五稜郭病院と函館稜北病院、公立はこだて未来大が、「人生会議（アドバンス・ケア・プランニング、ＡＣＰ）」への活用に向け、独自のＡＩ開発を進めている。",
+      "source": "e-HAKODATE",
+      "url": "https://www.ehako.com/news/news2026a/15650_index_msg.shtml",
+      "date": "2027-01-01",
+      "category": "ai"
+    },
+    {
+      "title": "AI短編映画は2026年に数十億回の視聴回数を席巻した後、2027年にどこ ...",
+      "summary": "代表的な例は、Hongguoで公開されたAIアニメーション映画「ワンヤオ・トゥル・ジュアン」です。2026年12月初旬までに、作品は15シーズンに発展し、約1,800話に達し、100億回以上の視聴回数を獲得しました。",
+      "source": "ja.laodong",
+      "url": "https://ja.laodong.vn/van-hoa-giai-tri/phim-ngan-ai-se-di-ve-dau-nam-2027-sau-khi-khuay-dao-hang-ti-luot-xem-o-2026-1825705.ldo",
+      "date": "2027-01-01",
+      "category": "ai"
+    },
+    {
+      "title": "市内在住シニア2人 生成AIで｢思い｣を形に 歌と漫画で広がる表現 ...",
+      "summary": "人間の指示に応じて文章やアイデアを自動で生み出す「生成ＡＩ」が台頭し、２０２６年は一般の人々にも身近なツールとして広がり始めた１年となった。シニア世代は最新技術に馴染みにくいと考えられがちだが、八王子市内にもこれを趣味や創作活動に積極的に取り入れている人たちがいる。",
+      "source": "タウンニュース on MSN",
+      "url": "https://www.msn.com/ja-jp/entertainment/%E5%85%A8%E8%88%AC/%E5%B8%82%E5%86%85%E5%9C%A8%E4%BD%8F%E3%82%B7%E3%83%8B%E3%82%A2%EF%BC%92%E4%BA%BA-%E7%94%9F%E6%88%90%EF%BD%81%EF%BD%89%E3%81%A7-%E6%80%9D%E3%81%84-%E3%82%92%E5%BD%A2%E3%81%AB-%E6%AD%8C%E3%81%A8%E6%BC%AB%E7%94%BB%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B%E8%A1%A8%E7%8F%BE-%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82/ar-AA2kHUe2",
+      "date": "2027-01-01",
+      "category": "ai"
+    },
+    {
+      "title": "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本",
+      "summary": "ロボットの頭脳となるフィジカルAIや、自律的に働くAIエージェントの発達は、漫画や映画のような「未来」を引き寄せています。一方で、AIが人の意に反して「暴走」する事案も相次ぎました。速すぎる進化に、AIの開発者や研究者が、人類滅亡説まで掲げて警鐘を鳴らしています。",
+      "source": "朝日新聞デジタル",
+      "url": "https://www.asahi.com/articles/ASVDX2JDTVDXULZU00CM.html",
+      "date": "2027-01-01",
+      "category": "ai"
+    },
+    {
+      "title": "AIと指導者の「暴走」を懸念 経済4誌が2027年を予測",
+      "summary": "主要な経済・ビジネス4誌は翌年の先行きを示す年末の特集号で雑誌ごとに異なる切り口を競う。毎年、それぞれに重視するポイントが分かれやすいが、2027年の予測では人工知能（AI）と国家指導者それぞれの「暴走」を懸念する論調が目立った。とりわけAIに… …",
+      "source": "日経BizGate",
+      "url": "https://bizgate.nikkei.com/article/DGXZQOLM280I7028122026000000",
+      "date": "2027-01-01",
+      "category": "ai"
+    },
+    {
+      "title": "新年特集号 AI半導体支える先端材料 欧米各社の開発激化新年特集号 ...",
+      "summary": "人工知能（ＡＩ）の進化が、半導体材料の開発競争を加速させている。先端ロジックの微細化や新たな素子構造の導入に加え、広帯域メモリー（ＨＢＭ）や３次元ＮＡＮＤの高積層化、先端パッケージングの高度化も進展。従来とは異なる材料やプロセス技術の重要性が高まり、欧米素材各社が開発を競う。",
+      "source": "chemicaldaily",
+      "url": "https://chemicaldaily.com/archives/900873",
       "date": "2026-12-31",
       "category": "ai"
     },
     {
-      "title": "進化する人工知能（AI） 関連ニュース",
-      "summary": "【新着】巨大ＩＰＯ、ＡＩ時代を象徴 「人類存亡リスク」、対応見通せず―米アンソロピック２１世紀の産業革命か、人類最大の脅威か 人工知能（ＡＩ）の急速な性能向上を巡り、各国で警戒感が高まっています。ＡＩ同士が勝手に連携したり、他社をサイバー攻撃したりする「暴走」が発生。",
-      "source": "時事ドットコム",
-      "url": "https://www.jiji.com/jc/v7?id=2023chatAI",
+      "title": "NY株、4年連続の上昇 AI警戒、相場変動激しく",
+      "summary": "12月31日のニューヨーク株式市場は2026年最後の取引となり、ダウ工業株30種平均は4日続落となる前日比441.73ドル安の4万9520.78ドルで取引を終えた。企業の好業績を支えに年間では3.0％高だった。4年連続の上昇。",
+      "source": "産経ニュース",
+      "url": "https://www.sankei.com/article/20270101-HAH6K3TO3BP6RP253GFCH6R5TU/",
       "date": "2026-12-31",
       "category": "ai"
     },
     {
-      "title": "NY株3日続落、493ドル安 AI懸念で節目の5万ドル割れ",
-      "summary": "30日のニューヨーク株式市場のダウ工業株30種平均は3日続落し、前日比493・43ドル安の4万9962・51ドルと節目の5万ドルを割り込んで取引を終えた。人工知能（AI）関連の巨額投資の採算性を巡る懸念が再燃し、売り注文が優勢だった。",
+      "title": "[開催報告]日本産業精神保健学会 産業保健看護職部会のAI研修会に ...",
+      "summary": "入れてよい情報の線引き、匿名化の落とし穴、シャドーAIへの備え。ストレスチェックの集団分析と就業規則チャットボットのハンズオンを実施。 「生きててよかった」と誰もが実感できる社会を目指し、就労継続支援B型事業所「パパゲーノ Work & Recovery」の運営や障害福祉現場向け…",
       "source": "毎日新聞デジタル",
-      "url": "https://mainichi.jp/articles/20261231/kyd/00m/020/001000c",
+      "url": "https://mainichi.jp/articles/20261231/pr2/00m/020/022000c",
       "date": "2026-12-31",
       "category": "ai"
     },
     {
-      "title": "AIロボット、「安全」は日本の勝ち筋になるか",
-      "summary": "さまざまな状況に対応するためにロボットの制御ルールを書き出す負荷と、安全のために制約ルールを書き出す負荷の、どちらが大変かはタスク次第だが、暗黙知や制約ルールを整える負荷が減り、工場や空港などの環境を限定できるタスクからフィジカルＡＩが広がると見込まれる。",
-      "source": "ニュースイッチ",
-      "url": "https://newswitch.jp/p/51233",
-      "date": "2026-12-31",
-      "category": "ai"
+      "title": "60歳から始めて70歳でシングル、右腕1本でシングル——「もう遅い ...",
+      "summary": "2つ目は、 「60歳台でゴルフを始め、70歳でシングルになり、80歳の今でもスコアを落とさない人」 です。一般的に体力の衰えを意識し始める年代からクラブを握り、10年かけてシングル入りを果たしただけでなく、80歳を迎えてもその実力を維持し続けている人物がいるのです。",
+      "source": "ラブすぽ",
+      "url": "https://love-spo.com/article/golfhamental_kiji_20270101/",
+      "date": "2027-01-01",
+      "category": "golf"
     },
     {
-      "title": "AIエージェントは「褒めて伸ばす」のが正解なのか？",
-      "summary": "「エージェントに『I love you』と伝えると成果が上がるなんて話を、2026年12月にしているとは想像もしませんでした」と、ウォーカーは『WIRED』に語る。",
-      "source": "WIRED.jp",
-      "url": "https://wired.jp/article/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "date": "2026-12-31",
-      "category": "ai"
-    },
-    {
-      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎 ...",
-      "summary": "生成AIは、ある日突然生まれて、日常的に利用されるインフラへと発展したわけではありません。「何が起きたか」よりも「なぜ起きたか」に目を向け、技術と社会の両面から、その背景を整理します。",
-      "source": "ITmedia",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
-      "date": "2026-12-31",
-      "category": "ai"
-    },
-    {
-      "title": "韓国、健康情報の検索もAI時代…3人に1人が生成AIを活用、1年で14.7 ...",
-      "summary": "【KOREA WAVE】韓国で健康情報を調べたことがある人の34.9％が、主な情報源の一つに生成AI（人工知能）を挙げた。前年より14.7ポイント上昇し、ポータルサイト、動画配信プラットフォームに次いで3番目に多かった。",
-      "source": "AFPBB News on MSN",
-      "url": "https://www.msn.com/ja-jp/health/%E5%85%A8%E8%88%AC/%E9%9F%93%E5%9B%BD-%E5%81%A5%E5%BA%B7%E6%83%85%E5%A0%B1%E3%81%AE%E6%A4%9C%E7%B4%A2%E3%82%82ai%E6%99%82%E4%BB%A3-3%E4%BA%BA%E3%81%AB1%E4%BA%BA%E3%81%8C%E7%94%9F%E6%88%90ai%E3%82%92%E6%B4%BB%E7%94%A8-1%E5%B9%B4%E3%81%A714-7%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E5%A2%97/ar-AA2kDRqm",
-      "date": "2026-12-30",
-      "category": "ai"
-    },
-    {
-      "title": "ゼロックス株が75%急騰、AIが2027年の「ミーム株ラリー」を ...",
-      "summary": "人工知能（AI）は旧来のテクノロジーを不要にすると考えられている。だが、そのAIが米国で最も歴史あるテクノロジー企業の1社に、もうしばらく存続する理由を与えたのかもしれない。AIを活用したサイバー攻撃を懸念する企業が、重要な情報を再び紙で保 …",
-      "source": "Forbes JAPAN",
-      "url": "https://forbesjapan.com/articles/detail/110243",
-      "date": "2026-12-30",
-      "category": "ai"
-    },
-    {
-      "title": "アイアンやパターの練習は「5分の1」でいい！ スコア91の女性 ...",
-      "summary": "限られた練習時間の中で「どのクラブを優先して練習すべきか」は、多くのアマチュアゴルファーが抱える悩みです。練習場へ行くと、つい打ちやすいアイアンばかりを練習したり、アプローチやパターに多くの時間を割いたりしてはいないでしょうか。",
-      "source": "ラブすぽ on MSN",
-      "url": "https://www.msn.com/ja-jp/news/other/%E3%82%A2%E3%82%A4%E3%82%A2%E3%83%B3%E3%82%84%E3%83%91%E3%82%BF%E3%83%BC%E3%81%AE%E7%B7%B4%E7%BF%92%E3%81%AF-5%E5%88%86%E3%81%AE1-%E3%81%A7%E3%81%84%E3%81%84-%E3%82%B9%E3%82%B3%E3%82%A291%E3%81%AE%E5%A5%B3%E6%80%A7%E3%82%B4%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%81%AB%E5%AD%A6%E3%81%B6-%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E3%81%A8fw%E3%81%A0%E3%81%91-%E3%81%AE%E5%90%88%E7%90%86%E7%9A%84%E3%82%B4%E3%83%AB%E3%83%95%E8%A1%93-%E6%BC%AB%E7%94%BB-%E3%82%B4%E3%83%AB%E3%83%95%E3%81%AF%E6%B0%97%E6%8C%81%E3%81%A1/ar-AA2kEp71",
+      "title": "「これは大変なことになった」 女子ゴルフで広がった“異様な光景 ...",
+      "summary": "2026年の国内女子ゴルフツアーでは、トップ選手たちの熱い戦いが数々のドラマを生んだ。11年ぶりの快挙から史上最多7人でのプレーオフ、さらにはコース上で起きた予想外の珍事まで、今季のツアーを沸かせた名珍場面を振り返る。",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/8adeea5df813ec90a7c006b98b5e16ccddacffb5",
       "date": "2026-12-31",
       "category": "golf"
     },
     {
-      "title": "東京では「打ちっぱなし」の5.7倍! 急増するインドアゴルフ、先進 ...",
-      "summary": "ゴルフ練習場といえば、高い鉄塔に囲まれた屋外の「打ちっぱなし」を思い浮かべる人が多いだろう。しかし、いまや施設数では、ビルの中などにあるインドア練習場の方が多い。 【写真】河本結に吉田鈴もランクイン！ 「ヘアアレンジが可愛い女子プロ」トップ10 …",
-      "source": "ALBA Net on MSN",
-      "url": "https://www.msn.com/ja-jp/sports/golf/%E6%9D%B1%E4%BA%AC%E3%81%A7%E3%81%AF-%E6%89%93%E3%81%A1%E3%81%A3%E3%81%B1%E3%81%AA%E3%81%97-%E3%81%AE5-7%E5%80%8D-%E6%80%A5%E5%A2%97%E3%81%99%E3%82%8B%E3%82%A4%E3%83%B3%E3%83%89%E3%82%A2%E3%82%B4%E3%83%AB%E3%83%95-%E5%85%88%E9%80%B2%E5%9B%BD-%E9%9F%93%E5%9B%BD%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%88%E3%82%8B%E7%B7%B4%E7%BF%92%E5%A0%B4%E3%81%AE%E6%9C%AA%E6%9D%A5/ar-AA2kE4ME",
+      "title": "新春インタビュー 全英女子覇者・桑木志帆、米ツアー挑戦の最終 ...",
+      "summary": "女子ゴルフで2026年に「AIG全英女子オープン」でメジャー初制覇を果たし、国内ツアーで5勝を挙げて年間女王に輝いた桑木志帆（23）＝大和ハウス工業＝がサンケイスポーツの新春インタビューに応じた。",
+      "source": "サンスポ on MSN",
+      "url": "https://www.msn.com/ja-jp/sports/golf/%E6%96%B0%E6%98%A5%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E5%85%A8%E8%8B%B1%E5%A5%B3%E5%AD%90%E8%A6%87%E8%80%85-%E6%A1%91%E6%9C%A8%E5%BF%97%E5%B8%86-%E7%B1%B3%E3%83%84%E3%82%A2%E3%83%BC%E6%8C%91%E6%88%A6%E3%81%AE%E6%9C%80%E7%B5%82%E7%9B%AE%E6%A8%99%E3%81%AF-%E4%B8%96%E7%95%8C%E3%83%A9%E3%83%B3%E3%82%AF1%E4%BD%8D-%E3%81%9D%E3%81%93%E3%81%BE%E3%81%A7%E3%81%84%E3%81%A3%E3%81%9F%E3%82%89-%E6%96%87%E5%8F%A5%E3%81%AA%E3%81%97%E3%81%A7%E3%81%97%E3%82%87-%E5%9B%BD%E5%86%85%E5%A5%B3%E5%AD%90%E3%82%B4%E3%83%AB%E3%83%95/ar-AA2kHhWK",
+      "date": "2026-12-31",
+      "category": "golf"
+    },
+    {
+      "title": "女子ゴルフVで贈られた車じゃない豪華な一台「どうしよう…」 400 ...",
+      "summary": "2026年の国内女子ゴルフツアーでも、トップ選手たちの熱い戦いが数々の名場面を生んだ。37試合が行われ、賞金総額は49億5591万8000円。しかし、優勝者に贈られるのは高額な賞金だけではない。大会ごとに用意された規格外の「豪華副賞」もたびたび大きな注目を集めた。",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/da40560b43873483907cb878c4fead60ee79525f",
+      "date": "2026-12-31",
+      "category": "golf"
+    },
+    {
+      "title": "2027年女子ゴルフ界の主役に躍り出るか 初優勝組や次世代ヒロイン ...",
+      "summary": "まず名前を挙げたいのが吉澤柚月だ。26年はQTランキング76位という立場からスタートしながら、8月の北海道meijiカップでツアー初優勝を達成。",
+      "source": "CoCoKARAnext（ココカラnext）",
+      "url": "https://cocokara-next.com/other-sports/golf/2027-3-young-women-golf-players-to-watch/",
       "date": "2026-12-31",
       "category": "golf"
     },
@@ -113,22 +137,6 @@
       "source": "GOETHE[ゲーテ]",
       "url": "https://goetheweb.jp/lifestyle/golf/20261231-golf2026",
       "date": "2026-12-31",
-      "category": "golf"
-    },
-    {
-      "title": "『フォルクスワーゲン・ゴルフR』初心者が東京～大阪を往復 難波 ...",
-      "summary": "8代目第2世代となる『フォルクスワーゲン・ゴルフR』を、高桑秀典が東京～大阪間をテストドライブ。ゴルフRは初取材の初心者となりますが、まさにスポーツカーと言えるパフォーマンスに感心したようです。",
-      "source": "AUTOCAR JAPAN",
-      "url": "https://www.autocar.jp/post/1309653",
-      "date": "2026-12-30",
-      "category": "golf"
-    },
-    {
-      "title": "【26年PGAツアー初V回顧#5】米ツアー3戦目Vのマッツォーリ、努力家が掴んだ泥臭い一歩の結実【米男子ゴルフ】",
-      "summary": "独自の規律を貫き通して頂点に立った男がいる。「コラレス・プンタカナ選手権」でツアー初優勝を飾ったイタリア出身のステファノ・マッツォーリ。29歳6カ月23日、ツアーわずか「3試合目」にして大会史上最大となる4打差からの大逆転優勝をさらい、フルシード権を獲得した。",
-      "source": "みんなのゴルフダイジェスト on MSN",
-      "url": "https://www.msn.com/ja-jp/sports/golf/26%E5%B9%B4pga%E3%83%84%E3%82%A2%E3%83%BC%E5%88%9Dv%E5%9B%9E%E9%A1%A7-5-%E7%B1%B3%E3%83%84%E3%82%A2%E3%83%BC3%E6%88%A6%E7%9B%AEv%E3%81%AE%E3%83%9E%E3%83%83%E3%83%84%E3%82%A9%E3%83%BC%E3%83%AA-%E5%8A%AA%E5%8A%9B%E5%AE%B6%E3%81%8C%E6%8E%B4%E3%82%93%E3%81%A0%E6%B3%A5%E8%87%AD%E3%81%84%E4%B8%80%E6%AD%A9%E3%81%AE%E7%B5%90%E5%AE%9F-%E7%B1%B3%E7%94%B7%E5%AD%90%E3%82%B4%E3%83%AB%E3%83%95/ar-AA2kB4FM",
-      "date": "2026-12-30",
       "category": "golf"
     },
     {
@@ -148,90 +156,90 @@
       "category": "golf"
     },
     {
-      "title": "【26年PGAツアー初V回顧#3】メジャー王者の兄と勝った弟、52ホール ...",
-      "summary": "ゴルフは、広大なコースの上でたった一人で決断を下し、結果のすべてを背負う個人競技。しかし、2026年シーズンにツアー初優勝を飾った二人の若者のストーリーは、最も強い武器が「他者との絆」であることを教えてくれる。帰る場所があるからこそ、人は極限のプレッシャー下でも強くなれるのだ。",
+      "title": "「粉っぽいものを吸ってのどが痛い」 ボウリング場で異臭騒ぎ 10代～20代の男女12人が救急搬送 およそ139人の利用客が一時避難 徳島市（関西テレビ）",
+      "summary": "",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/949579503e0fbd2109e087e514a0c1a0e4a0125a",
-      "date": "2026-12-30",
-      "category": "golf"
-    },
-    {
-      "title": "ボウリングブームの火付け役となった中山律子＝1971年 - 【九州の墓 ...",
-      "summary": "福岡市博多区でタクシーにはねられ女性死亡New 福岡県飯塚市新飯塚地区の住民でつくる「新飯塚自衛消防隊」は28日、年末恒例の夜警を始めた。今年は飯塚署の警察官が初めて参加。「火の用心、マッチ1本火事のもと」。寒さに負け …",
-      "source": "西日本新聞",
-      "url": "https://www.nishinippon.co.jp/image/1118173/",
-      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJMHlRNWpKamJyWWNJSnlCUDNwUHpwUl8yU3dsLW1qb3FjdmFLWE8tVTY2N1VRU0ttcUZXQV9DVnNpSHFZcDNFeE9jMTRlZ1Y2NUxWbFNLdERtbXJ2TWUyRy1DS0FQQ1hkakQteHlUZnNqR0tQaWt3WkFCekI4SUk?oc=5",
+      "date": "2027-01-01",
       "category": "bowling"
     },
     {
-      "title": "＜より抜き ほっこりNEWS2026＞ボウリング「水田羊羹杯」55年の歴史 ...",
-      "summary": "ほっこりNEWSボウリング「水田羊羹杯」55年の歴史に幕［2026年3月22日］ 小城市小城町の水田羊羹（ようかん）本舗会長・水田泰迪（やすみち）さん（94）が主催してきたボウリング大会「水田羊羹杯」が、55年の歴史に幕を下ろす。",
-      "source": "佐賀新聞",
-      "url": "https://www.saga-s.co.jp/articles/-/1860507",
-      "date": "2026-12-30",
+      "title": "徳島のボウリング場、客１２人搬送",
+      "summary": "",
+      "source": "www.nnn.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iZzZUR2JhQ0NhaTFtVWJvM2NNZnZtQ1R0YndLVXVxRnl3MTRaSUNQeDJvdXlmQ2M3R0s1MjRDV2VUa3Q0WFhYOUFzek5ORTJl?oc=5",
+      "date": "2027-01-01",
+      "category": "bowling"
+    },
+    {
+      "title": "徳島のボウリング場で１２人搬送 喉の痛み訴え、命に別条なし",
+      "summary": "",
+      "source": "琉球新報デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wS1NJNWpLVTd5RmV3OVl4d1Fsa1hKMWRqcURGWWJGaDJGekVDci1xSGVPcC1BSVB5Ql9lVEdlRDF4LTFqQk5sRVJhX3B6bVp1MmU4SUFQMVRDeHBt?oc=5",
+      "date": "2027-01-01",
+      "category": "bowling"
+    },
+    {
+      "title": "ボウリング場 喉痛み訴え12人搬送",
+      "summary": "徳島のボウリング場で12人搬送 喉の痛み訴え、命に別条なし ライブドアニュース 「粉っぽいものを吸ってのどが痛い」 ボウリング場で異臭騒ぎ 10代〜20代の男女12人が病院に搬送 およそ139人の利用客が一時避難 徳島市 ｄメニューニュース 徳島のボウリング場で12人搬送 喉の痛…",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53UnJBWmFJbjcyeDlhYXlqSFpOcDE2RlBjY0ZScm11T3d4N05iZk9LNXVLNnhHaW5KYVhZTm9NSS1KNW8wWDZZUWxfNUhvMmZk?oc=5",
+      "date": "2027-01-01",
+      "category": "bowling"
+    },
+    {
+      "title": "ボウリング場で10代～20代の男女12人がのどの痛み訴え病院に搬送「粉っぽいものを吸った」と通報 徳島市（MBSニュース）",
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5aEtudGVid20tTTdoYnZvMzdsTzN4YzRrbU1ZVHdrSzlGN1BoM3hqVVoyNmdTSThWRkVLX2VCR2l1LXZINHk4bVhGbkRueUZiNkVnN1ZqS3lPVjlOb0o4OXc5dkczT2hfQzItNl9hN1hZLWxXZ1NveVp6SFMwLUE?oc=5",
+      "date": "2027-01-01",
+      "category": "bowling"
+    },
+    {
+      "title": "家族三世代で楽しめる！八潮近郊のボウリング場5選",
+      "summary": "",
+      "source": "やしおん",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yLTBuWXRyay1MTkpfTHpobnlEbUpub29JclJ2cTBfa2F6bjR4QlZ5NzY0bHlubF9VQXhHb3RoZkM2Z19Jc2c?oc=5",
+      "date": "2026-12-31",
+      "category": "bowling"
+    },
+    {
+      "title": "30周年を迎えた「名桜ボウル」館内",
+      "summary": "",
+      "source": "やんばる経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZckNCb1lJcl9IVVY4dGMtUXNBbFNHZGJRaWExUkx4NXp3cDRkTGlLNmlhLTFqaDVMNnlxcXZoVkhpVUUtbWlZY3pSRWs4SEhCa1ZnRHVR?oc=5",
+      "date": "2026-12-31",
       "category": "bowling"
     },
     {
       "title": "名護の「名桜ボウル」が30周年 市内唯一のボウリング場",
-      "summary": "名護市唯一のボウリング場「名桜ボウル」（名護市宇茂佐、TEL 0980-54-0300）が12月20日、30周年を迎えた。（やんばる経済新聞）【写真】「名桜ボウル」館内1994（平成6）年の名桜大学開学を背景に、学生の娯楽需要を見込み、1996（平成8）年に開業した同施設。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/0bd06987485fac31d10165876d8839786c5cc8ab",
+      "summary": "",
+      "source": "やんばる経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtQjdCT29hNjB1U1dwLUEwOTdvQ1FHUHU2V3ZNZVBTMW91VERNWGFreDlFeE5YcEVsb21xTDVLLXFjN1NGTnZjZHNsVDNYckduaHc?oc=5",
       "date": "2026-12-30",
       "category": "bowling"
     },
     {
-      "title": "17世紀にもボウリング！米国で発掘された最古のボール",
-      "summary": "米国マサチューセッツ州ボストンで1994年に発掘された、17世紀の木製ボウリングボールが改めて注目を集めている。300年以上前の植民地時代に使用されていたとみられるこのボールは、南北アメリカ大陸で発見されたローンボウリングのボールとして、現時点で知られている最古のものだ。",
-      "source": "bowling-agent.com",
-      "url": "https://bowling-agent.com/2026/12/30/4530/",
-      "date": "2026-12-29",
-      "category": "bowling"
+      "title": "シンプルで品のあるアパレルからキャンプグッズまで！Amazonで購入 ...",
+      "summary": "『スノーピーク』は、キャンプ用品やアウトドアウェアを扱う日本生まれのブランド。キャンプをしている人にとってはお馴染みのブランドですよね。海外のアウトドアブラン… - 商品レビューなどを掲載 - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.…",
+      "source": "日刊スポーツ",
+      "url": "https://www.nikkansports.com/mono/news/202612240002062.html",
+      "date": "2026-12-31",
+      "category": "camp"
     },
     {
-      "title": "人数VS時間のボウリング対決、サンシャイン池崎やソマオ・ミートボールが挑戦",
-      "summary": "麒麟・川島がMCを務める特番「TEAM vs TIME」（中京テレビ・日本テレビ系）が1月1日（金・祝）に放送される。",
-      "source": "お笑いナタリー on MSN",
-      "url": "https://www.msn.com/ja-jp/sports/%E5%85%A8%E8%88%AC/%E4%BA%BA%E6%95%B0vs%E6%99%82%E9%96%93%E3%81%AE%E3%83%9C%E3%82%A6%E3%83%AA%E3%83%B3%E3%82%B0%E5%AF%BE%E6%B1%BA-%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E6%B1%A0%E5%B4%8E%E3%82%84%E3%82%BD%E3%83%9E%E3%82%AA-%E3%83%9F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E3%81%8C%E6%8C%91%E6%88%A6/ar-AA2krUZe",
-      "date": "2026-12-28",
-      "category": "bowling"
-    },
-    {
-      "title": "「さわやか律子さん」をしのぶ ボウリングブームのヒロイン、女子 ...",
-      "summary": "１９７０年代のボウリングブームをけん引したプロボウラーの中山律子さんが、２０２６年１１月７日に病気のため８４歳で死去した。テレビコマーシャル（ＣＭ）で見せた笑顔と、「さわやか律子さん」のフレーズで旋風を起こした第一人者。",
-      "source": "時事ドットコム",
-      "url": "https://www.jiji.com/jc/v8?id=20261228sportsstories",
-      "date": "2026-12-27",
-      "category": "bowling"
-    },
-    {
-      "title": "56年の歴史を受け継ぎ、新たなボウリング体験へ。キスケKIT ...",
-      "summary": "長年稼働してきたボウリングマシンを一新。地域の皆様に愛され続ける、次世代のエンターテインメント施設へ。 キスケ株式会社（本社：愛媛県松山市）が運営する「キスケボウリング」は、2027年6月上旬より全43レーンの大規模リニューアル工事を実施し、2027年7月上旬のリニューアル完了を…",
-      "source": "毎日新聞デジタル",
-      "url": "https://mainichi.jp/articles/20261225/pr2/00m/020/696000c",
-      "date": "2026-12-25",
-      "category": "bowling"
-    },
-    {
-      "title": "株式会社メリーランドが九州のボウリング界に新たな挑戦！ ”男子 ...",
-      "summary": "全国からトッププロ55名が集結。12月3日～5日、メリーランドタケオボウルで開催。 株式会社メリーランド（本社：佐賀県武雄市、代表取締役社長：山内茂樹）が運営するメリーランドタケオボウル（佐賀県武雄市）において、2026年12月3日（木）から12月5日（土）までの3日間、公益社団…",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/pressrelease/prtimes/ZDMO4Z6EONLC5AZZCZU6VBN5TI/",
-      "date": "2026-11-30",
-      "category": "bowling"
+      "title": "キャンプにも、家にも欲しい。軽い力で着火できる「曲がる点火棒 ...",
+      "summary": "タカマツ ミキ パートナーと愛猫との2LDK暮らし、押し入れはアウトドア用品でぎっしり、三菱Jeepにはいつでもキャンプに行けるギアを積んでいます。",
+      "source": "ROOMIE（ルーミー）",
+      "url": "https://www.roomie.jp/2026/12/1959613/",
+      "date": "2026-12-31",
+      "category": "camp"
     },
     {
       "title": "キャンプ飯を格上げする実用的なアウトドア調理術",
       "summary": "キャンプ場の食事をより充実させるアウトドア料理の工夫を紹介する動画。パスタ作りやキノコとベーコンの焼き方、ジューシーなステーキの簡単な焼き方など、キャンプ料理をワンランク上にするコツはどこにあるのか。",
       "source": "５分でできる DIY on MSN",
       "url": "https://www.msn.com/ja-jp/food-and-drink/recipes/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E9%A3%AF%E3%82%92%E6%A0%BC%E4%B8%8A%E3%81%92%E3%81%99%E3%82%8B%E5%AE%9F%E7%94%A8%E7%9A%84%E3%81%AA%E3%82%A2%E3%82%A6%E3%83%88%E3%83%89%E3%82%A2%E8%AA%BF%E7%90%86%E8%A1%93/vi-AA2kAG3V",
-      "date": "2026-12-30",
-      "category": "camp"
-    },
-    {
-      "title": "スカート＆後室を新採用！デイトナ「マエヒロドーム PRO」でバイク ...",
-      "summary": "株式会社デイトナは、アウトドアブランド「DAYTONA OUTDOORS」から、新型ソロキャンプ用テント「MAEHIRO DOME PRO」を発表した。 同製品は、従来モデル「MAEHIRO DOME PLUS」をベースに、500名以上のユ …",
-      "source": "モトメガネ",
-      "url": "https://www.motomegane.com/news-release/news/info_daytona-maehiro-dome-pro_20261230",
       "date": "2026-12-30",
       "category": "camp"
     },
@@ -260,14 +268,6 @@
       "category": "camp"
     },
     {
-      "title": "キャンプだけで使うのはもったいない。ZEN Campsの「黒いグローブ ...",
-      "summary": "キャンプ用のグローブといえば黄色のイメージ。私が選んだのは、炭汚れが目立ちにくそうなZEN Campsの黒いグローブです。テントの設営から焚き火、調理、撤収までこの一双でOK。使い込むほどに肉厚な牛革が自分の手になじんでいくのも楽しみです。",
-      "source": "ROOMIE（ルーミー）",
-      "url": "https://www.roomie.jp/2026/12/1956125/",
-      "date": "2026-12-24",
-      "category": "camp"
-    },
-    {
       "title": "自然を学びの場に！福井県が推進するユニークな「アウトドア教育 ...",
       "summary": "［株式会社カンパネラ］福井県教育委員会の事業を、福井のアウトドア専門店が運営。火起こしからカヤック、ツリークライミングまで、6月から11月にかけて全6回の体験プログラムを実施しました。",
       "source": "時事ドットコム",
@@ -284,42 +284,42 @@
       "category": "camp"
     },
     {
-      "title": "Appleが画質を改善した画面下カメラを開発中。iPhone Duo 3から採用し ...",
-      "summary": "Appleが、画質とコストの問題を解決する第2世代の画面下カメラを、2028〜2029年を目標に開発していることが明らかになりました。iPhone Duoの内側カメラは、早くても2028年に登場する後継モデルで画質が改善される見込みです。",
-      "source": "gazlog",
-      "url": "https://gazlog.jp/entry/iphone-under-display-camera-2nd-gen-better-quality/",
+      "title": "みんなが狙ってるApple初売り2027の人気ランキングを公開!! iPhone 17が ...",
+      "summary": "2027年Apple初売りのシミュレーターで選ばれた人気製品をランキング形式で紹介。1位はiPhone 17、続いてiPhone 17e、iPad mini。最大4万8000円分のギフトカードや限定AirTag、初日に購入するメリットも解説します。",
+      "source": "mobilelaby",
+      "url": "https://mobilelaby.com/blog-entry-hot-items-and-popularity-rankings-for-apple-first-sale-2027.html",
       "date": "2026-12-31",
       "category": "apple"
     },
     {
-      "title": "AirPods Pro 3でiPhoneの容量が減る〜ほかの機種は大丈夫？",
-      "summary": "iPhoneの空き容量が減り続ける不具合が、一部のAirPods Pro 3で報告されました。イヤホン用の更新ファイルが、iPhoneに何度も保存されるというものです。12月31日午前の時点で、Appleは原因とみられる配信データを直していません。",
+      "title": "2027年のApple新製品予想カレンダー。iPhoneだけで6機種、AIメガネに期待",
+      "summary": "噂 されている製品を数えると、全部で22もある。 3月までにiPhone 18など5製品、秋に20周年モデルのiPhone が登場し、間の6月にはApple初のメガネがお披露目される見込みだ。 気になるのは「じゃあ、今買っても大丈夫？」という話だろう。",
+      "source": "ゴリミー",
+      "url": "https://gori.me/apple/apple-news/174390",
+      "date": "2026-12-31",
+      "category": "apple"
+    },
+    {
+      "title": "アップル、市場全体14％縮小でも出荷台数を維持 温存した「iPhone 18 ...",
+      "summary": "アップルのiPhone 18 Proは、9月にiPhone 18 Pro Max、折りたたみ型のiPhone Duoとともに発表されて以来、高い評価を得てきた。アップルの販売も好調で、2025年とほぼ同じ水準を保っている。",
+      "source": "Forbes JAPAN",
+      "url": "https://forbesjapan.com/articles/detail/110211",
+      "date": "2026-12-31",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Watchに話すと渡したiPhoneに大きな字幕！聞こえにくい家族との ...",
+      "summary": "話した言葉を大きな字幕にするアプリ「じまくん」がApple Watchに対応。iPhoneを相手に渡し、手首に向かって話すと字幕が出ます。使い方と対応機種、7日間無料でその後980円の買い切りという料金、iPhone標準のライブキャプションとの違いを紹介します。",
+      "source": "Smart Watch Life",
+      "url": "https://www.smartwatchlife.jp/114025/",
+      "date": "2026-12-31",
+      "category": "apple"
+    },
+    {
+      "title": "新しいiPhone購入でApple Oneが3カ月無料に〜初売りで買う人も対象？",
+      "summary": "新しいiPhoneやiPad、Macを購入すると、Apple Oneを3カ月間無料で利用できます。Apple Oneは、Apple MusicやApple TVなどをまとめて使えるAppleの定額サービスです。通常なら3カ月で4,050円かかる個人プランも無料で試せます。",
       "source": "iPhone Mania",
-      "url": "https://iphone-mania.jp/airpods-611212/",
-      "date": "2026-12-30",
-      "category": "apple"
-    },
-    {
-      "title": "Appleが新世代の画面下埋め込み型カメラを開発中か",
-      "summary": "韓国のリーカーの投稿から、Appleが新世代の画面下埋め込み型カメラを開発している可能性が浮上しました。複数の改善点が挙げられていますが、中でも注目されるのは、カメラセンサーに届く光の量を増やしながら、ディスプレイのカメラ領域の輝度を周囲と同等に保つ新技術です。",
-      "source": "iPhone Mania",
-      "url": "https://iphone-mania.jp/apple-611215/",
-      "date": "2026-12-30",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone 20の画面素材がいち早く合格！サムスンの「M17」OLED材料セット ...",
-      "summary": "OLEDパネルは正式な量産投入の前に、「材料認証」と「完全なパネル認証」を順に通過する必要があり、完成品のパネルは通常、量産開始の1〜2ヶ月前に顧客の最終的な承認を取得する。今回いち早くAppleから暫定承認を得たM17材料セットは、発光化学構造において重要な調整が行われている。",
-      "source": "mashdigi",
-      "url": "https://mashdigi.com/intl/ja/iphone-20-samsung-m17-oled-materials/",
-      "date": "2026-12-30",
-      "category": "apple"
-    },
-    {
-      "title": "Apple、iPhone向け画面内蔵型カメラの改良版を開発中——投入は2028年 ...",
-      "summary": "韓国のNAVERで様々な情報を発信しているリーカーのyeux1122氏が、Appleのサプライチェーン関係者の話として、Appleは「iPhone」向け画面内蔵型カメラ（アンダーディスプレイカメラ）の第2世代モデルの導入を2028年または2 …",
-      "source": "気になる、記になる…",
-      "url": "https://taisy0.com/2026/12/30/232639.html",
+      "url": "https://iphone-mania.jp/apple-611165/",
       "date": "2026-12-30",
       "category": "apple"
     },
@@ -348,67 +348,67 @@
       "category": "apple"
     },
     {
-      "title": "【住之江ボート・GⅢQCシリーズ】高田ひかるが優勝戦1号艇 2年4か月 ...",
-      "summary": "ボートレース住之江のＧⅢ「クイーンズクライマックスシリーズ」は３０日、準優勝戦が行われた。 高田ひかる（３２＝三重）は準優１０Ｒ、インから好Ｓを決めて逃げ切って快勝。優勝戦１号艇を獲得し２０２４年８月平和島以来のＶに王手をかけた。舟足も「全体的にいい。",
+      "title": "ボートレース クイーンズクライマックス 遠藤が最多3度目V",
+      "summary": "ボートレースの第15回クイーンズクライマックス（プレミアムGⅠ）最終日は31日、大阪市のボートレース住之江で6選手による優勝戦（1800メートル、3周）が行われ、38歳の遠藤エミ（滋賀）が1分47秒5で制し、2年ぶりで単独最多の3度目の優勝を果たした。GⅠ勝利は6度目。",
+      "source": "毎日新聞デジタル",
+      "url": "https://mainichi.jp/articles/20270101/ddm/035/050/012000c",
+      "date": "2027-01-01",
+      "category": "boatrace"
+    },
+    {
+      "title": "【動画】町田啓太「マチダ教官物語」新シリーズ開幕 八木勇征が ...",
+      "summary": "町田啓太さん、ファーストサマーウイカさん、生瀬勝久さん、細田佳央太さん、安斉星来さん、八木勇征さんが出演するボートレース2027年CMシリーズ「ゼロからプロへ マチダ教官物語」のティザー動画と第1話が1月1日、公開された。同日から放送。",
+      "source": "MANTANWEB（まんたんウェブ）",
+      "url": "https://mantan-web.jp/movie/yCZTWp_3_EY.html",
+      "date": "2027-01-01",
+      "category": "boatrace"
+    },
+    {
+      "title": "【大村ボート・ミッドナイト】中島浩哉 開幕レース快勝も苦笑 ...",
+      "summary": "ボートレース大村の「ＭＮボートレースｉｎ大村１１ 新春特選レース」は３１日、初日が行われた。 ２９日に閉幕した前節に続いての参戦となる中島浩哉（４４＝長崎）の初日は、開幕戦の１号艇。インから逃げを決めてオープニングを飾ったものの「ギリギリでしたね」と思わず苦笑い。",
       "source": "東スポWEB",
-      "url": "https://www.tokyo-sports.co.jp/articles/-/414976",
-      "date": "2026-12-30",
+      "url": "https://www.tokyo-sports.co.jp/articles/-/415069",
+      "date": "2027-01-01",
       "category": "boatrace"
     },
     {
-      "title": "【宮島ボート】宮崎経督記者 亀本勇樹さんが引退を決断したレース ...",
-      "summary": "ボートレース宮島の「第５３回日刊スポーツ栄光楯新春広島ダービー」は３１日、開幕する。初日恒例の当地専属・宮崎経督記者のコラム「つねちゃんの浅酌〝艇〟唱」――。今回は亀本勇樹さんの引退秘話をお届けします♪ 【つねちゃんの浅酌〝艇〟唱】２０２６年大みそか――。",
-      "source": "東スポWEB",
-      "url": "https://www.tokyo-sports.co.jp/articles/-/414998",
-      "date": "2026-12-30",
+      "title": "【大村ボート ミッドナイトボートレース】下條雄太郎 上昇度 ...",
+      "summary": "下條雄太郎（40＝長崎）が引いた30号機の上昇度が著しい。前回乗った中島浩哉がベタ褒めしていた1基。やはりパワーは健在だった。 1走目の3Rでは6枠で5コースに入って白星発進。「他との比較では良かったですね。エンジンのアドバンテージはありそう。ただ、自分の中では違和感がある。",
+      "source": "スポニチ",
+      "url": "https://www.sponichi.co.jp/gamble/news/2026/12/31/kiji/20261231s00053000414000c.html",
+      "date": "2026-12-31",
       "category": "boatrace"
     },
     {
-      "title": "【PGⅠクイーンズクライマックス】高憧四季が初勝利でGⅠ初優出 ...",
-      "summary": "大会連覇を狙った大阪支部の先輩・鎌倉が脱落し、地元の期待が一身に懸かる。「1号艇がよかったんですけど、やっぱり遠藤さんはすごい。倒せるように頑張りたいなと思います」と力を込めるファイナル。6年連続の賞金女王が決まっている遠藤が1号艇に構えるが臆することはない。",
-      "source": "サンスポ",
-      "url": "https://www.sanspo.com/race/article/general/20261231-WW3CQUS6WVIWDFJWNYGQ4TJFQ4/",
-      "date": "2026-12-30",
-      "category": "boatrace"
-    },
-    {
-      "title": "【PGⅠクイーンズクライマックス】平山智加〝大逆転〟優出 ...",
-      "summary": "第2回（芦屋）大会の女王がレースを盛り上げる。平山智加（41、香川）はTR3回戦11R、インから逃げ快勝。推定ボーダーに届かず相手待ちの状態だったが、12R後に〝吉報〟が届いた。2節連続V中の35号機は変わらず伸びが強力で「乗り心地と出足は甘いけど、エンジンは申し分ない」。",
-      "source": "サンスポ",
-      "url": "https://www.sanspo.com/race/article/general/20261231-WFUQBNR27FKFJF2POLIUCETH64/",
-      "date": "2026-12-30",
-      "category": "boatrace"
-    },
-    {
-      "title": "【ボートレース】2026年ボート界最後の1号艇はGPV機を引き当てた ...",
-      "summary": "◆ミッドナイトボートレースｉｎ大村 １１ 新春特選レース（１２月３０日、ボートレース大村・前検日） ミッドナイトで行われる正月レース。原田幸哉、下條雄太郎、桑原悠らが優勝争いの中心となりそう。",
+      "title": "【ボートレース】最強女王・遠藤エミは“努力の天才”絶対に手を ...",
+      "summary": "＜住之江ボート：クイーンズクライマックス＞◇PG1◇最終日◇31日 遠藤エミ（38＝滋賀）がインから圧勝し、史上最多となる大会3度目の優勝を飾った。2着は西橋奈未、3着には川野芽唯が入った。",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/4801f41ff427c8e998d617e7725beef514f4b5d9",
-      "date": "2026-12-30",
+      "url": "https://news.yahoo.co.jp/articles/e669afe7fcfda5682f70a23e4adce11a0fc62642",
+      "date": "2026-12-31",
       "category": "boatrace"
     },
     {
-      "title": "松尾拓に明るい兆し「バイオになってから合うようになってきた ...",
-      "summary": "ボートレース津の「伊勢新聞社新春レース」は30日に予選2日目が行われた。 1月からの適用勝率は6.26。松尾拓はA1級のボーダー6.27にコンマ01届かず、2期連続のA2級が決まっている。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/4d84f156307d8867ac41202fda5001a27175cad9",
-      "date": "2026-12-30",
+      "title": "ゆく年くる年 2026年ボートレース界を振り返り2027年を展望",
+      "summary": "BOATRACEオフィシャルウェブは、ボートレースに関する数多くのお役立ち情報を提供しているポータルサイトです。 レースの開催日程をはじめ、速報性のあるNEWS情報、初心者にも分かりやすいボートレースの楽しみ方、 過去の記録をまとめたデータ集など初心者～既にファンの皆様までどなた…",
+      "source": "スポーツナビ",
+      "url": "https://sports.yahoo.co.jp/official/detail/2026123100031-spnaviow",
+      "date": "2026-12-31",
       "category": "boatrace"
     },
     {
-      "title": "【ボートレース】56歳高山秀雄、16年ぶりVに王手「エンジンの感触 ...",
-      "summary": "56歳・高山秀雄（群馬）に約16年ぶりVの絶好機が巡ってきた。「準優1枠なんて10何年ぶりだろう」と記憶も定かではなかった。だが準優11R1枠イン戦は強かった… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com） …",
-      "source": "日刊スポーツ",
-      "url": "https://www.nikkansports.com/public_race/news/202612300001188.html",
-      "date": "2026-12-30",
+      "title": "【水上の女神～レーサーの素顔（361）】北村寧々／ボートレース",
+      "summary": "価値ある経験を積んだ1年を糧に、大きな飛躍を目指す。昨年の北村は1月の江戸川オールレディースで2度目の優出（3着）。3度目の出場となった5月のまるがめレディースオールスターではGⅡ初勝利を挙げることはできなかったが、9月の桐生・男女W優勝戦で念願のデビュー初優勝を飾った。",
+      "source": "サンスポ",
+      "url": "https://www.sanspo.com/race/article/general/20270101-6AMH27NPAFMVJGMSDZJC3R6ADM/",
+      "date": "2026-12-31",
       "category": "boatrace"
     },
     {
-      "title": "【ボートレース】準優8Rでも2艇F…6Rと合わせ約4億円の返還／住之江QC",
-      "summary": "準優8Rで3コースの岩崎芳美（54＝徳島）、4コースの千葉真弥（33＝静岡）が、コンマ01のフライングを切った。ともに2月23～28日のP・G1多摩川スピード… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com） …",
-      "source": "日刊スポーツ",
-      "url": "https://www.nikkansports.com/public_race/news/202612300000826.html",
-      "date": "2026-12-30",
+      "title": "【大村ボート ミッドナイトボートレース】山崎昂介 グランプリV機 ...",
+      "summary": "山田康二がグランプリで優勝した41号機は山崎昂介（42＝長崎）が引き当てた。前節に乗った天野晶夫も優出3着と結果を残している。 「そんなにいいんですかね？特訓のスリットでは目立つことはなかった。レース足の部分に期待してみます」 大丈夫だ。",
+      "source": "スポニチ",
+      "url": "https://www.sponichi.co.jp/gamble/news/2026/12/31/articles/20261231s00053000124000c.html",
+      "date": "2026-12-31",
       "category": "boatrace"
     }
   ]
